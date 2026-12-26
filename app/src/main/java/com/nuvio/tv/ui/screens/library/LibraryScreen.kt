@@ -392,6 +392,7 @@ fun LibraryScreen(
                                 containerColor = NuvioTheme.colors.BackgroundCard,
                                 contentColor = NuvioTheme.colors.TextPrimary
                             ),
+                            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                         ) {
                             Text(
@@ -766,6 +767,7 @@ private fun LibraryViewModeRow(
                         containerColor = if (selected) NuvioTheme.colors.FocusBackground else NuvioTheme.colors.BackgroundCard,
                         contentColor = NuvioTheme.colors.TextPrimary
                     ),
+                    shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                     border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(
@@ -964,6 +966,7 @@ private fun CloudLibrarySearchRow(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
                 ),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.cloud_library_search_clear))
@@ -1526,6 +1529,7 @@ private fun LibraryActionsRow(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
                 ),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.library_manage_lists))
@@ -1538,6 +1542,7 @@ private fun LibraryActionsRow(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
+            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(if (isSyncing) stringResource(R.string.library_syncing_btn) else stringResource(R.string.library_sync_btn))
@@ -1566,6 +1571,7 @@ private fun ConfirmDeleteDialog(
                 containerColor = Color(0xFF4A2323),
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
+            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(stringResource(R.string.library_list_delete))

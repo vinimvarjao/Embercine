@@ -622,6 +622,7 @@ fun CollectionEditorScreen(
                     modifier = Modifier
                         .focusRequester(deleteDialogFocusRequester)
                         .semantics { role = Role.Button },
+                    shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                     border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(stringResource(R.string.collections_cancel))
@@ -642,6 +643,7 @@ fun CollectionEditorScreen(
                         pendingFocusTarget = nextTarget
                     },
                     modifier = Modifier.semantics { role = Role.Button },
+                    shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                     border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(stringResource(R.string.cd_delete))

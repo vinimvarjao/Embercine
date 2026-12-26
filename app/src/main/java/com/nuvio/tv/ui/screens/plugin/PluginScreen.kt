@@ -388,6 +388,7 @@ fun PluginScreenContent(
                     modifier = Modifier
                         .focusRequester(deleteDialogFocusRequester)
                         .semantics { role = Role.Button },
+                    shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                     border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(stringResource(R.string.plugin_repo_delete_no))
@@ -403,6 +404,7 @@ fun PluginScreenContent(
                         repoPendingDeletion = null
                     },
                     modifier = Modifier.semantics { role = Role.Button },
+                    shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                     border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(stringResource(R.string.plugin_repo_delete_yes))
@@ -659,6 +661,7 @@ private fun AddRepositoryInline(
                         contentColor = NuvioTheme.colors.OnSecondary,
                         focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                     ),
+                    shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                     border = ButtonDefaults.border(
                         focusedBorder = NuvioTheme.light.focus,
                         focusedDisabledBorder = NuvioTheme.light.focus

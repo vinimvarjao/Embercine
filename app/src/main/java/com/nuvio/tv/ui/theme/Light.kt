@@ -18,22 +18,28 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Canvas
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Outline
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.ShaderBrush
 import androidx.compose.ui.graphics.drawOutline
+import androidx.compose.ui.graphics.drawscope.CanvasDrawScope
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.clipRect
 import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.layout.findRootCoordinates
 import androidx.compose.ui.layout.onPlaced
 import androidx.compose.ui.layout.positionInRoot
 import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.IntRect
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.round
 import androidx.tv.material3.Border
 
 /*
@@ -183,18 +189,44 @@ fun Modifier.screenGround(): Modifier {
     val ground = NuvioTheme.colors.Background
     val accent = NuvioTheme.colors.FocusRing
     if (ground == Color.Black) return background(ground)
-    val place = remember { mutableStateOf(Rect.Zero) }
+    val place = remember { mutableStateOf(IntRect.Zero) }
+    val image = remember(ground, accent) { groundImage(ground, accent) }
     return this
         .onPlaced {
-            val root = it.findRootCoordinates().size
-            place.value = Rect(-it.positionInRoot(), Size(root.width.toFloat(), root.height.toFloat()))
+            val at = it.positionInRoot().round()
+            place.value = IntRect(-at, it.findRootCoordinates().size)
         }
-        .background(ground)
-        .drawBehind { warmth(accent, place.value.takeIf { it.width > 0f } ?: Rect(Offset.Zero, size)) }
+        .drawBehind {
+            val window = place.value
+            if (window.isEmpty) {
+                drawRect(ground)
+            } else {
+                clipRect { drawImage(image, dstOffset = window.topLeft, dstSize = window.size) }
+            }
+        }
 }
 
-/** The accent glowing from the top right of the element, and redder from the bottom left. */
-fun Modifier.warmGround(accent: Color): Modifier = drawBehind { warmth(accent, Rect(Offset.Zero, size)) }
+private var lastGround: Triple<Color, Color, ImageBitmap>? = null
+
+/**
+ * Two gradients over the whole screen are too much for a Fire TV Stick to draw on every frame, so
+ * they are drawn once, at half size, and stretched. Any smaller and the dither of the gradient
+ * grows into a visible pattern. Used from the main thread only.
+ */
+private fun groundImage(ground: Color, accent: Color): ImageBitmap {
+    lastGround?.let { (g, a, image) -> if (g == ground && a == accent) return image }
+    val image = ImageBitmap(GROUND_WIDTH, GROUND_HEIGHT)
+    val size = Size(GROUND_WIDTH.toFloat(), GROUND_HEIGHT.toFloat())
+    CanvasDrawScope().draw(Density(1f), LayoutDirection.Ltr, Canvas(image), size) {
+        drawRect(ground)
+        warmth(accent, Rect(Offset.Zero, size))
+    }
+    lastGround = Triple(ground, accent, image)
+    return image
+}
+
+private const val GROUND_WIDTH = 960
+private const val GROUND_HEIGHT = 540
 
 private fun DrawScope.warmth(accent: Color, window: Rect) {
     val top = lerp(accent, Color.Black, 0.45f)

@@ -274,6 +274,7 @@ private fun KeypadButton(
         ),
         scale = ButtonDefaults.scale(focusedScale = 1.04f),
         contentPadding = PaddingValues(0.dp),
+        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {

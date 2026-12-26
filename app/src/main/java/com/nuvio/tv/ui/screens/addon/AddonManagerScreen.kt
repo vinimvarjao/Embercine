@@ -774,6 +774,7 @@ fun AddonManagerScreen(
                         modifier = Modifier
                             .focusRequester(deleteDialogFocusRequester)
                             .semantics { role = Role.Button },
+                        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         Text(stringResource(R.string.addon_delete_no))
@@ -792,6 +793,7 @@ fun AddonManagerScreen(
                             addonUrlPendingDeletion = null
                         },
                         modifier = Modifier.semantics { role = Role.Button },
+                        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         Text(stringResource(R.string.addon_delete_yes))

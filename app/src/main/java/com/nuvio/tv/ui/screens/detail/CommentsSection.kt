@@ -381,6 +381,7 @@ fun CommentsSection(
                             containerColor = NuvioTheme.colors.BackgroundCard,
                             contentColor = NuvioTheme.colors.TextPrimary
                         ),
+                        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         Text(stringResource(R.string.action_retry))
@@ -516,6 +517,7 @@ private fun CommentModeButton(
             containerColor = if (selected) NuvioTheme.colors.Secondary else NuvioTheme.colors.BackgroundCard,
             contentColor = if (selected) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.TextPrimary
         ),
+        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         Text(text)
@@ -709,6 +711,7 @@ private fun EpisodeCommentPickerDialog(
                                     NuvioTheme.colors.TextPrimary
                                 }
                             ),
+                            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                         ) {
                             Text(
@@ -751,6 +754,7 @@ private fun EpisodeCommentPickerDialog(
                             },
                             contentColor = NuvioTheme.colors.TextPrimary
                         ),
+                        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         Text(

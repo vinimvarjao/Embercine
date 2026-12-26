@@ -402,6 +402,7 @@ internal fun AuthQrLoginPane(
                         focusedContentColor = NuvioTheme.colors.TextPrimary,
                         disabledContainerColor = AuthSecondaryButtonBackground.copy(alpha = 0.45f)
                     ),
+                    shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                     border = ButtonDefaults.border(
                         border = androidx.tv.material3.Border(
                             border = androidx.compose.foundation.BorderStroke(1.dp, AuthSecondaryButtonBorder),
@@ -433,6 +434,7 @@ internal fun AuthQrLoginPane(
                     contentColor = AuthTextPrimary,
                     focusedContentColor = NuvioTheme.colors.TextPrimary
                 ),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(
                     border = androidx.tv.material3.Border(
                         border = androidx.compose.foundation.BorderStroke(1.dp, AuthSecondaryButtonBorder),

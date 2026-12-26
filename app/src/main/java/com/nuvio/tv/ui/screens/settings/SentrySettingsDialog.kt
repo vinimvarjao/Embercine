@@ -91,6 +91,7 @@ internal fun SentrySettingsDialog(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
                 ),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(
@@ -115,6 +116,7 @@ internal fun SentrySettingsDialog(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
                 ),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(

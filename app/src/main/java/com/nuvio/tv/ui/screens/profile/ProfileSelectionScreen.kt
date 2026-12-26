@@ -672,6 +672,7 @@ fun ProfileSelectionScreen(
                         containerColor = NuvioTheme.colors.BackgroundCard,
                         contentColor = NuvioTheme.colors.TextPrimary
                     ),
+                    shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                     border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(stringResource(R.string.profile_edit_label))
@@ -689,6 +690,7 @@ fun ProfileSelectionScreen(
                             containerColor = NuvioTheme.colors.BackgroundCard,
                             contentColor = NuvioTheme.colors.TextPrimary
                         ),
+                        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         Text(stringResource(R.string.profile_copy_settings_label))
@@ -710,6 +712,7 @@ fun ProfileSelectionScreen(
                         containerColor = NuvioTheme.colors.BackgroundCard,
                         contentColor = NuvioTheme.colors.TextPrimary
                     ),
+                    shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                     border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(
@@ -733,6 +736,7 @@ fun ProfileSelectionScreen(
                             containerColor = NuvioTheme.colors.BackgroundCard,
                             contentColor = NuvioTheme.colors.TextPrimary
                         ),
+                        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         Text(stringResource(R.string.profile_pin_remove))
@@ -755,6 +759,7 @@ fun ProfileSelectionScreen(
                             containerColor = Color(0xFF4A2323),
                             contentColor = NuvioTheme.colors.TextPrimary
                         ),
+                        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         Text(stringResource(R.string.profile_delete))
@@ -822,6 +827,7 @@ fun ProfileSelectionScreen(
                         containerColor = Color(0xFF4A2323),
                         contentColor = NuvioTheme.colors.TextPrimary
                     ),
+                    shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                     border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(stringResource(R.string.profile_delete_btn))

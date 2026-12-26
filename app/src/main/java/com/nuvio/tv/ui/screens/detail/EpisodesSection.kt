@@ -1351,6 +1351,7 @@ fun SeasonOptionsDialog(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
+            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(if (isFullyWatched) stringResource(R.string.episodes_mark_season_unwatched) else stringResource(R.string.episodes_mark_season_watched))
@@ -1364,6 +1365,7 @@ fun SeasonOptionsDialog(
                     contentColor = NuvioTheme.colors.TextPrimary
                 ),
                 modifier = Modifier.fillMaxWidth(),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.episodes_mark_previous_seasons_watched))

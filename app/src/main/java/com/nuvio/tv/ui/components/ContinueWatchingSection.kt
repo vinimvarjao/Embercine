@@ -1172,6 +1172,7 @@ fun ContinueWatchingOptionsDialog(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
+            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(stringResource(R.string.cw_action_go_to_details))
@@ -1185,6 +1186,7 @@ fun ContinueWatchingOptionsDialog(
                     contentColor = NuvioTheme.colors.TextPrimary
                 ),
                 modifier = Modifier.fillMaxWidth(),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.play_manually))
@@ -1199,6 +1201,7 @@ fun ContinueWatchingOptionsDialog(
                     contentColor = NuvioTheme.colors.TextPrimary
                 ),
                 modifier = Modifier.fillMaxWidth(),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.cw_action_start_from_beginning))
@@ -1213,6 +1216,7 @@ fun ContinueWatchingOptionsDialog(
                     contentColor = NuvioTheme.colors.TextPrimary
                 ),
                 modifier = Modifier.fillMaxWidth(),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.hero_mark_watched))
@@ -1226,6 +1230,7 @@ fun ContinueWatchingOptionsDialog(
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
             modifier = Modifier.fillMaxWidth(),
+            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(stringResource(R.string.cw_action_remove))

@@ -189,6 +189,7 @@ internal fun CalendarDayPanel(
                             contentColor = NuvioTheme.colors.TextPrimary
                         ),
                         modifier = Modifier.reportFocus(firstItemRequester, onFocusTarget),
+                        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         Text(

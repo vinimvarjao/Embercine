@@ -117,6 +117,7 @@ internal fun EpisodeShufflePreview(
                 Button(
                     onClick = { if (!starting) onBack() },
                     modifier = Modifier.focusRequester(backFocus).focusProperties { down = playFocus },
+                    shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                     border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = null, modifier = Modifier.size(18.dp))
@@ -173,6 +174,7 @@ internal fun EpisodeShufflePreview(
                             Button(
                                 onClick = { if (!starting) onShuffleAgain() },
                                 modifier = Modifier.focusProperties { up = backFocus; down = FocusRequester.Cancel },
+                                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                             ) {
                                 Icon(Icons.Default.Shuffle, contentDescription = null, modifier = Modifier.size(18.dp))

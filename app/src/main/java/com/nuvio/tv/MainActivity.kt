@@ -210,7 +210,6 @@ import com.nuvio.tv.ui.theme.NuvioRadii
 import com.nuvio.tv.ui.theme.NuvioStrokes
 import com.nuvio.tv.ui.theme.NuvioTheme
 import com.nuvio.tv.ui.theme.screenGround
-import com.nuvio.tv.ui.theme.warmGround
 import com.nuvio.tv.ui.theme.ThemeColors
 import com.nuvio.tv.ui.theme.accentBrush
 import com.nuvio.tv.ui.theme.brandWordmarkResource
@@ -822,10 +821,10 @@ open class MainActivity : ComponentActivity() {
                     // Wrap everything in a Box. This prevents any black flash between
                     // profile selection and the home content
                     Box(modifier = Modifier.fillMaxSize().then(
-                        if (transparentPlayerBackdrop || mainUiPrefs.amoledMode) {
+                        if (transparentPlayerBackdrop) {
                             Modifier
                         } else {
-                            Modifier.warmGround(NuvioTheme.colors.FocusRing)
+                            Modifier.screenGround()
                         }
                     ).onPreviewKeyEvent {
                         intro?.playing == true && it.key != Key.Back

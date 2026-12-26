@@ -52,6 +52,7 @@ internal fun AccountSignOutConfirmationDialog(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
                 ),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.action_cancel))
@@ -63,6 +64,7 @@ internal fun AccountSignOutConfirmationDialog(
                     containerColor = NuvioPrimitives.red600.copy(alpha = 0.25f),
                     contentColor = Color(0xFFF44336)
                 ),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.account_sign_out))

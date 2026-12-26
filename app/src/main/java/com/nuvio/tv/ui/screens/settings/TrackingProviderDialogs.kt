@@ -755,6 +755,7 @@ private fun TrackingBrandFooterButton(
         ),
         scale = ButtonDefaults.scale(focusedScale = 1.02f),
         contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp),
+        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         Box(

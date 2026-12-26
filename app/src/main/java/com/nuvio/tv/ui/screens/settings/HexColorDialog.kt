@@ -143,6 +143,7 @@ internal fun HexColorEditor(
                                     if (rowIndex == 0 && columnIndex == 0) Modifier.focusRequester(firstKeyFocusRequester)
                                     else Modifier
                                 ),
+                            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                         ) {
                             Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
@@ -161,6 +162,7 @@ internal fun HexColorEditor(
             Button(
                 onClick = { digits = ""; replaceOnInput = false },
                 modifier = Modifier.weight(1f).height(36.dp).focusRequester(clearFocusRequester),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) { Text(stringResource(R.string.custom_theme_hex_clear)) }
             Button(onClick = ::delete, modifier = Modifier.weight(1f).height(36.dp)) {
@@ -174,6 +176,7 @@ internal fun HexColorEditor(
             Button(
                 onClick = onDismiss,
                 modifier = Modifier.weight(1f).height(36.dp).focusRequester(cancelFocusRequester),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.action_cancel))
@@ -188,6 +191,7 @@ internal fun HexColorEditor(
                     focusedContainerColor = Color.White.copy(alpha = 0.26f),
                     focusedContentColor = NuvioTheme.colors.TextPrimary
                 ),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) { Text(stringResource(R.string.custom_theme_use_color)) }
         }

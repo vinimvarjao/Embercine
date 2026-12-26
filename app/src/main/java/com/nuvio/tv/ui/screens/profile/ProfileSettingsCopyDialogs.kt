@@ -293,6 +293,7 @@ private fun SourceProfileButton(
                 NuvioTheme.colors.FocusContent
             }
         ),
+        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         Text(

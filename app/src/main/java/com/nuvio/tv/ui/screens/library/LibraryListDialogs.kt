@@ -132,6 +132,7 @@ internal fun ManageListsDialog(
                                     containerColor = if (selected) NuvioTheme.colors.FocusBackground else NuvioTheme.colors.BackgroundCard,
                                     contentColor = NuvioTheme.colors.TextPrimary
                                 ),
+                                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                             ) {
                                 Text(
@@ -153,6 +154,7 @@ internal fun ManageListsDialog(
                             containerColor = NuvioTheme.colors.BackgroundCard,
                             contentColor = NuvioTheme.colors.TextPrimary
                         ),
+                        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) { Text(stringResource(R.string.library_list_create)) }
                     Button(
@@ -162,6 +164,7 @@ internal fun ManageListsDialog(
                             containerColor = NuvioTheme.colors.BackgroundCard,
                             contentColor = NuvioTheme.colors.TextPrimary
                         ),
+                        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) { Text(stringResource(R.string.library_list_edit)) }
                     if (capabilities.supportsReordering) {
@@ -172,6 +175,7 @@ internal fun ManageListsDialog(
                                 containerColor = NuvioTheme.colors.BackgroundCard,
                                 contentColor = NuvioTheme.colors.TextPrimary
                             ),
+                            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                         ) { Text(stringResource(R.string.library_list_move_up)) }
                         Button(
@@ -181,6 +185,7 @@ internal fun ManageListsDialog(
                                 containerColor = NuvioTheme.colors.BackgroundCard,
                                 contentColor = NuvioTheme.colors.TextPrimary
                             ),
+                            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                         ) { Text(stringResource(R.string.library_list_move_down)) }
                     }
@@ -194,6 +199,7 @@ internal fun ManageListsDialog(
                             containerColor = Color(0xFF4A2323),
                             contentColor = NuvioTheme.colors.TextPrimary
                         ),
+                        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) { Text(stringResource(R.string.library_list_delete)) }
                     Button(
@@ -203,6 +209,7 @@ internal fun ManageListsDialog(
                             containerColor = NuvioTheme.colors.BackgroundCard,
                             contentColor = NuvioTheme.colors.TextPrimary
                         ),
+                        shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                         border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) { Text(stringResource(R.string.library_list_close)) }
                 }
@@ -357,6 +364,7 @@ internal fun ListEditorDialog(
                         containerColor = if (selected) NuvioTheme.colors.FocusBackground else NuvioTheme.colors.BackgroundCard,
                         contentColor = NuvioTheme.colors.TextPrimary
                     ),
+                    shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                     border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(privacy.apiValue.replaceFirstChar { it.uppercase() })
@@ -372,6 +380,7 @@ internal fun ListEditorDialog(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
+            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(if (pending) stringResource(R.string.action_saving) else stringResource(R.string.action_save))

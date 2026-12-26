@@ -57,6 +57,7 @@ fun PosterOptionsDialog(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
+            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(stringResource(R.string.cw_action_go_to_details))
@@ -70,6 +71,7 @@ fun PosterOptionsDialog(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
+            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(
@@ -88,6 +90,7 @@ fun PosterOptionsDialog(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
+            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(stringResource(R.string.library_manage_lists))
@@ -101,6 +104,7 @@ fun PosterOptionsDialog(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
+            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(
@@ -210,6 +214,7 @@ fun TrackingRemovalConfirmationDialog(
             onClick = onConfirm,
             enabled = !isPending,
             modifier = Modifier.fillMaxWidth(),
+            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(stringResource(R.string.action_remove_anyway))
@@ -221,6 +226,7 @@ fun TrackingRemovalConfirmationDialog(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
+            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(stringResource(R.string.action_cancel))

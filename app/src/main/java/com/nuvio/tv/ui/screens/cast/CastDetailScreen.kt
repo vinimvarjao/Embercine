@@ -913,6 +913,7 @@ private fun CastDetailError(
                     focusedContainerColor = NuvioTheme.colors.SecondaryVariant,
                     focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                 ),
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.cast_detail_retry))

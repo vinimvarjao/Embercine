@@ -294,6 +294,7 @@ private fun MonthNavigation(
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
             modifier = Modifier.reportFocus(todayRequester, onFocusTarget),
+            shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
             border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(text = stringResource(R.string.calendar_today), style = MaterialTheme.typography.labelLarge)

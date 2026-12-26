@@ -171,6 +171,7 @@ private fun ViewModeSwitcher(
                         role = Role.Tab
                         this.selected = isSelected
                     },
+                shape = ButtonDefaults.shape(NuvioTheme.shapes.button),
                 border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Icon(
