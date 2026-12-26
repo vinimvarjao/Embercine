@@ -78,7 +78,8 @@ fun SourceStatusFilterChip(
 
     val textColor = when {
         isError -> NuvioTheme.colors.Error
-        isFocused || isSelected -> NuvioTheme.colors.OnSecondary
+        isSelected -> NuvioTheme.colors.OnSecondary
+        isFocused -> NuvioTheme.colors.TextPrimary
         else -> NuvioTheme.colors.TextSecondary
     }
 
@@ -99,7 +100,7 @@ fun SourceStatusFilterChip(
             },
         colors = FilterChipDefaults.colors(
             containerColor = if (shouldUseNormalColors) NuvioTheme.colors.BackgroundCard else NuvioTheme.colors.Error.copy(alpha = 0.05f),
-            focusedContainerColor = if (shouldUseNormalColors) NuvioTheme.colors.Secondary else NuvioTheme.colors.Error.copy(alpha = 0.08f),
+            focusedContainerColor = if (shouldUseNormalColors) NuvioTheme.colors.FocusBackground else NuvioTheme.colors.Error.copy(alpha = 0.08f),
             selectedContainerColor = if (shouldUseNormalColors) NuvioTheme.colors.Secondary else NuvioTheme.colors.Error.copy(alpha = 0.07f),
             focusedSelectedContainerColor = if (shouldUseNormalColors) NuvioTheme.colors.Secondary else NuvioTheme.colors.Error.copy(alpha = 0.09f),
             contentColor = textColor,
@@ -110,30 +111,30 @@ fun SourceStatusFilterChip(
         border = FilterChipDefaults.border(
             border = Border(
                 border = BorderStroke(NuvioTheme.spacing.hairline, if (isError) NuvioTheme.colors.Error.copy(alpha = 0.7f) else NuvioTheme.colors.Border),
-                shape = RoundedCornerShape(20.dp)
+                shape = RoundedCornerShape(8.dp)
             ),
-            focusedBorder = Border(
-                border = if (isError) {
-                    BorderStroke(NuvioTheme.spacing.xxs, NuvioTheme.colors.Error.copy(alpha = 0.8f))
-                } else {
-                    NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs)
-                },
-                shape = RoundedCornerShape(20.dp)
-            ),
+            focusedBorder = if (isError) {
+                Border(
+                    border = BorderStroke(NuvioTheme.spacing.xxs, NuvioTheme.colors.Error.copy(alpha = 0.8f)),
+                    shape = RoundedCornerShape(8.dp)
+                )
+            } else {
+                NuvioTheme.light.focus
+            },
             selectedBorder = Border(
                 border = BorderStroke(NuvioTheme.spacing.hairline, if (isError) NuvioTheme.colors.Error.copy(alpha = 0.75f) else NuvioTheme.colors.Primary),
-                shape = RoundedCornerShape(20.dp)
+                shape = RoundedCornerShape(8.dp)
             ),
-            focusedSelectedBorder = Border(
-                border = if (isError) {
-                    BorderStroke(NuvioTheme.spacing.xxs, NuvioTheme.colors.Error.copy(alpha = 0.8f))
-                } else {
-                    NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs)
-                },
-                shape = RoundedCornerShape(20.dp)
-            )
+            focusedSelectedBorder = if (isError) {
+                Border(
+                    border = BorderStroke(NuvioTheme.spacing.xxs, NuvioTheme.colors.Error.copy(alpha = 0.8f)),
+                    shape = RoundedCornerShape(8.dp)
+                )
+            } else {
+                NuvioTheme.light.focus
+            }
         ),
-        shape = FilterChipDefaults.shape(shape = RoundedCornerShape(20.dp))
+        shape = FilterChipDefaults.shape(shape = RoundedCornerShape(8.dp))
     ) {
         Text(
             text = name,

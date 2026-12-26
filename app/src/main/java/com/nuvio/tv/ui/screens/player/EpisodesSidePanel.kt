@@ -744,20 +744,17 @@ private fun EpisodesSeasonTabs(
                         role = Role.Tab
                         this.selected = isSelected
                     },
-                shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.spacing.xl)),
+                shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.sm)),
                 colors = CardDefaults.colors(
-                    containerColor = if (isSelected) NuvioPrimitives.neutral100 else NuvioTheme.colors.BackgroundCard,
-                    focusedContainerColor = if (isSelected) Color.White else NuvioTheme.colors.Secondary
+                    containerColor = if (isSelected) NuvioTheme.colors.SurfaceVariant else Color.Transparent,
+                    focusedContainerColor = NuvioTheme.colors.FocusBackground
                 ),
                 border = CardDefaults.border(
                     border = Border(
                         border = BorderStroke(NuvioTheme.spacing.hairline, if (isSelected) Color.Transparent else NuvioTheme.colors.Border),
-                        shape = RoundedCornerShape(NuvioTheme.spacing.xl)
+                        shape = RoundedCornerShape(NuvioTheme.radii.sm)
                     ),
-                    focusedBorder = Border(
-                        border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                        shape = RoundedCornerShape(NuvioTheme.spacing.xl)
-                    )
+                    focusedBorder = NuvioTheme.light.focus
                 ),
                 scale = CardDefaults.scale(focusedScale = 1.0f)
             ) {
@@ -765,8 +762,8 @@ private fun EpisodesSeasonTabs(
                     text = if (season == 0) stringResource(R.string.episodes_specials) else stringResource(R.string.episodes_season, season),
                     style = MaterialTheme.typography.labelLarge,
                     color = when {
-                        isSelected -> Color.Black
-                        isFocused -> NuvioTheme.colors.OnSecondary
+                        isSelected -> NuvioTheme.colors.TextPrimary
+                        isFocused -> NuvioTheme.colors.TextPrimary
                         else -> NuvioTheme.extendedColors.textSecondary
                     },
                     modifier = Modifier.padding(vertical = 10.dp, horizontal = 20.dp)
@@ -861,10 +858,7 @@ private fun EpisodeItem(
             focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = CardDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.radii.xl)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         scale = CardDefaults.scale(focusedScale = 1.01f),
         shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.xl))

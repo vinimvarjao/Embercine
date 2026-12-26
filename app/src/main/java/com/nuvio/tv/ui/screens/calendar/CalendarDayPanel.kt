@@ -44,7 +44,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.tv.material3.Border
 import androidx.tv.material3.Button
 import androidx.tv.material3.ButtonDefaults
 import androidx.tv.material3.ExperimentalTvMaterial3Api
@@ -189,7 +188,8 @@ internal fun CalendarDayPanel(
                             containerColor = NuvioTheme.colors.SurfaceVariant,
                             contentColor = NuvioTheme.colors.TextPrimary
                         ),
-                        modifier = Modifier.reportFocus(firstItemRequester, onFocusTarget)
+                        modifier = Modifier.reportFocus(firstItemRequester, onFocusTarget),
+                        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         Text(
                             text = stringResource(R.string.calendar_next_airing, remember(nextDate) { formatShortDate(nextDate) }),
@@ -236,7 +236,7 @@ private fun CalendarEpisodeRow(
         onClick = onClick,
         shape = shape,
         containerColor = if (focused) NuvioTheme.colors.FocusBackground else Color.Transparent,
-        focusedBorder = Border(border = NuvioTheme.focusRing.border(2.dp), shape = shape),
+        focusedBorder = NuvioTheme.light.focus,
         modifier = Modifier
             .fillMaxWidth()
             .then(if (focusRequester != null) Modifier.focusRequester(focusRequester) else Modifier)

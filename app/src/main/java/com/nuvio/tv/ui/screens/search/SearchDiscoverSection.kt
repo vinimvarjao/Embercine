@@ -346,7 +346,7 @@ private fun DiscoverDropdownPicker(
                     if (blockFocus) Modifier.focusProperties { canFocus = false }
                     else Modifier
                 ),
-            shape = CardDefaults.shape(shape = RoundedCornerShape(14.dp)),
+            shape = CardDefaults.shape(shape = RoundedCornerShape(8.dp)),
             colors = CardDefaults.colors(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 focusedContainerColor = NuvioTheme.colors.FocusBackground
@@ -354,12 +354,9 @@ private fun DiscoverDropdownPicker(
             border = CardDefaults.border(
                 border = Border(
                     border = BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border),
-                    shape = RoundedCornerShape(14.dp)
+                    shape = RoundedCornerShape(8.dp)
                 ),
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                    shape = RoundedCornerShape(14.dp)
-                )
+                focusedBorder = NuvioTheme.light.focus
             ),
             scale = CardDefaults.scale(
                 focusedScale = 1.0f,
@@ -410,7 +407,7 @@ private fun DiscoverDropdownPicker(
             modifier = Modifier
                 .width(with(LocalDensity.current) { anchorSize.width.toDp() })
                 .heightIn(max = 320.dp),
-            shape = RoundedCornerShape(14.dp),
+            shape = RoundedCornerShape(8.dp),
             containerColor = NuvioTheme.colors.BackgroundCard,
             tonalElevation = NuvioTheme.spacing.none,
             shadowElevation = NuvioTheme.spacing.sm,
@@ -420,12 +417,12 @@ private fun DiscoverDropdownPicker(
                 val isSelected = option.value == selectedValue
                 val isOptionFocused = option.value == focusedOptionValue
                 val itemTextColor = when {
-                    isOptionFocused -> NuvioTheme.colors.OnSecondary
+                    isOptionFocused -> NuvioTheme.colors.TextPrimary
                     isSelected -> NuvioTheme.colors.TextPrimary
                     else -> NuvioTheme.colors.TextPrimary
                 }
                 val itemBackgroundColor = when {
-                    isOptionFocused -> NuvioTheme.colors.Secondary
+                    isOptionFocused -> NuvioTheme.colors.FocusBackground
                     isSelected -> NuvioTheme.colors.FocusBackground
                     else -> Color.Transparent
                 }
@@ -786,10 +783,7 @@ private fun DiscoverActionCard(
                 focusedContainerColor = NuvioTheme.colors.FocusBackground
             ),
             border = CardDefaults.border(
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(posterCardStyle.focusedBorderWidth),
-                    shape = cardShape
-                )
+                focusedBorder = NuvioTheme.light.focus
             ),
             scale = CardDefaults.scale(focusedScale = posterCardStyle.focusedScale)
         ) {

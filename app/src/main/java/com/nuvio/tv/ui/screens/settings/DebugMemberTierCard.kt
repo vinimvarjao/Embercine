@@ -81,10 +81,7 @@ internal fun DebugMemberTierCard(
                         } else {
                             Border.None
                         },
-                        focusedBorder = Border(
-                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                            shape = shape
-                        )
+                        focusedBorder = NuvioTheme.light.focus
                     ),
                     shape = CardDefaults.shape(shape),
                     scale = CardDefaults.scale(focusedScale = 1.04f)

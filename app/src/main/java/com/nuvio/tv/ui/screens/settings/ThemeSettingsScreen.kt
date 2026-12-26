@@ -433,7 +433,7 @@ private fun ThemeSwatchChip(
 ) {
     var isFocused by remember { mutableStateOf(false) }
     val palette = remember(theme, customColors) { ThemeColors.getColorPalette(theme, customColors) }
-    val chipShape = RoundedCornerShape(18.dp)
+    val chipShape = RoundedCornerShape(8.dp)
     val label = theme.localizedName()
 
     Card(
@@ -448,14 +448,11 @@ private fun ThemeSwatchChip(
             },
         colors = CardDefaults.colors(
             containerColor = NuvioTheme.colors.Background,
-            focusedContainerColor = NuvioTheme.colors.Background
+            focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = CardDefaults.border(
             border = Border.None,
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = chipShape
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         shape = CardDefaults.shape(chipShape),
         scale = CardDefaults.scale(focusedScale = 1f, pressedScale = 1f)
@@ -508,7 +505,7 @@ private fun SettingsStyleOptionCard(
     modifier: Modifier = Modifier
 ) {
     var isFocused by remember { mutableStateOf(false) }
-    val cardShape = RoundedCornerShape(18.dp)
+    val cardShape = RoundedCornerShape(8.dp)
 
     Card(
         onClick = onClick,
@@ -525,17 +522,14 @@ private fun SettingsStyleOptionCard(
             },
         colors = CardDefaults.colors(
             containerColor = NuvioTheme.colors.Background,
-            focusedContainerColor = NuvioTheme.colors.Background
+            focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = CardDefaults.border(
             border = if (isSelected) Border(
                 border = NuvioTheme.focusRing.border(NuvioTheme.spacing.hairline),
                 shape = cardShape
             ) else Border.None,
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = cardShape
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         shape = CardDefaults.shape(cardShape),
         scale = CardDefaults.scale(focusedScale = 1f, pressedScale = 1f)
@@ -605,5 +599,6 @@ private fun AppTheme.localizedName(): String = when (this) {
     AppTheme.EMERALD -> stringResource(R.string.theme_color_emerald)
     AppTheme.AMBER -> stringResource(R.string.theme_color_amber)
     AppTheme.ROSE -> stringResource(R.string.theme_color_rose)
+    AppTheme.EMBER -> stringResource(R.string.theme_color_ember)
     AppTheme.WHITE -> stringResource(R.string.theme_color_white)
 }

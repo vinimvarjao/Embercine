@@ -217,10 +217,7 @@ fun GenrePickerOptionCard(
                 border = BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.Secondary.copy(alpha = 0.5f)),
                 shape = RoundedCornerShape(NuvioTheme.radii.md)
             ) else Border.None,
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.radii.md)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         shape = CardDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
         scale = CardDefaults.scale(focusedScale = 1.01f)
@@ -400,10 +397,7 @@ fun EmojiPickerContent(
                                             border = BorderStroke(NuvioTheme.spacing.xxs, NuvioTheme.colors.Secondary),
                                             shape = RoundedCornerShape(NuvioTheme.radii.md)
                                         ) else Border.None,
-                                        focusedBorder = Border(
-                                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                            shape = RoundedCornerShape(NuvioTheme.radii.md)
-                                        )
+                                        focusedBorder = NuvioTheme.light.focus
                                     ),
                                     shape = CardDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
                                     scale = CardDefaults.scale(focusedScale = 1.1f)

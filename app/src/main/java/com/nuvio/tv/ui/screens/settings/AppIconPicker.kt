@@ -137,7 +137,8 @@ internal fun AppIconChangeConfirmationDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.action_cancel))
             }
@@ -149,7 +150,8 @@ internal fun AppIconChangeConfirmationDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(android.R.string.ok))
             }
@@ -165,7 +167,7 @@ private fun AppIconOptionCard(
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val shape = RoundedCornerShape(12.dp)
+    val shape = RoundedCornerShape(8.dp)
     Card(
         onClick = { if (enabled) onClick() },
         modifier = modifier
@@ -187,10 +189,7 @@ private fun AppIconOptionCard(
             } else {
                 Border.None
             },
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = shape
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         shape = CardDefaults.shape(shape),
         scale = CardDefaults.scale(focusedScale = 1f, pressedScale = 1f)

@@ -4,6 +4,7 @@ package com.nuvio.tv.ui.screens.plugin
 
 import com.nuvio.tv.ui.theme.NuvioPrimitives
 import com.nuvio.tv.ui.theme.NuvioTheme
+import com.nuvio.tv.ui.theme.screenGround
 
 import android.graphics.Bitmap
 import androidx.activity.compose.BackHandler
@@ -122,7 +123,7 @@ fun PluginScreen(
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(NuvioTheme.colors.Background)
+            .screenGround()
     ) {
         PluginScreenContent(
             uiState = uiState,
@@ -193,7 +194,7 @@ fun PluginScreenContent(
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(NuvioTheme.colors.Background)
+            .screenGround()
     ) {
         Box(
             modifier = Modifier
@@ -386,7 +387,8 @@ fun PluginScreenContent(
                     },
                     modifier = Modifier
                         .focusRequester(deleteDialogFocusRequester)
-                        .semantics { role = Role.Button }
+                        .semantics { role = Role.Button },
+                    border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(stringResource(R.string.plugin_repo_delete_no))
                 }
@@ -400,7 +402,8 @@ fun PluginScreenContent(
                         viewModel.onEvent(PluginUiEvent.RemoveRepository(repo.id))
                         repoPendingDeletion = null
                     },
-                    modifier = Modifier.semantics { role = Role.Button }
+                    modifier = Modifier.semantics { role = Role.Button },
+                    border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(stringResource(R.string.plugin_repo_delete_yes))
                 }
@@ -435,10 +438,7 @@ private fun PluginStreamGroupingCard(
             focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = ClickableSurfaceDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.radii.md)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1.01f)
@@ -501,10 +501,7 @@ private fun PluginsEnabledCard(
             focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = ClickableSurfaceDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.radii.md)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1.01f)
@@ -587,17 +584,14 @@ private fun AddRepositoryInline(
                     modifier = Modifier.weight(1f),
                     colors = ClickableSurfaceDefaults.colors(
                         containerColor = NuvioTheme.colors.BackgroundElevated,
-                        focusedContainerColor = NuvioTheme.colors.BackgroundElevated
+                        focusedContainerColor = NuvioTheme.colors.FocusBackground
                     ),
                     border = ClickableSurfaceDefaults.border(
                         border = Border(
                             border = BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border),
                             shape = RoundedCornerShape(NuvioTheme.radii.md)
                         ),
-                        focusedBorder = Border(
-                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                            shape = RoundedCornerShape(NuvioTheme.radii.md)
-                        )
+                        focusedBorder = NuvioTheme.light.focus
                     ),
                     shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
                     scale = ClickableSurfaceDefaults.scale(focusedScale = 1f)
@@ -666,10 +660,8 @@ private fun AddRepositoryInline(
                         focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                     ),
                     border = ButtonDefaults.border(
-                        focusedBorder = Border(
-                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                            shape = RoundedCornerShape(50)
-                        )
+                        focusedBorder = NuvioTheme.light.focus,
+                        focusedDisabledBorder = NuvioTheme.light.focus
                     )
                 ) {
                     if (isLoading) {
@@ -708,12 +700,9 @@ private fun ManageFromPhoneCard(
             focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = ClickableSurfaceDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(18.dp)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
-        shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(18.dp)),
+        shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(8.dp)),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1.01f)
     ) {
         Row(
@@ -821,10 +810,7 @@ private fun QrCodeOverlay(
                     focusedContainerColor = NuvioTheme.colors.FocusBackground
                 ),
                 border = ClickableSurfaceDefaults.border(
-                    focusedBorder = Border(
-                        border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                        shape = RoundedCornerShape(50)
-                    )
+                    focusedBorder = NuvioTheme.light.focus
                 ),
                 shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(50)),
                 scale = ClickableSurfaceDefaults.scale(focusedScale = 1f)
@@ -993,10 +979,7 @@ private fun ConfirmRepoChangesDialog(
                                 focusedContainerColor = NuvioTheme.colors.FocusBackground
                             ),
                             border = ClickableSurfaceDefaults.border(
-                                focusedBorder = Border(
-                                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                    shape = RoundedCornerShape(50)
-                                )
+                                focusedBorder = NuvioTheme.light.focus
                             ),
                             shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(50))
                         ) {
@@ -1028,10 +1011,7 @@ private fun ConfirmRepoChangesDialog(
                                 focusedContainerColor = NuvioTheme.colors.SecondaryVariant
                             ),
                             border = ClickableSurfaceDefaults.border(
-                                focusedBorder = Border(
-                                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                    shape = RoundedCornerShape(50)
-                                )
+                                focusedBorder = NuvioTheme.light.focus
                             ),
                             shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(50))
                         ) {
@@ -1106,10 +1086,7 @@ private fun ConfirmScraperEnableDialog(
                             focusedContainerColor = NuvioTheme.colors.FocusBackground
                         ),
                         border = ClickableSurfaceDefaults.border(
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(50)
-                            )
+                            focusedBorder = NuvioTheme.light.focus
                         ),
                         shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(50))
                     ) {
@@ -1141,10 +1118,7 @@ private fun ConfirmScraperEnableDialog(
                             focusedContainerColor = NuvioTheme.colors.SecondaryVariant
                         ),
                         border = ClickableSurfaceDefaults.border(
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(50)
-                            )
+                            focusedBorder = NuvioTheme.light.focus
                         ),
                         shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(50))
                     ) {
@@ -1207,12 +1181,12 @@ private fun RepositoryCard(
             }
             .background(
                 color = NuvioTheme.colors.BackgroundCard,
-                shape = RoundedCornerShape(18.dp)
+                shape = RoundedCornerShape(8.dp)
             )
             .border(
                 width = if (isCardFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.none,
                 color = cardBorderColor,
-                shape = RoundedCornerShape(18.dp)
+                shape = RoundedCornerShape(8.dp)
             )
     ) {
         Row(
@@ -1259,10 +1233,7 @@ private fun RepositoryCard(
                             focusedContainerColor = NuvioTheme.colors.FocusBackground
                         ),
                         border = ClickableSurfaceDefaults.border(
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            )
+                            focusedBorder = NuvioTheme.light.focus
                         ),
                         shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
                         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f)
@@ -1301,7 +1272,8 @@ private fun RepositoryCard(
                         focusedContainerColor = NuvioTheme.colors.FocusBackground,
                         focusedContentColor = NuvioTheme.colors.Primary
                     ),
-                    shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                    shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
+                    border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Icon(
                         imageVector = Icons.Default.Refresh,
@@ -1322,7 +1294,8 @@ private fun RepositoryCard(
                         focusedContainerColor = NuvioTheme.colors.FocusBackground,
                         focusedContentColor = NuvioTheme.colors.Error
                     ),
-                    shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                    shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
+                    border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Icon(
                         imageVector = Icons.Default.Delete,
@@ -1371,12 +1344,12 @@ private fun ScraperCard(
             }
             .background(
                 color = NuvioTheme.colors.BackgroundCard,
-                shape = RoundedCornerShape(18.dp)
+                shape = RoundedCornerShape(8.dp)
             )
             .border(
                 width = if (isCardFocused) NuvioTheme.spacing.xxs else NuvioTheme.spacing.none,
                 color = cardBorderColor,
-                shape = RoundedCornerShape(18.dp)
+                shape = RoundedCornerShape(8.dp)
             )
     ) {
         Column(
@@ -1433,7 +1406,8 @@ private fun ScraperCard(
                             focusedContainerColor = NuvioTheme.colors.FocusBackground,
                             focusedContentColor = NuvioTheme.colors.Primary
                         ),
-                        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                        shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
+                        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         if (isTesting) {
                             LoadingIndicator(modifier = Modifier.size(NuvioTheme.spacing.lg))
@@ -1467,10 +1441,7 @@ private fun ScraperCard(
                                 focusedContainerColor = NuvioTheme.colors.FocusBackground
                             ),
                             border = ClickableSurfaceDefaults.border(
-                                focusedBorder = Border(
-                                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                    shape = RoundedCornerShape(NuvioTheme.radii.md)
-                                )
+                                focusedBorder = NuvioTheme.light.focus
                             ),
                             shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
                             scale = ClickableSurfaceDefaults.scale(focusedScale = 1f)

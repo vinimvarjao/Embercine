@@ -324,7 +324,7 @@ fun CatalogSeeAllScreen(
                                     shape = androidx.tv.material3.CardDefaults.shape(shape = cardShape),
                                     colors = androidx.tv.material3.CardDefaults.colors(
                                         containerColor = NuvioTheme.colors.BackgroundCard,
-                                        focusedContainerColor = NuvioTheme.colors.BackgroundCard
+                                        focusedContainerColor = NuvioTheme.colors.FocusBackground
                                     )
                                 ) {
                                     Box(

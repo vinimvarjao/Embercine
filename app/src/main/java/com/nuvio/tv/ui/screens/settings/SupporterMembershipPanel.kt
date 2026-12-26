@@ -100,9 +100,9 @@ internal fun SupporterMembershipPanel(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .clip(RoundedCornerShape(28.dp))
+            .clip(RoundedCornerShape(8.dp))
             .background(MembershipCardColor)
-            .border(NuvioTheme.spacing.hairline, Color.White.copy(alpha = 0.1f), RoundedCornerShape(28.dp))
+            .border(NuvioTheme.spacing.hairline, Color.White.copy(alpha = 0.1f), RoundedCornerShape(8.dp))
             .padding(horizontal = 28.dp, vertical = NuvioTheme.spacing.xxl)
     ) {
         MembershipPanelFront(
@@ -387,7 +387,8 @@ private fun MembershipRefreshButton(
             contentColor = MembershipSecondaryText,
             focusedContentColor = NuvioTheme.colors.Primary
         ),
-        shape = ButtonDefaults.shape(RoundedCornerShape(50))
+        shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         Text(
             text = stringResource(
@@ -418,11 +419,12 @@ private fun MembershipPrimaryButton(
             .fillMaxWidth(),
         colors = ButtonDefaults.colors(
             containerColor = MembershipPrimaryText,
-            focusedContainerColor = NuvioTheme.colors.Primary,
+            focusedContainerColor = NuvioTheme.colors.FocusBackground,
             contentColor = MembershipCardColor,
-            focusedContentColor = NuvioTheme.colors.OnPrimary
+            focusedContentColor = NuvioTheme.colors.TextPrimary
         ),
-        shape = ButtonDefaults.shape(RoundedCornerShape(50))
+        shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         Text(
             text = label,
@@ -478,7 +480,7 @@ private fun MembershipPanelBack(
                 contentDescription = stringResource(R.string.cd_membership_qr),
                 modifier = Modifier
                     .size(220.dp)
-                    .clip(RoundedCornerShape(NuvioTheme.spacing.xl))
+                    .clip(RoundedCornerShape(NuvioTheme.radii.sm))
             )
         } else if (isVisible) {
             Box(Modifier.size(220.dp), contentAlignment = Alignment.Center) {
@@ -498,7 +500,8 @@ private fun MembershipPanelBack(
                 contentColor = NuvioTheme.colors.TextPrimary,
                 focusedContentColor = NuvioTheme.colors.Primary
             ),
-            shape = ButtonDefaults.shape(RoundedCornerShape(50))
+            shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+            border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(
                 text = stringResource(R.string.supporters_contributors_back_button),

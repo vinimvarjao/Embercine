@@ -19,66 +19,63 @@ data class ThemeColorPalette(
     val surface: Color = NuvioPrimitives.neutral875,
     val surfaceVariant: Color = NuvioPrimitives.neutral800,
     val panel: Color = NuvioPrimitives.neutral900,
-    val overlay: Color = Color(0xD9000000),
+    val overlay: Color = Color(0xD90A0807),
     val field: Color = NuvioPrimitives.neutral850,
     val menu: Color = NuvioPrimitives.neutral875,
     val modal: Color = NuvioPrimitives.neutral900,
-    val playerOverlay: Color = Color(0xCC000000)
+    val playerOverlay: Color = Color(0xCC0A0807)
 )
 
 object ThemeColors {
+    val Ember = ThemeColorPalette(
+        secondary = NuvioPrimitives.ember500,
+        secondaryVariant = NuvioPrimitives.ember700,
+        onSecondary = NuvioPrimitives.neutral925,
+        onSecondaryVariant = NuvioPrimitives.neutral925,
+        focusRing = NuvioPrimitives.ember500,
+        focusBackground = Color(0xFF3F3833)
+    )
+
     val Crimson = ThemeColorPalette(
         secondary = NuvioPrimitives.red500,
         secondaryVariant = NuvioPrimitives.red600,
         focusRing = NuvioPrimitives.red300,
-        focusBackground = Color(0xFF3D1A1A),
-        backgroundCard = Color(0xFF241A1A)
+        focusBackground = Color(0xFF3D1A1A)
     )
 
     val Ocean = ThemeColorPalette(
         secondary = NuvioPrimitives.blue500,
         secondaryVariant = NuvioPrimitives.blue700,
         focusRing = NuvioPrimitives.blue300,
-        focusBackground = Color(0xFF1A2D3D),
-        background = Color(0xFF0D0D0F),
-        backgroundElevated = Color(0xFF1A1A1E),
-        backgroundCard = Color(0xFF1A1F24)
+        focusBackground = Color(0xFF1A2D3D)
     )
 
     val Violet = ThemeColorPalette(
         secondary = NuvioPrimitives.violet500,
         secondaryVariant = NuvioPrimitives.violet700,
         focusRing = NuvioPrimitives.violet300,
-        focusBackground = Color(0xFF2D1A3D),
-        background = Color(0xFF0D0D0F),
-        backgroundElevated = Color(0xFF1A1A1E),
-        backgroundCard = Color(0xFF1F1A24)
+        focusBackground = Color(0xFF2D1A3D)
     )
 
     val Emerald = ThemeColorPalette(
         secondary = NuvioPrimitives.green500,
         secondaryVariant = NuvioPrimitives.green700,
         focusRing = NuvioPrimitives.green300,
-        focusBackground = Color(0xFF1A3D1E),
-        backgroundCard = Color(0xFF1A241A)
+        focusBackground = Color(0xFF1A3D1E)
     )
 
     val Amber = ThemeColorPalette(
         secondary = NuvioPrimitives.amber500,
         secondaryVariant = NuvioPrimitives.amber700,
         focusRing = NuvioPrimitives.amber300,
-        focusBackground = Color(0xFF3D2D1A),
-        background = Color(0xFF0F0D0D),
-        backgroundElevated = Color(0xFF1E1A1A),
-        backgroundCard = Color(0xFF24201A)
+        focusBackground = Color(0xFF3D2D1A)
     )
 
     val Rose = ThemeColorPalette(
         secondary = NuvioPrimitives.rose500,
         secondaryVariant = NuvioPrimitives.rose700,
         focusRing = NuvioPrimitives.rose300,
-        focusBackground = Color(0xFF3D1A2D),
-        backgroundCard = Color(0xFF241A1F)
+        focusBackground = Color(0xFF3D1A2D)
     )
 
     val White = ThemeColorPalette(
@@ -87,8 +84,7 @@ object ThemeColors {
         onSecondary = NuvioPrimitives.neutral925,
         onSecondaryVariant = NuvioPrimitives.neutral925,
         focusRing = NuvioPrimitives.white,
-        focusBackground = Color(0xFF303030),
-        backgroundCard = NuvioPrimitives.neutral850
+        focusBackground = Color(0xFF3F3833)
     )
 
     fun getColorPalette(
@@ -102,6 +98,7 @@ object ThemeColors {
             AppTheme.ROSE_GOLD -> SupporterThemeColors.RoseGold
             AppTheme.ARCTIC_BLUE -> SupporterThemeColors.ArcticBlue
             AppTheme.GRAPHITE -> SupporterThemeColors.Graphite
+            AppTheme.EMBER -> Ember
             AppTheme.CRIMSON -> Crimson
             AppTheme.OCEAN -> Ocean
             AppTheme.VIOLET -> Violet

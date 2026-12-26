@@ -694,16 +694,17 @@ private fun TrackingBrandPrimaryButton(
             .fillMaxWidth()
             .height(48.dp),
         colors = ButtonDefaults.colors(
-            containerColor = Color.White,
-            focusedContainerColor = Color.White,
+            containerColor = Color.White.copy(alpha = 0.14f),
+            focusedContainerColor = Color.White.copy(alpha = 0.26f),
             contentColor = TrackingBrandButtonContent,
-            focusedContentColor = TrackingBrandButtonContent,
+            focusedContentColor = NuvioTheme.colors.TextPrimary,
             disabledContainerColor = Color.White.copy(alpha = 0.34f),
             disabledContentColor = Color.White.copy(alpha = 0.7f)
         ),
         scale = ButtonDefaults.scale(focusedScale = 1.02f),
         shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
-        contentPadding = PaddingValues(0.dp)
+        contentPadding = PaddingValues(0.dp),
+        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         Row(
             modifier = Modifier.fillMaxSize(),
@@ -753,7 +754,8 @@ private fun TrackingBrandFooterButton(
             disabledContentColor = Color.White.copy(alpha = 0.38f)
         ),
         scale = ButtonDefaults.scale(focusedScale = 1.02f),
-        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp)
+        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp),
+        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         Box(
             modifier = if (fillContentWidth) Modifier.fillMaxWidth() else Modifier,
@@ -837,7 +839,7 @@ private fun TrackingDialogBrand.cardBrush(): Brush = when (this) {
         colors = listOf(Color(0xFF7D279B), Color(0xFFD61F56), Color(0xFFF22125))
     )
     TrackingDialogBrand.SIMKL -> Brush.linearGradient(
-        colors = listOf(Color(0xFF050505), Color(0xFF292929), NuvioPrimitives.neutral925)
+        colors = listOf(Color(0xFF0A0807), Color(0xFF2B2421), NuvioPrimitives.neutral925)
     )
     TrackingDialogBrand.MDBLIST -> Brush.linearGradient(
         colors = listOf(Color(0xFF173D69), Color(0xFF225C97), Color(0xFF16385D))

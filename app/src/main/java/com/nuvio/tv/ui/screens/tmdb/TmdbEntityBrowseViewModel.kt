@@ -52,7 +52,7 @@ class TmdbEntityBrowseViewModel @Inject constructor(
     private val _uiState = MutableStateFlow<TmdbEntityBrowseUiState>(TmdbEntityBrowseUiState.Loading)
     val uiState: StateFlow<TmdbEntityBrowseUiState> = _uiState.asStateFlow()
 
-    private val _posterCardCornerRadiusDp = MutableStateFlow(12)
+    private val _posterCardCornerRadiusDp = MutableStateFlow(8)
     val posterCardCornerRadiusDp: StateFlow<Int> = _posterCardCornerRadiusDp.asStateFlow()
 
     init {

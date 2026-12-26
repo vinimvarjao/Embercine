@@ -137,10 +137,7 @@ private fun SidebarNavItem(
         ),
         border = CardDefaults.border(
             border = androidx.tv.material3.Border.None,
-            focusedBorder = androidx.tv.material3.Border(
-                border = androidx.compose.foundation.BorderStroke(NuvioStrokes.tokens.focus, borderColor),
-                shape = NavItemShape
-            )
+            focusedBorder = NuvioTheme.light.row
         ),
         shape = CardDefaults.shape(shape = NavItemShape)
     ) {

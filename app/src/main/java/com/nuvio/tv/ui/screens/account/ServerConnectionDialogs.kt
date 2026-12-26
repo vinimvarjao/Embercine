@@ -99,7 +99,8 @@ internal fun ServerOptionsMenuHost(
                 focusedContentColor = NuvioTheme.colors.FocusRing
             ),
             scale = IconButtonDefaults.scale(focusedScale = 1.12f),
-            shape = IconButtonDefaults.shape(shape = CircleShape)
+            shape = IconButtonDefaults.shape(shape = CircleShape),
+            border = IconButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Icon(
                 imageVector = Icons.Default.MoreVert,
@@ -113,7 +114,7 @@ internal fun ServerOptionsMenuHost(
             onDismissRequest = { expanded = false },
             offset = DpOffset(x = 0.dp, y = 12.dp),
             modifier = Modifier.width(320.dp),
-            shape = RoundedCornerShape(14.dp),
+            shape = RoundedCornerShape(8.dp),
             containerColor = NuvioTheme.colors.BackgroundCard,
             tonalElevation = 0.dp,
             shadowElevation = NuvioTheme.spacing.sm,
@@ -183,14 +184,14 @@ private fun ServerMenuItem(
     modifier: Modifier = Modifier
 ) {
     var isFocused by remember { mutableStateOf(false) }
-    val itemColor = if (isFocused) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.TextPrimary
+    val itemColor = NuvioTheme.colors.TextPrimary
 
     DropdownMenuItem(
         modifier = modifier
             .fillMaxWidth()
             .padding(horizontal = 6.dp, vertical = NuvioTheme.spacing.xxs)
             .background(
-                color = if (isFocused) NuvioTheme.colors.Secondary else Color.Transparent,
+                color = if (isFocused) NuvioTheme.colors.FocusBackground else Color.Transparent,
                 shape = RoundedCornerShape(10.dp)
             )
             .border(
@@ -276,7 +277,8 @@ private fun ServerConnectionDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.action_cancel))
             }
@@ -287,7 +289,8 @@ private fun ServerConnectionDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(
                     if (uiState.isDiscovering) {
@@ -355,7 +358,8 @@ private fun ServerTrustConfirmationDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.action_cancel))
             }
@@ -366,7 +370,8 @@ private fun ServerTrustConfirmationDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(
                     if (isSwitching) {
@@ -391,8 +396,8 @@ private fun ServerWarning(server: ServerConfiguration) {
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .border(1.dp, Color(0x66FFB74D), RoundedCornerShape(14.dp))
-            .background(Color(0x1FFF9800), RoundedCornerShape(14.dp))
+            .border(1.dp, Color(0x66FFB74D), RoundedCornerShape(8.dp))
+            .background(Color(0x1FFF9800), RoundedCornerShape(8.dp))
             .padding(NuvioTheme.spacing.md),
         verticalArrangement = Arrangement.spacedBy(NuvioTheme.spacing.xs)
     ) {
@@ -454,7 +459,8 @@ private fun OfficialServerConfirmationDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.action_cancel))
             }
@@ -465,7 +471,8 @@ private fun OfficialServerConfirmationDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(
                     if (isSwitching) {

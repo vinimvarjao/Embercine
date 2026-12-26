@@ -69,7 +69,7 @@ data class LayoutSettingsUiState(
         FocusedPosterTrailerPlaybackTarget.HERO_MEDIA,
     val posterCardWidthDp: Int = 126,
     val posterCardHeightDp: Int = 189,
-    val posterCardCornerRadiusDp: Int = 12,
+    val posterCardCornerRadiusDp: Int = 8,
     val cardDepthStyle: CardDepthStyle = CardDepthStyle(),
     val blurUnwatchedEpisodes: Boolean = false,
     val detailSeasonPostersEnabled: Boolean = false,
@@ -1046,14 +1046,14 @@ class LayoutSettingsViewModel @Inject constructor(
         if (
             _uiState.value.posterCardWidthDp == 126 &&
             _uiState.value.posterCardHeightDp == 189 &&
-            _uiState.value.posterCardCornerRadiusDp == 12
+            _uiState.value.posterCardCornerRadiusDp == 8
         ) {
             return
         }
         viewModelScope.launch {
             layoutPreferenceDataStore.setPosterCardWidthDp(126)
             layoutPreferenceDataStore.setPosterCardHeightDp(189)
-            layoutPreferenceDataStore.setPosterCardCornerRadiusDp(12)
+            layoutPreferenceDataStore.setPosterCardCornerRadiusDp(8)
         }
     }
 

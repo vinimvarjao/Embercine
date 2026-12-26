@@ -9,7 +9,6 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.focusable
@@ -78,7 +77,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
-import androidx.tv.material3.Border
 import androidx.tv.material3.Button
 import androidx.tv.material3.ButtonDefaults
 import androidx.tv.material3.Card
@@ -382,7 +380,8 @@ fun CommentsSection(
                         colors = ButtonDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundCard,
                             contentColor = NuvioTheme.colors.TextPrimary
-                        )
+                        ),
+                        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         Text(stringResource(R.string.action_retry))
                     }
@@ -516,7 +515,8 @@ private fun CommentModeButton(
         colors = ButtonDefaults.colors(
             containerColor = if (selected) NuvioTheme.colors.Secondary else NuvioTheme.colors.BackgroundCard,
             contentColor = if (selected) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.TextPrimary
-        )
+        ),
+        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         Text(text)
     }
@@ -543,13 +543,10 @@ private fun CommentCard(
             .height(230.dp),
         colors = CardDefaults.colors(
             containerColor = NuvioTheme.colors.BackgroundCard,
-            focusedContainerColor = NuvioTheme.colors.BackgroundCard
+            focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = CardDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = shape
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         shape = CardDefaults.shape(shape),
         scale = CardDefaults.scale(focusedScale = 1.02f)
@@ -711,7 +708,8 @@ private fun EpisodeCommentPickerDialog(
                                 } else {
                                     NuvioTheme.colors.TextPrimary
                                 }
-                            )
+                            ),
+                            border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                         ) {
                             Text(
                                 text = if (seasonNumber == 0) {
@@ -752,7 +750,8 @@ private fun EpisodeCommentPickerDialog(
                                 NuvioTheme.colors.BackgroundCard
                             },
                             contentColor = NuvioTheme.colors.TextPrimary
-                        )
+                        ),
+                        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         Text(
                             text = "${selectedEpisodeLabel(episode)}  ${episode.title.localizeEpisodeTitle(androidx.compose.ui.platform.LocalContext.current)}",
@@ -799,9 +798,9 @@ fun CommentOverlay(
                 .background(
                     Brush.linearGradient(
                         colors = listOf(
-                            Color(0xFF070707),
-                            Color(0xFF101010),
-                            Color(0xFF151515)
+                            Color(0xFF0A0807),
+                            Color(0xFF14100E),
+                            Color(0xFF1A1614)
                         )
                     )
                 )

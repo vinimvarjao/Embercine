@@ -3,8 +3,13 @@ package com.nuvio.tv.ui.theme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.ReadOnlyComposable
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.darkColorScheme
@@ -24,7 +29,7 @@ data class NuvioExtendedColors(
 )
 
 val LocalNuvioColors = staticCompositionLocalOf {
-    NuvioColorScheme(ThemeColors.Ocean)
+    NuvioColorScheme(ThemeColors.Ember)
 }
 
 val LocalNuvioExtendedColors = staticCompositionLocalOf {
@@ -33,39 +38,46 @@ val LocalNuvioExtendedColors = staticCompositionLocalOf {
         backgroundCard = Color(0xFF242424),
         textSecondary = Color(0xFFB3B3B3),
         textTertiary = Color(0xFF808080),
-        focusRing = ThemeColors.Ocean.focusRing,
-        focusBackground = ThemeColors.Ocean.focusBackground,
+        focusRing = ThemeColors.Ember.focusRing,
+        focusBackground = ThemeColors.Ember.focusBackground,
         rating = Color(0xFFFFD700)
     )
 }
 
 val LocalNuvioTextStyles = staticCompositionLocalOf { NuvioTextStyles }
 
-val LocalAppTheme = staticCompositionLocalOf { AppTheme.WHITE }
+val LocalAppTheme = staticCompositionLocalOf { AppTheme.EMBER }
 
-val LocalThemePalette = staticCompositionLocalOf { ThemeColors.White }
+val LocalThemePalette = staticCompositionLocalOf { ThemeColors.Ember }
 
 val LocalSettingsUiStyle = staticCompositionLocalOf { SettingsUiStyle.CLASSIC }
 
 val LocalNuvioFocusRingStyle = staticCompositionLocalOf {
-    createFocusRingStyle(ThemeColors.Ocean)
+    createFocusRingStyle(ThemeColors.Ember)
+}
+
+val LocalNuvioLight = staticCompositionLocalOf {
+    NuvioLight(createFocusRingStyle(ThemeColors.Ember), Density(1f), rtl = false)
 }
 
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
 fun NuvioTheme(
-    appTheme: AppTheme = AppTheme.WHITE,
-    appFont: AppFont = AppFont.INTER,
+    appTheme: AppTheme = AppTheme.EMBER,
+    appFont: AppFont = AppFont.ROBOTO,
     amoledMode: Boolean = false,
     amoledSurfacesMode: Boolean = false,
     settingsUiStyle: SettingsUiStyle = SettingsUiStyle.CLASSIC,
     customThemeColors: CustomThemeColors = CustomThemeColors.Default,
     content: @Composable () -> Unit
 ) {
-    val palette = androidx.compose.runtime.remember(appTheme, customThemeColors) {
+    val palette = remember(appTheme, customThemeColors) {
         ThemeColors.getColorPalette(appTheme, customThemeColors)
     }
-    val focusRingStyle = createFocusRingStyle(palette)
+    val focusRingStyle = remember(palette) { createFocusRingStyle(palette) }
+    val density = LocalDensity.current
+    val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+    val light = remember(focusRingStyle, density, rtl) { NuvioLight(focusRingStyle, density, rtl) }
     val colorScheme = NuvioColorScheme(
         palette = palette,
         amoledMode = amoledMode,
@@ -105,7 +117,8 @@ fun NuvioTheme(
         LocalAppTheme provides appTheme,
         LocalThemePalette provides palette,
         LocalSettingsUiStyle provides settingsUiStyle,
-        LocalNuvioFocusRingStyle provides focusRingStyle
+        LocalNuvioFocusRingStyle provides focusRingStyle,
+        LocalNuvioLight provides light
     ) {
         MaterialTheme(
             colorScheme = materialColorScheme,
@@ -167,6 +180,11 @@ object NuvioTheme {
         @Composable
         @ReadOnlyComposable
         get() = LocalNuvioFocusRingStyle.current
+
+    val light: NuvioLight
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalNuvioLight.current
 
     val layout: NuvioLayoutTokens
         get() = NuvioLayout.tokens

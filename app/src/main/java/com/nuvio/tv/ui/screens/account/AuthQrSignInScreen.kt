@@ -397,16 +397,17 @@ internal fun AuthQrLoginPane(
                     modifier = if (focusMainAction) Modifier.focusRequester(initialFocusRequester) else Modifier,
                     colors = ButtonDefaults.colors(
                         containerColor = AuthSecondaryButtonBackground,
-                        focusedContainerColor = Color.White,
+                        focusedContainerColor = Color.White.copy(alpha = 0.26f),
                         contentColor = AuthTextPrimary,
-                        focusedContentColor = Color.Black,
+                        focusedContentColor = NuvioTheme.colors.TextPrimary,
                         disabledContainerColor = AuthSecondaryButtonBackground.copy(alpha = 0.45f)
                     ),
                     border = ButtonDefaults.border(
                         border = androidx.tv.material3.Border(
                             border = androidx.compose.foundation.BorderStroke(1.dp, AuthSecondaryButtonBorder),
-                            shape = RoundedCornerShape(16.dp)
-                        )
+                            shape = RoundedCornerShape(8.dp)
+                        ),
+                        focusedBorder = NuvioTheme.light.focus
                     )
                 ) {
                     Text(
@@ -428,15 +429,16 @@ internal fun AuthQrLoginPane(
                 },
                 colors = ButtonDefaults.colors(
                     containerColor = AuthSecondaryButtonBackground,
-                    focusedContainerColor = Color.White,
+                    focusedContainerColor = Color.White.copy(alpha = 0.26f),
                     contentColor = AuthTextPrimary,
-                    focusedContentColor = Color.Black
+                    focusedContentColor = NuvioTheme.colors.TextPrimary
                 ),
                 border = ButtonDefaults.border(
                     border = androidx.tv.material3.Border(
                         border = androidx.compose.foundation.BorderStroke(1.dp, AuthSecondaryButtonBorder),
-                        shape = RoundedCornerShape(16.dp)
-                    )
+                        shape = RoundedCornerShape(8.dp)
+                    ),
+                    focusedBorder = NuvioTheme.light.focus
                 )
             ) {
                 Text(
@@ -493,14 +495,15 @@ private fun AuthEmailLoginForm(
             enabled = canSignIn,
             modifier = Modifier.fillMaxWidth(),
             colors = ButtonDefaults.colors(
-                containerColor = Color.White,
-                focusedContainerColor = Color.White,
-                contentColor = Color.Black,
-                focusedContentColor = Color.Black,
+                containerColor = Color.White.copy(alpha = 0.14f),
+                focusedContainerColor = Color.White.copy(alpha = 0.26f),
+                contentColor = NuvioTheme.colors.TextPrimary,
+                focusedContentColor = NuvioTheme.colors.TextPrimary,
                 disabledContainerColor = Color.White.copy(alpha = 0.12f),
                 disabledContentColor = AuthTextPrimary.copy(alpha = 0.58f)
             ),
-            shape = ButtonDefaults.shape(RoundedCornerShape(16.dp))
+            shape = ButtonDefaults.shape(RoundedCornerShape(8.dp)),
+            border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Box(
                 modifier = Modifier
@@ -850,14 +853,14 @@ private fun Modifier.authGradientBackground(): Modifier = drawWithCache {
     )
     val brush = Brush.linearGradient(
         colorStops = arrayOf(
-            0f to Color(0xFF21113B),
-            0.14f to Color(0xFF21113B),
-            0.26f to Color(0xFF1A0E2F),
-            0.36f to Color(0xFF130A23),
-            0.48f to Color(0xFF0A060F),
-            0.60f to Color(0xFF050408),
-            0.70f to Color.Black,
-            1f to Color.Black
+            0f to Color(0xFF3A2410),
+            0.14f to Color(0xFF3A2410),
+            0.26f to Color(0xFF2F1E10),
+            0.36f to Color(0xFF241810),
+            0.48f to Color(0xFF1A1410),
+            0.60f to Color(0xFF141110),
+            0.70f to Color(0xFF141110),
+            1f to Color(0xFF141110)
         ),
         start = start,
         end = end

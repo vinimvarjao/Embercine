@@ -2,6 +2,7 @@ package com.nuvio.tv.ui.screens.addon
 
 import com.nuvio.tv.ui.theme.NuvioPrimitives
 import com.nuvio.tv.ui.theme.NuvioTheme
+import com.nuvio.tv.ui.theme.screenGround
 
 import android.graphics.Bitmap
 import androidx.activity.compose.BackHandler
@@ -204,7 +205,7 @@ fun AddonManagerScreen(
         Box(
             modifier = Modifier
                 .fillMaxSize()
-                .background(NuvioTheme.colors.Background),
+                .screenGround(),
             contentAlignment = Alignment.Center
         ) {
             LoadingIndicator()
@@ -439,7 +440,7 @@ fun AddonManagerScreen(
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(NuvioTheme.colors.Background)
+            .screenGround()
     ) {
         TvReorderList(
             items = addonRows,
@@ -506,17 +507,14 @@ fun AddonManagerScreen(
                                         .focusRequester(surfaceFocusRequester),
                                     colors = ClickableSurfaceDefaults.colors(
                                         containerColor = NuvioTheme.colors.BackgroundElevated,
-                                        focusedContainerColor = NuvioTheme.colors.BackgroundElevated
+                                        focusedContainerColor = NuvioTheme.colors.FocusBackground
                                     ),
                                     border = ClickableSurfaceDefaults.border(
                                         border = Border(
                                             border = BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border),
                                             shape = RoundedCornerShape(NuvioTheme.radii.md)
                                         ),
-                                        focusedBorder = Border(
-                                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                            shape = RoundedCornerShape(NuvioTheme.radii.md)
-                                        )
+                                        focusedBorder = NuvioTheme.light.focus
                                     ),
                                     shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
                                     scale = ClickableSurfaceDefaults.scale(focusedScale = 1f)
@@ -585,7 +583,8 @@ fun AddonManagerScreen(
                                         focusedContainerColor = NuvioTheme.colors.FocusBackground,
                                         focusedContentColor = NuvioTheme.colors.Primary
                                     ),
-                                    shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+                                    shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
+                                    border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                                 ) {
                                     Text(text = if (uiState.isInstalling) stringResource(R.string.addon_installing) else stringResource(R.string.addon_install_btn))
                                 }
@@ -774,7 +773,8 @@ fun AddonManagerScreen(
                         onClick = dismissDeleteDialog,
                         modifier = Modifier
                             .focusRequester(deleteDialogFocusRequester)
-                            .semantics { role = Role.Button }
+                            .semantics { role = Role.Button },
+                        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         Text(stringResource(R.string.addon_delete_no))
                     }
@@ -791,7 +791,8 @@ fun AddonManagerScreen(
                             viewModel.removeAddon(addonUrl)
                             addonUrlPendingDeletion = null
                         },
-                        modifier = Modifier.semantics { role = Role.Button }
+                        modifier = Modifier.semantics { role = Role.Button },
+                        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) {
                         Text(stringResource(R.string.addon_delete_yes))
                     }
@@ -881,12 +882,9 @@ private fun ManageFromPhoneCard(
             focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = ClickableSurfaceDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(18.dp)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
-        shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(18.dp)),
+        shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(8.dp)),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1.01f)
     ) {
         Row(
@@ -947,12 +945,9 @@ private fun RefreshAddonsEntryCard(
             focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = ClickableSurfaceDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(18.dp)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
-        shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(18.dp)),
+        shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(8.dp)),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1.01f)
     ) {
         Row(
@@ -1075,10 +1070,7 @@ internal fun QrCodeOverlay(
                     focusedContainerColor = NuvioTheme.colors.FocusBackground
                 ),
                 border = ClickableSurfaceDefaults.border(
-                    focusedBorder = Border(
-                        border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                        shape = RoundedCornerShape(50)
-                    )
+                    focusedBorder = NuvioTheme.light.focus
                 ),
                 shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(50)),
                 scale = ClickableSurfaceDefaults.scale(focusedScale = 1f)
@@ -1341,10 +1333,7 @@ internal fun ConfirmAddonChangesDialog(
                                 focusedContainerColor = NuvioTheme.colors.FocusBackground
                             ),
                             border = ClickableSurfaceDefaults.border(
-                                focusedBorder = Border(
-                                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                    shape = RoundedCornerShape(50)
-                                )
+                                focusedBorder = NuvioTheme.light.focus
                             ),
                             shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(50))
                         ) {
@@ -1377,10 +1366,7 @@ internal fun ConfirmAddonChangesDialog(
                                 focusedContainerColor = NuvioTheme.colors.SecondaryVariant
                             ),
                             border = ClickableSurfaceDefaults.border(
-                                focusedBorder = Border(
-                                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                    shape = RoundedCornerShape(50)
-                                )
+                                focusedBorder = NuvioTheme.light.focus
                             ),
                             shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(50))
                         ) {
@@ -1422,13 +1408,10 @@ private fun AddonCard(
                 .animateContentSize(),
             colors = ClickableSurfaceDefaults.colors(
                 containerColor = NuvioTheme.colors.BackgroundCard,
-                focusedContainerColor = NuvioTheme.colors.BackgroundCard
+                focusedContainerColor = NuvioTheme.colors.FocusBackground
             ),
             border = ClickableSurfaceDefaults.border(
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                    shape = RoundedCornerShape(NuvioTheme.radii.md)
-                )
+                focusedBorder = NuvioTheme.light.focus
             ),
             shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
             scale = ClickableSurfaceDefaults.scale(focusedScale = 1f)
@@ -1563,10 +1546,7 @@ private fun AddonCardContent(
                             focusedContentColor = NuvioTheme.colors.Error
                         ),
                         border = ButtonDefaults.border(
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            ),
+                            focusedBorder = NuvioTheme.light.focus,
                             focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
                         ),
                         shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
@@ -1623,10 +1603,7 @@ private fun AddonEnabledToggle(
             focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = ClickableSurfaceDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.radii.md)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f)
@@ -1665,10 +1642,7 @@ private fun AddonReorderButton(
             focusedContentColor = if (isMoving) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.Primary
         ),
         border = ButtonDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.radii.md)
-            ),
+            focusedBorder = NuvioTheme.light.focus,
             focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
         ),
         shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))

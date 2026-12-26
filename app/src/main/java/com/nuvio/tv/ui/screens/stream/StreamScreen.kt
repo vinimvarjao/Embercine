@@ -951,7 +951,7 @@ private fun RightStreamSection(
                     )
                     .background(
                         if (hazeState != null) {
-                            Color(0xFF1C1C1E).copy(alpha = 0.65f)
+                            Color(0xFF1D1917).copy(alpha = 0.65f)
                         } else {
                             NuvioTheme.colors.BackgroundCard.copy(alpha = 0.5f)
                         }
@@ -963,9 +963,9 @@ private fun RightStreamSection(
                         modifier = Modifier
                             .padding(bottom = NuvioTheme.spacing.sm)
                             .height(36.dp)
-                            .clip(RoundedCornerShape(20.dp))
+                            .clip(RoundedCornerShape(8.dp))
                             .background(NuvioTheme.colors.BackgroundCard)
-                            .border(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border, RoundedCornerShape(20.dp))
+                            .border(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border, RoundedCornerShape(8.dp))
                             .padding(horizontal = NuvioTheme.spacing.lg),
                         contentAlignment = Alignment.Center
                     ) {
@@ -1099,13 +1099,10 @@ private fun ErrorState(
             modifier = Modifier.onFocusChanged { isFocused = it.isFocused },
             colors = CardDefaults.colors(
                 containerColor = NuvioTheme.colors.BackgroundCard,
-                focusedContainerColor = NuvioTheme.colors.Secondary
+                focusedContainerColor = NuvioTheme.colors.FocusBackground
             ),
             border = CardDefaults.border(
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                    shape = RoundedCornerShape(NuvioTheme.radii.sm)
-                )
+                focusedBorder = NuvioTheme.light.focus
             ),
             shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.sm)),
             scale = CardDefaults.scale(focusedScale = 1.02f)
@@ -1113,7 +1110,7 @@ private fun ErrorState(
             Text(
                 text = stringResource(R.string.stream_retry),
                 style = MaterialTheme.typography.labelLarge,
-                color = if (isFocused) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.TextPrimary,
+                color = NuvioTheme.colors.TextPrimary,
                 modifier = Modifier.padding(horizontal = 20.dp, vertical = 10.dp)
             )
         }
@@ -1468,15 +1465,12 @@ private fun StreamCard(
             } else Modifier),
         colors = CardDefaults.colors(
             containerColor = NuvioTheme.colors.BackgroundElevated,
-            focusedContainerColor = NuvioTheme.colors.BackgroundElevated
+            focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         shape = CardDefaults.shape(shape = cardShape),
         border = CardDefaults.border(
             border = outlineBorder(outlined, cardShape),
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = cardShape
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         scale = CardDefaults.scale(focusedScale = 1f)
     ) {
@@ -1648,13 +1642,10 @@ internal fun PlayerChoiceDialog(
                             .onFocusChanged { internalFocused = it.isFocused },
                         colors = CardDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundElevated,
-                            focusedContainerColor = NuvioTheme.colors.Secondary
+                            focusedContainerColor = NuvioTheme.colors.FocusBackground
                         ),
                         border = CardDefaults.border(
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            )
+                            focusedBorder = NuvioTheme.light.focus
                         ),
                         shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.md)),
                         scale = CardDefaults.scale(focusedScale = 1.05f)
@@ -1662,7 +1653,7 @@ internal fun PlayerChoiceDialog(
                         Text(
                             text = stringResource(R.string.stream_player_internal),
                             style = MaterialTheme.typography.titleMedium,
-                            color = if (internalFocused) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.TextPrimary,
+                            color = NuvioTheme.colors.TextPrimary,
                             modifier = Modifier
                                 .padding(horizontal = NuvioTheme.spacing.lg, vertical = 14.dp)
                                 .fillMaxWidth(),
@@ -1678,13 +1669,10 @@ internal fun PlayerChoiceDialog(
                             .onFocusChanged { externalFocused = it.isFocused },
                         colors = CardDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundElevated,
-                            focusedContainerColor = NuvioTheme.colors.Secondary
+                            focusedContainerColor = NuvioTheme.colors.FocusBackground
                         ),
                         border = CardDefaults.border(
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            )
+                            focusedBorder = NuvioTheme.light.focus
                         ),
                         shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.md)),
                         scale = CardDefaults.scale(focusedScale = 1.05f)
@@ -1692,7 +1680,7 @@ internal fun PlayerChoiceDialog(
                         Text(
                             text = stringResource(R.string.stream_player_external),
                             style = MaterialTheme.typography.titleMedium,
-                            color = if (externalFocused) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.TextPrimary,
+                            color = NuvioTheme.colors.TextPrimary,
                             modifier = Modifier
                                 .padding(horizontal = NuvioTheme.spacing.lg, vertical = 14.dp)
                                 .fillMaxWidth(),

@@ -63,7 +63,7 @@ fun SyncCodeClaimScreen(
                 .fillMaxWidth(0.5f)
                 .background(
                     color = NuvioTheme.colors.BackgroundElevated,
-                    shape = RoundedCornerShape(20.dp)
+                    shape = RoundedCornerShape(8.dp)
                 )
                 .padding(NuvioTheme.spacing.xxl),
             horizontalAlignment = Alignment.CenterHorizontally
@@ -119,7 +119,8 @@ fun SyncCodeClaimScreen(
                         focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                     ),
                     shape = ButtonDefaults.shape(RoundedCornerShape(50)),
-                    modifier = Modifier.fillMaxWidth()
+                    modifier = Modifier.fillMaxWidth(),
+                    border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(stringResource(R.string.sync_claim_done), modifier = Modifier.padding(vertical = NuvioTheme.spacing.xs))
                 }
@@ -187,7 +188,8 @@ fun SyncCodeClaimScreen(
                         focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                     ),
                     shape = ButtonDefaults.shape(RoundedCornerShape(50)),
-                    modifier = Modifier.fillMaxWidth()
+                    modifier = Modifier.fillMaxWidth(),
+                    border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(
                         text = if (uiState.isLoading) stringResource(R.string.sync_claim_linking) else stringResource(R.string.sync_claim_title),

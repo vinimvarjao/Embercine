@@ -109,12 +109,12 @@ internal fun SubtitleTimingDialog(
     Box(
         modifier = modifier
             .fillMaxWidth(if (stage == SyncStage.PICK_LINE) 0.94f else 0.6f)
-            .clip(RoundedCornerShape(NuvioTheme.spacing.xl))
+            .clip(RoundedCornerShape(NuvioTheme.radii.sm))
             .background(
                 if (stage == SyncStage.PICK_LINE) {
-                    Color(0x2E090909)
+                    Color(0x2E0D0A09)
                 } else {
-                    Color(0x47090909)
+                    Color(0x470D0A09)
                 }
             )
             .padding(
@@ -173,7 +173,7 @@ private fun SyncPromptPanel(
                 containerColor = Color.White.copy(alpha = 0.14f),
                 focusedContainerColor = Color.White.copy(alpha = 0.26f)
             ),
-            shape = CardDefaults.shape(RoundedCornerShape(14.dp))
+            shape = CardDefaults.shape(RoundedCornerShape(8.dp))
         ) {
             Text(
                 text = stringResource(R.string.subtitle_timing_sync_button),

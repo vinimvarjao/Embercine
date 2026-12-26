@@ -70,7 +70,7 @@ fun StartupSplashScreen(
             )
         } else if (!skipGradient) {
             val (verticalBrush, horizontalBrush) = remember(avatarColor) {
-                val baseBg = Color(0xFF121212)
+                val baseBg = Color(0xFF141110)
                 val baseBgElevated = NuvioPrimitives.neutral875
                 val gradientTop = lerp(baseBgElevated, avatarColor, 0.3f)
                 val gradientMid = lerp(baseBg, avatarColor, 0.14f)

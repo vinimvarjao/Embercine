@@ -143,7 +143,7 @@ data class LibraryUiState(
     val isNuvioAccount: Boolean = false,
     val isSourceAvailable: Boolean = false,
     val posterCardWidthDp: Int = 126,
-    val posterCardCornerRadiusDp: Int = 12,
+    val posterCardCornerRadiusDp: Int = 8,
     val isLoading: Boolean = true,
     val isSyncing: Boolean = false,
     val errorMessage: String? = null,

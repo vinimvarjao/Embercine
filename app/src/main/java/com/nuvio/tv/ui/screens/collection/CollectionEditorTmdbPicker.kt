@@ -200,7 +200,8 @@ fun TmdbSourcePickerContent(
                                 focusedContentColor = NuvioTheme.colors.Primary
                             ),
                             shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
-                            scale = ButtonDefaults.scale(focusedScale = 1f)
+                            scale = ButtonDefaults.scale(focusedScale = 1f),
+                            border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                         ) {
                             Text(tmdbModeLabel(mode))
                         }
@@ -790,14 +791,8 @@ fun TmdbActionButton(
             focusedContentColor = if (primary) NuvioTheme.colors.OnSecondaryVariant else NuvioTheme.colors.Primary
         ),
         border = ButtonDefaults.border(
-            focusedBorder = Border(
-                border = if (primary) {
-                    BorderStroke(NuvioTheme.spacing.xxs, NuvioTheme.colors.SecondaryVariant)
-                } else {
-                    NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs)
-                },
-                shape = RoundedCornerShape(NuvioTheme.radii.md)
-            )
+            focusedBorder = NuvioTheme.light.focus,
+            focusedDisabledBorder = NuvioTheme.light.focus
         ),
         shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
         scale = ButtonDefaults.scale(focusedScale = 1f)
@@ -1027,7 +1022,8 @@ fun TmdbChoiceButton(
             focusedContentColor = NuvioTheme.colors.Primary
         ),
         shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
-        scale = ButtonDefaults.scale(focusedScale = 1f)
+        scale = ButtonDefaults.scale(focusedScale = 1f),
+        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         Text(label)
     }
@@ -1046,10 +1042,7 @@ fun TmdbPickerCard(title: String, subtitle: String, onClick: () -> Unit) {
             focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = CardDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.radii.md)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         shape = CardDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
         scale = CardDefaults.scale(focusedScale = 1f)

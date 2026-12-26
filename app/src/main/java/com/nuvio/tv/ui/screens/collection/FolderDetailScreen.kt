@@ -613,7 +613,7 @@ private fun TabbedGridContent(
                                 shape = CardDefaults.shape(shape = cardShape),
                                 colors = CardDefaults.colors(
                                     containerColor = NuvioTheme.colors.BackgroundCard,
-                                    focusedContainerColor = NuvioTheme.colors.BackgroundCard
+                                    focusedContainerColor = NuvioTheme.colors.FocusBackground
                                 )
                             ) {
                                 Box(

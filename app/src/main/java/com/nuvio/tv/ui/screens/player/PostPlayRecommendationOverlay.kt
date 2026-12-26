@@ -71,7 +71,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
-import androidx.tv.material3.Border
 import androidx.tv.material3.Button
 import androidx.tv.material3.ButtonDefaults
 import androidx.tv.material3.Icon
@@ -727,15 +726,13 @@ private fun PostPlayRecommendationNavigationButton(
             .focusRequester(focusRequester),
         colors = IconButtonDefaults.colors(
             containerColor = NuvioTheme.colors.BackgroundCard,
-            focusedContainerColor = NuvioTheme.colors.Secondary,
+            focusedContainerColor = NuvioTheme.colors.FocusBackground,
             contentColor = NuvioTheme.colors.TextPrimary,
-            focusedContentColor = NuvioTheme.colors.OnSecondary
+            focusedContentColor = NuvioTheme.colors.TextPrimary
         ),
         border = IconButtonDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = CircleShape
-            )
+            focusedBorder = NuvioTheme.light.focus,
+            focusedDisabledBorder = NuvioTheme.light.focus
         ),
         shape = IconButtonDefaults.shape(shape = CircleShape)
     ) {
@@ -757,7 +754,7 @@ private fun PostPlayRecommendationButton(
     focusRequester: FocusRequester,
     modifier: Modifier = Modifier
 ) {
-    val shape = RoundedCornerShape(NuvioTheme.spacing.xxl)
+    val shape = RoundedCornerShape(NuvioTheme.radii.sm)
     var longPressTriggered by remember { mutableStateOf(false) }
     val longPressKeyTracker = rememberLongPressKeyTracker()
     Button(
@@ -801,17 +798,15 @@ private fun PostPlayRecommendationButton(
                 false
             },
         colors = ButtonDefaults.colors(
-            containerColor = if (primary) Color.White else NuvioTheme.colors.BackgroundCard,
-            focusedContainerColor = if (primary) Color.White else NuvioTheme.colors.Secondary,
-            contentColor = if (primary) Color.Black else NuvioTheme.colors.TextPrimary,
-            focusedContentColor = if (primary) Color.Black else NuvioTheme.colors.OnSecondary
+            containerColor = if (primary) Color.White.copy(alpha = 0.14f) else NuvioTheme.colors.BackgroundCard,
+            focusedContainerColor = Color.White.copy(alpha = 0.26f),
+            contentColor = NuvioTheme.colors.TextPrimary,
+            focusedContentColor = NuvioTheme.colors.TextPrimary
         ),
         shape = ButtonDefaults.shape(shape = shape),
         border = ButtonDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = shape
-            )
+            focusedBorder = NuvioTheme.light.focus,
+            focusedDisabledBorder = NuvioTheme.light.focus
         ),
         contentPadding = PaddingValues(
             horizontal = NuvioTheme.spacing.lg,

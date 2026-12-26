@@ -101,13 +101,13 @@ import com.nuvio.tv.ui.theme.NuvioRadii
 import com.nuvio.tv.ui.util.rememberRawSvgPainter
 
 internal val SettingsContainerRadius = NuvioComponents.tokens.settings.containerRadius
-internal val SettingsPillRadius = NuvioRadii.tokens.full
+internal val SettingsPillRadius = NuvioRadii.tokens.sm
 internal val SettingsSecondaryCardRadius = NuvioComponents.tokens.settings.secondaryCardRadius
 internal val SettingsRailItemHeight = NuvioComponents.tokens.settings.railItemHeight
 
-internal val SettingsZenRowShape = RoundedCornerShape(12.dp)
+internal val SettingsZenRowShape = RoundedCornerShape(8.dp)
 internal val SettingsHorizonRowShape = RoundedCornerShape(10.dp)
-internal val SettingsHorizonGroupShape = RoundedCornerShape(16.dp)
+internal val SettingsHorizonGroupShape = RoundedCornerShape(8.dp)
 
 @Composable
 @androidx.compose.runtime.ReadOnlyComposable
@@ -168,8 +168,8 @@ internal fun settingsRowColors(): CardColors = if (isFlatSettingsStyle()) {
     )
 } else {
     CardDefaults.colors(
-        containerColor = NuvioTheme.colors.Background,
-        focusedContainerColor = NuvioTheme.colors.Background
+        containerColor = Color.Transparent,
+        focusedContainerColor = NuvioTheme.colors.FocusBackground
     )
 }
 
@@ -181,10 +181,7 @@ internal fun settingsRowBorder(
     CardDefaults.border(border = Border.None, focusedBorder = Border.None)
 } else {
     CardDefaults.border(
-        focusedBorder = Border(
-            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs, alpha = contentAlpha),
-            shape = shape
-        )
+        focusedBorder = NuvioTheme.light.focus(contentAlpha)
     )
 }
 
@@ -345,13 +342,6 @@ internal fun SettingsWorkspaceSurface(
     } else {
         Box(
             modifier = modifier
-                .clip(RoundedCornerShape(SettingsContainerRadius))
-                .background(NuvioTheme.colors.BackgroundElevated)
-                .border(
-                    width = NuvioTheme.spacing.hairline,
-                    color = NuvioTheme.colors.Border,
-                    shape = RoundedCornerShape(SettingsContainerRadius)
-                )
                 .padding(20.dp),
             content = content
         )
@@ -401,23 +391,17 @@ internal fun SettingsRailButton(
         colors = CardDefaults.colors(
             containerColor = when {
                 zen -> Color.Transparent
-                showSelected -> NuvioTheme.colors.BackgroundCard
-                else -> NuvioTheme.colors.Background
+                showSelected -> Color.White.copy(alpha = 0.07f)
+                else -> Color.Transparent
             },
-            focusedContainerColor = if (zen) settingsFocusFillColor() else NuvioTheme.colors.BackgroundCard
+            focusedContainerColor = if (zen) settingsFocusFillColor() else NuvioTheme.colors.FocusBackground
         ),
         border = if (zen) {
             CardDefaults.border(border = Border.None, focusedBorder = Border.None)
         } else {
             CardDefaults.border(
-                border = if (showSelected) Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.hairline),
-                    shape = RoundedCornerShape(SettingsPillRadius)
-                ) else Border.None,
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                    shape = RoundedCornerShape(SettingsPillRadius)
-                )
+                border = Border.None,
+                focusedBorder = NuvioTheme.light.row
             )
         },
         shape = CardDefaults.shape(railShape),
@@ -707,14 +691,7 @@ internal fun SettingsGroupCard(
         SettingsUiStyle.CLASSIC -> Column(
             modifier = modifier
                 .fillMaxWidth()
-                .clip(settingsGroupShape())
-                .background(NuvioTheme.colors.BackgroundCard)
-                .border(
-                    width = NuvioTheme.spacing.hairline,
-                    color = NuvioTheme.colors.Border,
-                    shape = settingsGroupShape()
-                )
-                .padding(14.dp),
+                .padding(horizontal = 14.dp, vertical = 10.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
             if (!title.isNullOrBlank()) {
@@ -1202,7 +1179,8 @@ internal fun SettingsDialogActionButton(
         colors = ButtonDefaults.colors(
             containerColor = if (primary) NuvioTheme.colors.FocusBackground else NuvioTheme.colors.BackgroundCard,
             contentColor = NuvioTheme.colors.TextPrimary
-        )
+        ),
+        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         Text(
             text = text,
@@ -1246,12 +1224,12 @@ internal fun SettingsChoiceChip(
                 zen && selected -> NuvioTheme.colors.Secondary.copy(alpha = 0.18f)
                 zen -> Color.Transparent
                 selected -> NuvioTheme.colors.FocusRing.copy(alpha = 0.2f)
-                else -> NuvioTheme.colors.Background
+                else -> Color.White.copy(alpha = 0.06f)
             },
             focusedContainerColor = when {
                 zen -> settingsFocusFillColor()
-                selected -> NuvioTheme.colors.FocusRing.copy(alpha = 0.2f)
-                else -> NuvioTheme.colors.Background
+                selected -> NuvioTheme.colors.FocusRing.copy(alpha = 0.3f)
+                else -> NuvioTheme.colors.FocusBackground
             }
         ),
         border = if (zen) {
@@ -1267,14 +1245,8 @@ internal fun SettingsChoiceChip(
             )
         } else {
             CardDefaults.border(
-                border = if (selected) Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.hairline),
-                    shape = RoundedCornerShape(SettingsPillRadius)
-                ) else Border.None,
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.hairline),
-                    shape = RoundedCornerShape(SettingsPillRadius)
-                )
+                border = Border.None,
+                focusedBorder = NuvioTheme.light.focus
             )
         },
         shape = CardDefaults.shape(RoundedCornerShape(SettingsPillRadius)),

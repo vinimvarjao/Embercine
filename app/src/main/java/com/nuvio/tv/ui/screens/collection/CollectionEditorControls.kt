@@ -178,17 +178,14 @@ fun NuvioTextField(
         modifier = modifier.focusRequester(surfaceFocusRequester),
         colors = ClickableSurfaceDefaults.colors(
             containerColor = NuvioTheme.colors.BackgroundElevated,
-            focusedContainerColor = NuvioTheme.colors.BackgroundElevated
+            focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = ClickableSurfaceDefaults.border(
             border = Border(
                 border = BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border),
                 shape = RoundedCornerShape(NuvioTheme.radii.md)
             ),
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.radii.md)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f)
@@ -255,10 +252,7 @@ fun NuvioButton(
             focusedContentColor = NuvioTheme.colors.Primary
         ),
         border = ButtonDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.radii.md)
-            ),
+            focusedBorder = NuvioTheme.light.focus,
             focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
         ),
         shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
@@ -299,7 +293,8 @@ internal fun UnsavedChangesDialog(
                 onClick = onDiscard,
                 enabled = !isSaving,
                 modifier = (if (canSave) Modifier else Modifier.focusRequester(primaryFocusRequester))
-                    .semantics { role = Role.Button }
+                    .semantics { role = Role.Button },
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.collections_cancel))
             }
@@ -309,7 +304,8 @@ internal fun UnsavedChangesDialog(
                     enabled = !isSaving,
                     modifier = Modifier
                         .focusRequester(primaryFocusRequester)
-                        .semantics { role = Role.Button }
+                        .semantics { role = Role.Button },
+                    border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(stringResource(R.string.collections_editor_save))
                 }

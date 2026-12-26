@@ -109,7 +109,7 @@ internal fun SubtitleStyleSidePanel(
             .width(760.dp)
             .height(330.dp)
             .clip(RoundedCornerShape(bottomStart = 20.dp, bottomEnd = 20.dp))
-            .background(Color(0xFF101010))
+            .background(Color(0xFF14100E))
             .padding(start = NuvioTheme.spacing.lg, end = NuvioTheme.spacing.lg, top = 22.dp, bottom = 10.dp)
     ) {
         Box(
@@ -370,7 +370,7 @@ private fun SubtitleStyleSection(
 ) {
     Box(
         modifier = modifier
-            .clip(RoundedCornerShape(14.dp))
+            .clip(RoundedCornerShape(8.dp))
             .background(Color.White.copy(alpha = 0.06f))
             .padding(NuvioTheme.spacing.md)
     ) {
@@ -440,7 +440,8 @@ private fun SubtitleStyleStepperButton(
             contentColor = Color.White,
             focusedContentColor = Color.White
         ),
-        shape = IconButtonDefaults.shape(shape = RoundedCornerShape(10.dp))
+        shape = IconButtonDefaults.shape(shape = RoundedCornerShape(10.dp)),
+        border = IconButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         Icon(icon, contentDescription = contentDescription, modifier = Modifier.size(NuvioTheme.spacing.lg))
     }
@@ -499,7 +500,8 @@ private fun SubtitleStyleColorChip(
             contentColor = if (isLight) Color.Black else Color.White,
             focusedContentColor = if (isLight) Color.Black else Color.White
         ),
-        shape = IconButtonDefaults.shape(shape = CircleShape)
+        shape = IconButtonDefaults.shape(shape = CircleShape),
+        border = IconButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         if (isSelected) {
             Icon(Icons.Default.Check, contentDescription = null, modifier = Modifier.size(15.dp))

@@ -40,6 +40,7 @@ import java.util.WeakHashMap
 import com.nuvio.tv.ui.screens.detail.MetaDetailsScreen
 import com.nuvio.tv.ui.screens.tmdb.TmdbEntityBrowseScreen
 import com.nuvio.tv.ui.theme.NuvioTheme
+import com.nuvio.tv.ui.theme.screenGround
 
 internal const val DETAIL_CHILD_IDLE = "detail_child_idle"
 
@@ -133,7 +134,7 @@ internal fun DetailChildHost(
             Box(
                 modifier = Modifier
                     .fillMaxSize()
-                    .background(NuvioTheme.colors.Background)
+                    .screenGround()
             )
         }
         CompositionLocalProvider(LocalDetailChildOverlayVisible provides false) {
@@ -158,7 +159,7 @@ internal fun DetailChildHost(
                         }
                     )
                 ) {
-                    Box(modifier = Modifier.fillMaxSize().background(NuvioTheme.colors.Background)) {
+                    Box(modifier = Modifier.fillMaxSize().screenGround()) {
                         CastDetailScreen(
                             onBackPress = { childNav.popBackStack() },
                             onNavigateToDetail = { itemId, itemType, addonBaseUrl ->
@@ -179,7 +180,7 @@ internal fun DetailChildHost(
                         }
                     )
                 ) {
-                    Box(modifier = Modifier.fillMaxSize().background(NuvioTheme.colors.Background)) {
+                    Box(modifier = Modifier.fillMaxSize().screenGround()) {
                         TmdbEntityBrowseScreen(
                             onBackPress = { childNav.popBackStack() },
                             onNavigateToDetail = { itemId, itemType, addonBaseUrl ->

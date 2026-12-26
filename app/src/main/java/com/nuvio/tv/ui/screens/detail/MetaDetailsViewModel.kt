@@ -161,7 +161,7 @@ class MetaDetailsViewModel @Inject constructor(
         }.stateIn(viewModelScope, SharingStarted.Eagerly, _uiState.value)
     }
 
-    private val _posterCardCornerRadiusDp = MutableStateFlow(12)
+    private val _posterCardCornerRadiusDp = MutableStateFlow(8)
     val posterCardCornerRadiusDp: StateFlow<Int> = _posterCardCornerRadiusDp.asStateFlow()
 
     private val localizedContext: Context

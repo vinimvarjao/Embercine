@@ -48,6 +48,7 @@ import com.nuvio.tv.domain.model.CalendarViewMode
 import com.nuvio.tv.ui.screens.home.NextUpInfo
 import com.nuvio.tv.ui.theme.NuvioMotion
 import com.nuvio.tv.ui.theme.NuvioTheme
+import com.nuvio.tv.ui.theme.screenGround
 
 @Composable
 fun CalendarScreen(
@@ -66,7 +67,7 @@ fun CalendarScreen(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(NuvioTheme.colors.Background)
+            .screenGround()
             .padding(top = NuvioTheme.spacing.xl)
     ) {
         CalendarHeader(
@@ -169,7 +170,8 @@ private fun ViewModeSwitcher(
                     .semantics {
                         role = Role.Tab
                         this.selected = isSelected
-                    }
+                    },
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Icon(
                     imageVector = when (mode) {

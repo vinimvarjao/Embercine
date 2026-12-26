@@ -378,7 +378,7 @@ fun SkeletonPill(
         modifier = Modifier
             .width(width)
             .height(height)
-            .clip(RoundedCornerShape(NuvioTheme.spacing.xxl))
+            .clip(RoundedCornerShape(NuvioTheme.radii.sm))
             .background(brush)
     )
 }
@@ -474,7 +474,7 @@ private fun ShimmerPill(
         modifier = Modifier
             .width(width)
             .height(height)
-            .clip(RoundedCornerShape(NuvioTheme.spacing.xxl))
+            .clip(RoundedCornerShape(NuvioTheme.radii.sm))
             .shimmerBackground(shimmer)
     )
 }

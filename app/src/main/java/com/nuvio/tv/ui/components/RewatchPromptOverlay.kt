@@ -32,7 +32,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import androidx.tv.material3.Border
 import androidx.tv.material3.Card
 import androidx.tv.material3.CardDefaults
 import androidx.tv.material3.ExperimentalTvMaterial3Api
@@ -150,13 +149,10 @@ private fun RewatchQuestion(
                             .focusProperties { canFocus = allowDeclineFocus },
                         colors = CardDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundElevated,
-                            focusedContainerColor = NuvioTheme.colors.BackgroundElevated
+                            focusedContainerColor = NuvioTheme.colors.FocusBackground
                         ),
                         border = CardDefaults.border(
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            )
+                            focusedBorder = NuvioTheme.light.focus
                         ),
                         shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.md)),
                         scale = CardDefaults.scale(focusedScale = 1.05f)
@@ -182,13 +178,10 @@ private fun RewatchQuestion(
                             .onFocusChanged { startFocused = it.isFocused },
                         colors = CardDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundElevated,
-                            focusedContainerColor = NuvioTheme.colors.Secondary
+                            focusedContainerColor = NuvioTheme.colors.FocusBackground
                         ),
                         border = CardDefaults.border(
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            )
+                            focusedBorder = NuvioTheme.light.focus
                         ),
                         shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.md)),
                         scale = CardDefaults.scale(focusedScale = 1.05f)
@@ -196,7 +189,7 @@ private fun RewatchQuestion(
                         Text(
                             text = stringResource(R.string.rewatch_prompt_confirm),
                             style = MaterialTheme.typography.titleMedium,
-                            color = if (startFocused) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.TextPrimary,
+                            color = NuvioTheme.colors.TextPrimary,
                             modifier = Modifier
                                 .padding(horizontal = NuvioTheme.spacing.lg, vertical = 14.dp)
                                 .fillMaxWidth(),

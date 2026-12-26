@@ -128,7 +128,7 @@ class NuvioColorScheme(
     val OnSecondary = palette.onSecondary
     val OnSecondaryVariant = palette.onSecondaryVariant
 
-    val TextPrimary = NuvioPrimitives.white
+    val TextPrimary = NuvioPrimitives.neutral100
     val TextSecondary = NuvioPrimitives.neutral400
     val TextTertiary = NuvioPrimitives.neutral600
     val TextDisabled = NuvioPrimitives.neutral700
@@ -136,7 +136,7 @@ class NuvioColorScheme(
 
     val FocusRing = palette.focusRing
     val FocusBackground = palette.focusBackground
-    val FocusContent = NuvioPrimitives.white
+    val FocusContent = NuvioPrimitives.neutral100
     val FocusScrim = NuvioPrimitives.black.copy(alpha = 0.32f)
 
     val Rating = NuvioPrimitives.rating
@@ -211,9 +211,9 @@ class NuvioColorScheme(
         imageScrim = ImageScrim,
         posterFallback = PosterFallback,
         videoControlsScrim = VideoControlsScrim,
-        glassPanelTop = Color(0xD64A4F59),
-        glassPanelMiddle = Color(0xCC3F454F),
-        glassPanelBottom = Color(0xC640474F),
+        glassPanelTop = Color(0xD64F4640),
+        glassPanelMiddle = Color(0xCC443B36),
+        glassPanelBottom = Color(0xC6443B36),
         glow = FocusRing.copy(alpha = 0.32f)
     )
 
@@ -283,7 +283,7 @@ object NuvioColors {
     val Primary = NuvioPrimitives.neutral500
     val PrimaryVariant = NuvioPrimitives.neutral650
     val OnPrimary = NuvioPrimitives.white
-    val TextPrimary = NuvioPrimitives.white
+    val TextPrimary = NuvioPrimitives.neutral100
     val TextSecondary = NuvioPrimitives.neutral400
     val TextTertiary = NuvioPrimitives.neutral600
     val TextDisabled = NuvioPrimitives.neutral700

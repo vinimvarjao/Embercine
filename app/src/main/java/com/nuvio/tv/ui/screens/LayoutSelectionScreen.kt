@@ -4,7 +4,6 @@ package com.nuvio.tv.ui.screens
 
 import com.nuvio.tv.ui.theme.NuvioTheme
 
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -139,17 +138,15 @@ fun LayoutSelectionScreen(
                     .height(NuvioTheme.spacing.xxxl)
                     .focusRequester(continueFocusRequester),
                 shape = ButtonDefaults.shape(
-                    shape = RoundedCornerShape(NuvioTheme.spacing.xl)
+                    shape = RoundedCornerShape(NuvioTheme.radii.sm)
                 ),
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.Primary,
                     focusedContainerColor = NuvioTheme.colors.FocusBackground
                 ),
                 border = ButtonDefaults.border(
-                    focusedBorder = Border(
-                        border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                        shape = RoundedCornerShape(NuvioTheme.spacing.xl)
-                    )
+                    focusedBorder = NuvioTheme.light.focus,
+                    focusedDisabledBorder = NuvioTheme.light.focus
                 )
             ) {
                 Box(
@@ -182,14 +179,11 @@ private fun LayoutOptionCard(
             .onFocusChanged { isFocused = it.isFocused },
         colors = CardDefaults.colors(
             containerColor = NuvioTheme.colors.BackgroundCard,
-            focusedContainerColor = NuvioTheme.colors.BackgroundCard
+            focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = CardDefaults.border(
             border = Border.None,
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.radii.xl)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         shape = CardDefaults.shape(RoundedCornerShape(NuvioTheme.radii.xl)),
         scale = CardDefaults.scale(focusedScale = 1.03f)

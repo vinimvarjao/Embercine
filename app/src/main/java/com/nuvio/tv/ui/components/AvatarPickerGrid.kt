@@ -260,7 +260,7 @@ private fun CategoryTab(
                 if (downFocusRequester != null) down = downFocusRequester
                 if (leftFocusRequester != null) start = leftFocusRequester
             }
-            .clip(RoundedCornerShape(20.dp))
+            .clip(RoundedCornerShape(8.dp))
             .background(bgColor)
             .border(
                 border = if (isFocused) {
@@ -268,7 +268,7 @@ private fun CategoryTab(
                 } else {
                     BorderStroke(borderWidth, borderColor)
                 },
-                shape = RoundedCornerShape(20.dp)
+                shape = RoundedCornerShape(8.dp)
             )
             .onFocusChanged { isFocused = it.isFocused }
             .clickable(

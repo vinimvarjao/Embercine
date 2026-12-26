@@ -325,10 +325,7 @@ private fun SliderStepButton(
             CardDefaults.border(border = Border.None, focusedBorder = Border.None)
         } else {
             CardDefaults.border(
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                    shape = CircleShape
-                )
+                focusedBorder = NuvioTheme.light.focus
             )
         },
         shape = CardDefaults.shape(shape = CircleShape),

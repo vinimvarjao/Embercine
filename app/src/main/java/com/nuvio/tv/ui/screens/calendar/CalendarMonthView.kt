@@ -54,7 +54,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import androidx.tv.material3.Border
 import androidx.tv.material3.Button
 import androidx.tv.material3.ButtonDefaults
 import androidx.tv.material3.ExperimentalTvMaterial3Api
@@ -254,7 +253,8 @@ private fun MonthNavigation(
             colors = iconColors,
             modifier = Modifier
                 .size(36.dp)
-                .reportFocus(previousRequester, onFocusTarget)
+                .reportFocus(previousRequester, onFocusTarget),
+            border = IconButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Icon(
                 imageVector = Icons.AutoMirrored.Filled.KeyboardArrowLeft,
@@ -278,7 +278,8 @@ private fun MonthNavigation(
             colors = iconColors,
             modifier = Modifier
                 .size(36.dp)
-                .reportFocus(nextRequester, onFocusTarget)
+                .reportFocus(nextRequester, onFocusTarget),
+            border = IconButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Icon(
                 imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
@@ -292,7 +293,8 @@ private fun MonthNavigation(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
             ),
-            modifier = Modifier.reportFocus(todayRequester, onFocusTarget)
+            modifier = Modifier.reportFocus(todayRequester, onFocusTarget),
+            border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(text = stringResource(R.string.calendar_today), style = MaterialTheme.typography.labelLarge)
         }
@@ -408,7 +410,7 @@ private fun RowScope.MonthCell(
         onClick = { onClick(cell) },
         shape = shape,
         containerColor = containerColor,
-        focusedBorder = Border(border = NuvioTheme.focusRing.border(2.dp), shape = shape),
+        focusedBorder = NuvioTheme.light.focus,
         modifier = Modifier
             .weight(1f)
             .fillMaxHeight()

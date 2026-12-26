@@ -427,10 +427,7 @@ fun FolderEditorContent(
                                 border = BorderStroke(NuvioTheme.spacing.xxs, NuvioTheme.colors.Secondary),
                                 shape = RoundedCornerShape(NuvioTheme.radii.md)
                             ) else Border.None,
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            )
+                            focusedBorder = NuvioTheme.light.focus
                         ),
                         shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
                     ) { Text(stringResource(R.string.collections_editor_cover_none)) }
@@ -457,10 +454,7 @@ fun FolderEditorContent(
                                 border = BorderStroke(NuvioTheme.spacing.xxs, NuvioTheme.colors.Secondary),
                                 shape = RoundedCornerShape(NuvioTheme.radii.md)
                             ) else Border.None,
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            )
+                            focusedBorder = NuvioTheme.light.focus
                         ),
                         shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
                     ) {
@@ -490,10 +484,7 @@ fun FolderEditorContent(
                                 border = BorderStroke(NuvioTheme.spacing.xxs, NuvioTheme.colors.Secondary),
                                 shape = RoundedCornerShape(NuvioTheme.radii.md)
                             ) else Border.None,
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            )
+                            focusedBorder = NuvioTheme.light.focus
                         ),
                         shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
                     ) { Text(stringResource(R.string.collections_editor_cover_image_url)) }
@@ -561,10 +552,7 @@ fun FolderEditorContent(
                         focusedContainerColor = NuvioTheme.colors.FocusBackground
                     ),
                     border = CardDefaults.border(
-                        focusedBorder = Border(
-                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                            shape = RoundedCornerShape(NuvioTheme.radii.md)
-                        )
+                        focusedBorder = NuvioTheme.light.focus
                     ),
                     scale = CardDefaults.scale(focusedScale = 1f),
                     shape = CardDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
@@ -708,10 +696,7 @@ fun FolderEditorContent(
                                     border = BorderStroke(NuvioTheme.spacing.xxs, NuvioTheme.colors.Secondary),
                                     shape = RoundedCornerShape(NuvioTheme.radii.md)
                                 ) else Border.None,
-                                focusedBorder = Border(
-                                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                    shape = RoundedCornerShape(NuvioTheme.radii.md)
-                                )
+                                focusedBorder = NuvioTheme.light.focus
                             ),
                             shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
                         ) {
@@ -741,10 +726,7 @@ fun FolderEditorContent(
                         focusedContainerColor = NuvioTheme.colors.FocusBackground
                     ),
                     border = CardDefaults.border(
-                        focusedBorder = Border(
-                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                            shape = RoundedCornerShape(NuvioTheme.radii.md)
-                        )
+                        focusedBorder = NuvioTheme.light.focus
                     ),
                     shape = CardDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
                     scale = CardDefaults.scale(focusedScale = 1.02f)
@@ -997,10 +979,7 @@ fun FolderEditorContent(
                                 focusedContentColor = NuvioTheme.colors.Primary
                             ),
                             border = ButtonDefaults.border(
-                                focusedBorder = Border(
-                                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                    shape = RoundedCornerShape(NuvioTheme.radii.md)
-                                ),
+                                focusedBorder = NuvioTheme.light.focus,
                                 focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
                             ),
                             shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
@@ -1018,10 +997,7 @@ fun FolderEditorContent(
                             focusedContentColor = if (isMoving) NuvioTheme.colors.OnSecondary else NuvioTheme.colors.Primary
                         ),
                         border = ButtonDefaults.border(
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            ),
+                            focusedBorder = NuvioTheme.light.focus,
                             focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
                         ),
                         shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
@@ -1046,10 +1022,7 @@ fun FolderEditorContent(
                                 focusedContentColor = NuvioTheme.colors.TextPrimary
                             ),
                             border = ButtonDefaults.border(
-                                focusedBorder = Border(
-                                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                    shape = RoundedCornerShape(NuvioTheme.radii.md)
-                                ),
+                                focusedBorder = NuvioTheme.light.focus,
                                 focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
                             ),
                             shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
@@ -1072,10 +1045,7 @@ fun FolderEditorContent(
                                 focusedContentColor = NuvioTheme.colors.TextPrimary
                             ),
                             border = ButtonDefaults.border(
-                                focusedBorder = Border(
-                                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                    shape = RoundedCornerShape(NuvioTheme.radii.md)
-                                ),
+                                focusedBorder = NuvioTheme.light.focus,
                                 focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
                             ),
                             shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
@@ -1097,10 +1067,7 @@ fun FolderEditorContent(
                             focusedContentColor = NuvioTheme.colors.Error
                         ),
                         border = ButtonDefaults.border(
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            ),
+                            focusedBorder = NuvioTheme.light.focus,
                             focusedDisabledBorder = tvReorderDisabledFocusBorder(RoundedCornerShape(NuvioTheme.radii.md))
                         ),
                         shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))

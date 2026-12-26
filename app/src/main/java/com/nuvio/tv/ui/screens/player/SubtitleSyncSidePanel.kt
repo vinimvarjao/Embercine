@@ -35,7 +35,6 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import androidx.tv.material3.Border
 import androidx.tv.material3.Card
 import androidx.tv.material3.CardDefaults
 import com.nuvio.tv.R
@@ -164,10 +163,7 @@ private fun SubtitleSyncActionItem(
             focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = CardDefaults.border(
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.radii.xl)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         scale = CardDefaults.scale(focusedScale = 1.01f),
         shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.xl))

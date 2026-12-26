@@ -44,6 +44,7 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import androidx.compose.ui.window.DialogWindowProvider
 import androidx.tv.material3.Button
+import androidx.tv.material3.ButtonDefaults
 import androidx.tv.material3.Icon
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
@@ -95,7 +96,7 @@ internal fun EpisodeShufflePreview(
         }
         Column(
             modifier = Modifier.fillMaxSize()
-                .background(Brush.linearGradient(listOf(Color(0xFF070707), Color(0xFF101010), Color(0xFF151515))))
+                .background(Brush.linearGradient(listOf(Color(0xFF0A0807), Color(0xFF14100E), Color(0xFF1A1614))))
                 .onPreviewKeyEvent { event ->
                     if (starting) return@onPreviewKeyEvent true
                     val native = event.nativeKeyEvent
@@ -115,7 +116,8 @@ internal fun EpisodeShufflePreview(
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(24.dp)) {
                 Button(
                     onClick = { if (!starting) onBack() },
-                    modifier = Modifier.focusRequester(backFocus).focusProperties { down = playFocus }
+                    modifier = Modifier.focusRequester(backFocus).focusProperties { down = playFocus },
+                    border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = null, modifier = Modifier.size(18.dp))
                     Text(stringResource(R.string.action_back), modifier = Modifier.padding(start = 8.dp))
@@ -170,7 +172,8 @@ internal fun EpisodeShufflePreview(
                         if (canShuffleAgain) {
                             Button(
                                 onClick = { if (!starting) onShuffleAgain() },
-                                modifier = Modifier.focusProperties { up = backFocus; down = FocusRequester.Cancel }
+                                modifier = Modifier.focusProperties { up = backFocus; down = FocusRequester.Cancel },
+                                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                             ) {
                                 Icon(Icons.Default.Shuffle, contentDescription = null, modifier = Modifier.size(18.dp))
                                 Text(stringResource(R.string.shuffle_again), modifier = Modifier.padding(start = 8.dp))
@@ -219,7 +222,7 @@ private fun ShuffleEpisodeArtwork(episode: Video, isWatched: Boolean, hidden: Bo
     }
     Box(
         modifier = Modifier.fillMaxWidth().aspectRatio(16f / 9f)
-            .clip(RoundedCornerShape(16.dp)).background(NuvioTheme.colors.BackgroundCard),
+            .clip(RoundedCornerShape(8.dp)).background(NuvioTheme.colors.BackgroundCard),
         contentAlignment = Alignment.Center
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {

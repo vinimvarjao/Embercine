@@ -131,7 +131,8 @@ internal fun ManageListsDialog(
                                 colors = ButtonDefaults.colors(
                                     containerColor = if (selected) NuvioTheme.colors.FocusBackground else NuvioTheme.colors.BackgroundCard,
                                     contentColor = NuvioTheme.colors.TextPrimary
-                                )
+                                ),
+                                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                             ) {
                                 Text(
                                     text = tab.localizedTitle(),
@@ -151,7 +152,8 @@ internal fun ManageListsDialog(
                         colors = ButtonDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundCard,
                             contentColor = NuvioTheme.colors.TextPrimary
-                        )
+                        ),
+                        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) { Text(stringResource(R.string.library_list_create)) }
                     Button(
                         onClick = onEdit,
@@ -159,7 +161,8 @@ internal fun ManageListsDialog(
                         colors = ButtonDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundCard,
                             contentColor = NuvioTheme.colors.TextPrimary
-                        )
+                        ),
+                        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) { Text(stringResource(R.string.library_list_edit)) }
                     if (capabilities.supportsReordering) {
                         Button(
@@ -168,7 +171,8 @@ internal fun ManageListsDialog(
                             colors = ButtonDefaults.colors(
                                 containerColor = NuvioTheme.colors.BackgroundCard,
                                 contentColor = NuvioTheme.colors.TextPrimary
-                            )
+                            ),
+                            border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                         ) { Text(stringResource(R.string.library_list_move_up)) }
                         Button(
                             onClick = onMoveDown,
@@ -176,7 +180,8 @@ internal fun ManageListsDialog(
                             colors = ButtonDefaults.colors(
                                 containerColor = NuvioTheme.colors.BackgroundCard,
                                 contentColor = NuvioTheme.colors.TextPrimary
-                            )
+                            ),
+                            border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                         ) { Text(stringResource(R.string.library_list_move_down)) }
                     }
                 }
@@ -188,7 +193,8 @@ internal fun ManageListsDialog(
                         colors = ButtonDefaults.colors(
                             containerColor = Color(0xFF4A2323),
                             contentColor = NuvioTheme.colors.TextPrimary
-                        )
+                        ),
+                        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) { Text(stringResource(R.string.library_list_delete)) }
                     Button(
                         onClick = onDismiss,
@@ -196,7 +202,8 @@ internal fun ManageListsDialog(
                         colors = ButtonDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundCard,
                             contentColor = NuvioTheme.colors.TextPrimary
-                        )
+                        ),
+                        border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                     ) { Text(stringResource(R.string.library_list_close)) }
                 }
             }
@@ -275,8 +282,8 @@ internal fun ListEditorDialog(
             colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(
                 focusedTextColor = NuvioTheme.colors.TextPrimary,
                 unfocusedTextColor = NuvioTheme.colors.TextPrimary,
-                focusedContainerColor = NuvioTheme.colors.BackgroundCard,
-                unfocusedContainerColor = NuvioTheme.colors.BackgroundCard,
+                focusedContainerColor = NuvioTheme.colors.FocusBackground,
+                unfocusedContainerColor = NuvioTheme.colors.FocusBackground,
                 focusedBorderColor = NuvioTheme.colors.FocusRing,
                 unfocusedBorderColor = NuvioTheme.colors.Border,
                 focusedLabelColor = NuvioTheme.colors.TextSecondary,
@@ -317,8 +324,8 @@ internal fun ListEditorDialog(
                 colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(
                     focusedTextColor = NuvioTheme.colors.TextPrimary,
                     unfocusedTextColor = NuvioTheme.colors.TextPrimary,
-                    focusedContainerColor = NuvioTheme.colors.BackgroundCard,
-                    unfocusedContainerColor = NuvioTheme.colors.BackgroundCard,
+                    focusedContainerColor = NuvioTheme.colors.FocusBackground,
+                    unfocusedContainerColor = NuvioTheme.colors.FocusBackground,
                     focusedBorderColor = NuvioTheme.colors.FocusRing,
                     unfocusedBorderColor = NuvioTheme.colors.Border,
                     focusedLabelColor = NuvioTheme.colors.TextSecondary,
@@ -349,7 +356,8 @@ internal fun ListEditorDialog(
                     colors = ButtonDefaults.colors(
                         containerColor = if (selected) NuvioTheme.colors.FocusBackground else NuvioTheme.colors.BackgroundCard,
                         contentColor = NuvioTheme.colors.TextPrimary
-                    )
+                    ),
+                    border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(privacy.apiValue.replaceFirstChar { it.uppercase() })
                 }
@@ -363,7 +371,8 @@ internal fun ListEditorDialog(
             colors = ButtonDefaults.colors(
                 containerColor = NuvioTheme.colors.BackgroundCard,
                 contentColor = NuvioTheme.colors.TextPrimary
-            )
+            ),
+            border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(if (pending) stringResource(R.string.action_saving) else stringResource(R.string.action_save))
         }

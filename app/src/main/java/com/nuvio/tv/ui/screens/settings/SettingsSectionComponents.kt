@@ -179,10 +179,8 @@ internal fun SettingsResetButton(
             ButtonDefaults.border(border = Border.None, focusedBorder = Border.None)
         } else {
             ButtonDefaults.border(
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                    shape = shape
-                )
+                focusedBorder = NuvioTheme.light.focus,
+                focusedDisabledBorder = NuvioTheme.light.focus
             )
         },
         scale = ButtonDefaults.scale(focusedScale = 1f, pressedScale = 1f)

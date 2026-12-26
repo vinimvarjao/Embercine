@@ -143,7 +143,7 @@ class ProfileDataStore @Inject constructor(
     private fun defaultPrimaryProfile() = UserProfile(
         id = 1,
         name = context.getString(R.string.profile_default_name, 1),
-        avatarColorHex = "#1E88E5"
+        avatarColorHex = "#FFB300"
     )
 
     private fun parseProfiles(json: String?): List<UserProfile> {

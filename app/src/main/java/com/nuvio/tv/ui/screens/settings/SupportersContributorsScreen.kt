@@ -273,9 +273,9 @@ private fun SupportersContentPanel(
     Column(
         modifier = modifier
             .fillMaxSize()
-            .clip(RoundedCornerShape(28.dp))
+            .clip(RoundedCornerShape(8.dp))
             .background(NuvioTheme.colors.BackgroundElevated)
-            .border(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border, RoundedCornerShape(28.dp))
+            .border(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border, RoundedCornerShape(8.dp))
             .padding(NuvioTheme.spacing.xl),
         verticalArrangement = Arrangement.spacedBy(18.dp)
     ) {
@@ -353,9 +353,9 @@ private fun SupportersTabContent(
     Box(
         modifier = modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(NuvioTheme.spacing.xl))
+            .clip(RoundedCornerShape(NuvioTheme.radii.sm))
             .background(NuvioTheme.colors.Background)
-            .border(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border, RoundedCornerShape(NuvioTheme.spacing.xl))
+            .border(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border, RoundedCornerShape(NuvioTheme.radii.sm))
     ) {
         when {
             uiState.isSupportersLoading -> CenterStatusText(
@@ -424,9 +424,9 @@ private fun SponsorsTabContent(
     Box(
         modifier = modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(NuvioTheme.spacing.xl))
+            .clip(RoundedCornerShape(NuvioTheme.radii.sm))
             .background(NuvioTheme.colors.Background)
-            .border(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border, RoundedCornerShape(NuvioTheme.spacing.xl))
+            .border(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border, RoundedCornerShape(NuvioTheme.radii.sm))
     ) {
         when {
             uiState.isSponsorsLoading -> CenterStatusText(
@@ -495,9 +495,9 @@ private fun ContributorsTabContent(
     Box(
         modifier = modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(NuvioTheme.spacing.xl))
+            .clip(RoundedCornerShape(NuvioTheme.radii.sm))
             .background(NuvioTheme.colors.Background)
-            .border(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border, RoundedCornerShape(NuvioTheme.spacing.xl))
+            .border(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border, RoundedCornerShape(NuvioTheme.radii.sm))
     ) {
         when {
             uiState.isContributorsLoading -> CenterStatusText(
@@ -616,7 +616,8 @@ private fun TabErrorState(
                     contentColor = NuvioTheme.colors.OnSecondary,
                     focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(text = stringResource(R.string.action_retry))
             }
@@ -646,19 +647,16 @@ private fun SupporterCard(
             .onFocusChanged { isFocused = it.isFocused },
         colors = CardDefaults.colors(
             containerColor = NuvioTheme.colors.BackgroundCard,
-            focusedContainerColor = NuvioTheme.colors.BackgroundCard
+            focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = CardDefaults.border(
             border = Border(
                 border = BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border),
-                shape = RoundedCornerShape(22.dp)
+                shape = RoundedCornerShape(8.dp)
             ),
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(22.dp)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
-        shape = CardDefaults.shape(RoundedCornerShape(22.dp)),
+        shape = CardDefaults.shape(RoundedCornerShape(8.dp)),
         scale = CardDefaults.scale(focusedScale = 1.02f, pressedScale = 1f)
     ) {
         Row(
@@ -734,19 +732,16 @@ private fun SponsorCard(
             .onFocusChanged { isFocused = it.isFocused },
         colors = CardDefaults.colors(
             containerColor = NuvioTheme.colors.BackgroundCard,
-            focusedContainerColor = NuvioTheme.colors.BackgroundCard
+            focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = CardDefaults.border(
             border = Border(
                 border = BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border),
-                shape = RoundedCornerShape(22.dp)
+                shape = RoundedCornerShape(8.dp)
             ),
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(22.dp)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
-        shape = CardDefaults.shape(RoundedCornerShape(22.dp)),
+        shape = CardDefaults.shape(RoundedCornerShape(8.dp)),
         scale = CardDefaults.scale(focusedScale = 1.02f, pressedScale = 1f)
     ) {
         Row(
@@ -803,19 +798,16 @@ private fun ContributorCard(
             .onFocusChanged { isFocused = it.isFocused },
         colors = CardDefaults.colors(
             containerColor = NuvioTheme.colors.BackgroundCard,
-            focusedContainerColor = NuvioTheme.colors.BackgroundCard
+            focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = CardDefaults.border(
             border = Border(
                 border = BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border),
-                shape = RoundedCornerShape(22.dp)
+                shape = RoundedCornerShape(8.dp)
             ),
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(22.dp)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
-        shape = CardDefaults.shape(RoundedCornerShape(22.dp)),
+        shape = CardDefaults.shape(RoundedCornerShape(8.dp)),
         scale = CardDefaults.scale(focusedScale = 1.02f, pressedScale = 1f)
     ) {
         Row(
@@ -973,7 +965,7 @@ private fun RowScope.SupportersTabButton(
             },
         colors = CardDefaults.colors(
             containerColor = if (selected) NuvioTheme.colors.BackgroundCard else NuvioTheme.colors.Background,
-            focusedContainerColor = NuvioTheme.colors.BackgroundCard
+            focusedContainerColor = NuvioTheme.colors.FocusBackground
         ),
         border = CardDefaults.border(
             border = if (selected) {
@@ -984,10 +976,7 @@ private fun RowScope.SupportersTabButton(
             } else {
                 Border.None
             },
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(999.dp)
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         shape = CardDefaults.shape(RoundedCornerShape(999.dp)),
         scale = CardDefaults.scale(focusedScale = 1f, pressedScale = 1f)
@@ -1077,7 +1066,8 @@ private fun SponsorDetailsDialog(
                     contentColor = NuvioTheme.colors.OnSecondary,
                     focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(text = stringResource(R.string.sponsors_open_channel))
             }
@@ -1090,7 +1080,8 @@ private fun SponsorDetailsDialog(
                     contentColor = NuvioTheme.colors.TextPrimary,
                     focusedContentColor = NuvioTheme.colors.Primary
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(text = stringResource(R.string.action_close))
             }
@@ -1150,7 +1141,8 @@ private fun SupporterDetailsDialog(
                     contentColor = NuvioTheme.colors.OnSecondary,
                     focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(text = stringResource(R.string.supporters_open_donations))
             }
@@ -1163,7 +1155,8 @@ private fun SupporterDetailsDialog(
                     contentColor = NuvioTheme.colors.TextPrimary,
                     focusedContentColor = NuvioTheme.colors.Primary
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(text = stringResource(R.string.action_close))
             }
@@ -1239,7 +1232,7 @@ private fun ContributorDetailsDialog(
                     contentDescription = stringResource(R.string.cd_contributor_qr),
                     modifier = Modifier
                         .size(188.dp)
-                        .clip(RoundedCornerShape(20.dp))
+                        .clip(RoundedCornerShape(8.dp))
                 )
             }
         }
@@ -1262,7 +1255,8 @@ private fun ContributorDetailsDialog(
                     contentColor = NuvioTheme.colors.OnSecondary,
                     focusedContentColor = NuvioTheme.colors.OnSecondaryVariant
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(text = stringResource(R.string.contributors_open_github))
             }
@@ -1276,7 +1270,8 @@ private fun ContributorDetailsDialog(
                         contentColor = NuvioTheme.colors.TextPrimary,
                         focusedContentColor = NuvioTheme.colors.Primary
                     ),
-                    shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                    shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+                    border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                 ) {
                     Text(
                         text = stringResource(
@@ -1298,7 +1293,8 @@ private fun ContributorDetailsDialog(
                     contentColor = NuvioTheme.colors.TextPrimary,
                     focusedContentColor = NuvioTheme.colors.Primary
                 ),
-                shape = ButtonDefaults.shape(RoundedCornerShape(50))
+                shape = ButtonDefaults.shape(RoundedCornerShape(50)),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(text = stringResource(R.string.action_close))
             }

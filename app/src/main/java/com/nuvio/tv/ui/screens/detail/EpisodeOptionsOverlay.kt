@@ -138,7 +138,7 @@ internal fun EpisodeOptionsOverlay(
     val context = LocalContext.current
     val density = LocalDensity.current
     val configuration = LocalConfiguration.current
-    val overlayColor = Color(0xFF050505)
+    val overlayColor = Color(0xFF0A0807)
     val isRtl = isRtlLayout()
     val primaryFocusRequester = remember { FocusRequester() }
     val detailsFocusRequester = remember { FocusRequester() }
@@ -197,8 +197,8 @@ internal fun EpisodeOptionsOverlay(
     val noneBackgroundBrush = remember {
         Brush.horizontalGradient(
             colors = listOf(
-                Color(0xFF050505),
-                Color(0xFF090909),
+                Color(0xFF0A0807),
+                Color(0xFF0D0A09),
                 NuvioPrimitives.neutral925
             )
         )
@@ -356,7 +356,7 @@ internal fun EpisodeOptionsOverlay(
                     if (isNoneStyle) {
                         Modifier.background(noneBackgroundBrush)
                     } else {
-                        Modifier.background(Color(0xFF050505))
+                        Modifier.background(Color(0xFF0A0807))
                     }
                 )
                 .onPreviewKeyEvent { event ->
@@ -609,7 +609,8 @@ internal fun EpisodeOptionsOverlay(
                                     colors = ButtonDefaults.colors(
                                         containerColor = NuvioTheme.colors.BackgroundCard,
                                         contentColor = NuvioTheme.colors.TextPrimary
-                                    )
+                                    ),
+                                    border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
                                 ) {
                                     Text(action.label)
                                 }

@@ -12,6 +12,7 @@ class NuvioFocusRingStyle internal constructor(
     val solidColor: Color,
     private val gradientColors: List<Color>
 ) {
+    internal val colors: List<Color> get() = gradientColors
     private val fullBrush = createThemeBrush(gradientColors)
 
     fun brush(alpha: Float = 1f): Brush {

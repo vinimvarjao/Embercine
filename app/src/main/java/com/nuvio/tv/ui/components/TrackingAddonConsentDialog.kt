@@ -39,7 +39,6 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import androidx.tv.material3.Border
 import androidx.tv.material3.Card
 import androidx.tv.material3.CardDefaults
 import androidx.tv.material3.Icon
@@ -117,13 +116,10 @@ fun TrackingAddonConsentDialog(
                             },
                         colors = CardDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundElevated,
-                            focusedContainerColor = NuvioTheme.colors.BackgroundElevated
+                            focusedContainerColor = NuvioTheme.colors.FocusBackground
                         ),
                         border = CardDefaults.border(
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            )
+                            focusedBorder = NuvioTheme.light.focus
                         ),
                         shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.md)),
                         scale = CardDefaults.scale(focusedScale = 1.02f)
@@ -137,7 +133,7 @@ fun TrackingAddonConsentDialog(
                                 imageVector = if (accepted) Icons.Filled.CheckBox else Icons.Filled.CheckBoxOutlineBlank,
                                 contentDescription = null,
                                 modifier = Modifier.size(24.dp),
-                                tint = if (accepted) NuvioTheme.colors.Secondary else NuvioTheme.colors.TextSecondary
+                                tint = if (accepted) NuvioTheme.colors.FocusBackground else NuvioTheme.colors.TextSecondary
                             )
                             Text(
                                 text = stringResource(R.string.addon_tracking_consent_checkbox),
@@ -160,13 +156,10 @@ fun TrackingAddonConsentDialog(
                         modifier = Modifier.weight(1f),
                         colors = CardDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundElevated,
-                            focusedContainerColor = NuvioTheme.colors.BackgroundElevated
+                            focusedContainerColor = NuvioTheme.colors.FocusBackground
                         ),
                         border = CardDefaults.border(
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            )
+                            focusedBorder = NuvioTheme.light.focus
                         ),
                         shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.md)),
                         scale = CardDefaults.scale(focusedScale = 1.05f)
@@ -190,13 +183,10 @@ fun TrackingAddonConsentDialog(
                             .onFocusChanged { installFocused = it.isFocused },
                         colors = CardDefaults.colors(
                             containerColor = NuvioTheme.colors.BackgroundElevated,
-                            focusedContainerColor = if (accepted) NuvioTheme.colors.Secondary else NuvioTheme.colors.BackgroundElevated
+                            focusedContainerColor = if (accepted) NuvioTheme.colors.FocusBackground else NuvioTheme.colors.BackgroundElevated
                         ),
                         border = CardDefaults.border(
-                            focusedBorder = Border(
-                                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                                shape = RoundedCornerShape(NuvioTheme.radii.md)
-                            )
+                            focusedBorder = NuvioTheme.light.focus
                         ),
                         shape = CardDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.md)),
                         scale = CardDefaults.scale(focusedScale = 1.05f)
@@ -206,7 +196,7 @@ fun TrackingAddonConsentDialog(
                             style = MaterialTheme.typography.titleMedium,
                             color = when {
                                 !accepted -> NuvioTheme.colors.TextTertiary
-                                installFocused -> NuvioTheme.colors.OnSecondary
+                                installFocused -> NuvioTheme.colors.TextPrimary
                                 else -> NuvioTheme.colors.TextPrimary
                             },
                             modifier = Modifier

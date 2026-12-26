@@ -355,6 +355,7 @@
     <string name="theme_color_emerald">Esmeralda</string>
     <string name="theme_color_amber">Âmbar</string>
     <string name="theme_color_rose">Rosa</string>
+    <string name="theme_color_ember">Brasa</string>
     <string name="theme_color_white">Branco</string>
     <string name="theme_color_custom">Personalizado</string>
     <string name="custom_theme_title">Seu degradê personalizado</string>

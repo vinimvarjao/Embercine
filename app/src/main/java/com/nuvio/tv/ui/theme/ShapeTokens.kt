@@ -47,11 +47,11 @@ object NuvioRadii {
         xxs = 2.dp,
         xs = 4.dp,
         sm = 8.dp,
-        md = 12.dp,
-        lg = 14.dp,
-        xl = 16.dp,
-        xxl = 20.dp,
-        panel = 28.dp,
+        md = 8.dp,
+        lg = 10.dp,
+        xl = 10.dp,
+        xxl = 12.dp,
+        panel = 12.dp,
         full = 999.dp
     )
 }
@@ -67,8 +67,8 @@ object NuvioShapes {
         badge = RoundedCornerShape(NuvioRadii.tokens.xs),
         dialog = RoundedCornerShape(NuvioRadii.tokens.xl),
         sidePanel = RoundedCornerShape(NuvioRadii.tokens.xxl),
-        sidebar = RoundedCornerShape(30.dp),
-        navItem = RoundedCornerShape(NuvioRadii.tokens.full),
+        sidebar = RoundedCornerShape(12.dp),
+        navItem = RoundedCornerShape(NuvioRadii.tokens.sm),
         progress = RoundedCornerShape(NuvioRadii.tokens.xxs),
         slider = RoundedCornerShape(NuvioRadii.tokens.full),
         field = RoundedCornerShape(NuvioRadii.tokens.md),

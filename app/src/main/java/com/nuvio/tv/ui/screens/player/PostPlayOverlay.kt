@@ -109,20 +109,17 @@ fun PostPlayOverlay(
         }
         Card(
             onClick = onCardClick,
-            shape = CardDefaults.shape(shape = RoundedCornerShape(14.dp)),
+            shape = CardDefaults.shape(shape = RoundedCornerShape(8.dp)),
             colors = CardDefaults.colors(
-                containerColor = Color(0xE3191919),
-                focusedContainerColor = Color(0xE3191919),
+                containerColor = Color(0xE31D1917),
+                focusedContainerColor = Color(0xE31D1917),
             ),
             border = CardDefaults.border(
                 border = Border(
                     border = BorderStroke(NuvioTheme.spacing.hairline, Color.White.copy(alpha = 0.16f)),
-                    shape = RoundedCornerShape(14.dp),
+                    shape = RoundedCornerShape(8.dp),
                 ),
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                    shape = RoundedCornerShape(14.dp),
-                ),
+                focusedBorder = NuvioTheme.light.focus,
             ),
             scale = CardDefaults.scale(focusedScale = 1f),
             modifier = Modifier
@@ -362,10 +359,7 @@ private fun PostPlayPillButton(
                 border = BorderStroke(NuvioTheme.spacing.hairline, Color.White.copy(alpha = 0.2f)),
                 shape = CircleShape,
             ),
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = CircleShape,
-            ),
+            focusedBorder = NuvioTheme.light.focus,
         ),
         scale = CardDefaults.scale(focusedScale = 1f),
         modifier = modifier.focusRequester(focusRequester),

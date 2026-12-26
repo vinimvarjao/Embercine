@@ -383,10 +383,7 @@ private fun StreamInfoHudButton(
                 ),
                 shape = RoundedCornerShape(NuvioTheme.radii.sm)
             ),
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                shape = RoundedCornerShape(NuvioTheme.radii.sm)
-            )
+            focusedBorder = NuvioTheme.light.focus
         )
     ) {
         val statusText = if (enabled) {

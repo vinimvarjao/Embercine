@@ -310,17 +310,14 @@ private fun MDBListApiKeyDialog(
                 .onFocusChanged { isInputFocused = it.isFocused || it.hasFocus },
             colors = CardDefaults.colors(
                 containerColor = NuvioTheme.colors.BackgroundElevated,
-                focusedContainerColor = NuvioTheme.colors.BackgroundElevated
+                focusedContainerColor = NuvioTheme.colors.FocusBackground
             ),
             border = CardDefaults.border(
                 border = Border(
                     border = androidx.compose.foundation.BorderStroke(NuvioTheme.spacing.hairline, NuvioTheme.colors.Border),
                     shape = androidx.compose.foundation.shape.RoundedCornerShape(10.dp)
                 ),
-                focusedBorder = Border(
-                    border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                    shape = androidx.compose.foundation.shape.RoundedCornerShape(10.dp)
-                )
+                focusedBorder = NuvioTheme.light.focus
             ),
             shape = CardDefaults.shape(androidx.compose.foundation.shape.RoundedCornerShape(10.dp)),
             scale = CardDefaults.scale(focusedScale = 1f)
@@ -370,7 +367,8 @@ private fun MDBListApiKeyDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundElevated,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.action_cancel))
             }
@@ -380,7 +378,8 @@ private fun MDBListApiKeyDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundElevated,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(stringResource(R.string.action_clear))
             }
@@ -390,7 +389,8 @@ private fun MDBListApiKeyDialog(
                 colors = ButtonDefaults.colors(
                     containerColor = NuvioTheme.colors.BackgroundCard,
                     contentColor = NuvioTheme.colors.TextPrimary
-                )
+                ),
+                border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
             ) {
                 Text(if (validating) stringResource(R.string.action_saving) else stringResource(R.string.action_save))
             }
@@ -493,10 +493,7 @@ private fun RatingOrderRow(
                         focusedContainerColor = NuvioTheme.colors.FocusBackground
                     ),
                     border = ClickableSurfaceDefaults.border(
-                        focusedBorder = Border(
-                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                            shape = toggleShape
-                        )
+                        focusedBorder = NuvioTheme.light.focus
                     ),
                     shape = ClickableSurfaceDefaults.shape(toggleShape),
                     scale = ClickableSurfaceDefaults.scale(focusedScale = 1f)
@@ -545,10 +542,7 @@ private fun RatingOrderRow(
                         )
                     },
                     border = ButtonDefaults.border(
-                        focusedBorder = Border(
-                            border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-                            shape = moveButtonShape
-                        ),
+                        focusedBorder = NuvioTheme.light.focus,
                         focusedDisabledBorder = tvReorderDisabledFocusBorder(moveButtonShape)
                     ),
                     shape = ButtonDefaults.shape(moveButtonShape),

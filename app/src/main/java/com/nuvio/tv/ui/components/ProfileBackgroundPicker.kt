@@ -142,7 +142,7 @@ private fun ProfileBackgroundItem(
         animationSpec = tween(120),
         label = "profileBackgroundLabel"
     )
-    val shape = RoundedCornerShape(12.dp)
+    val shape = RoundedCornerShape(8.dp)
 
     Column(
         modifier = Modifier

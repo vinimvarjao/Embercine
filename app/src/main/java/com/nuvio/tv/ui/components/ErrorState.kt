@@ -59,7 +59,8 @@ fun ErrorState(
                 focusedContainerColor = NuvioTheme.colors.FocusBackground,
                 focusedContentColor = NuvioTheme.colors.Primary
             ),
-            shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md))
+            shape = ButtonDefaults.shape(RoundedCornerShape(NuvioTheme.radii.md)),
+            border = ButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
         ) {
             Text(stringResource(R.string.action_retry))
         }

@@ -87,42 +87,42 @@ object NuvioComponents {
         posterCard = NuvioCardComponentTokens(
             width = 126.dp,
             height = 189.dp,
-            cornerRadius = 12.dp,
+            cornerRadius = 8.dp,
             contentPadding = 8.dp,
             focusedBorderWidth = 2.dp,
-            focusedScale = 1.02f
+            focusedScale = 1.05f
         ),
         backdropCard = NuvioCardComponentTokens(
             width = 320.dp,
             height = 180.dp,
-            cornerRadius = 16.dp,
+            cornerRadius = 8.dp,
             contentPadding = 16.dp,
             focusedBorderWidth = 2.dp,
-            focusedScale = 1.02f
+            focusedScale = 1.05f
         ),
         collectionCard = NuvioCardComponentTokens(
             width = 320.dp,
             height = 180.dp,
-            cornerRadius = 16.dp,
+            cornerRadius = 8.dp,
             contentPadding = 16.dp,
             focusedBorderWidth = 2.dp,
-            focusedScale = 1.02f
+            focusedScale = 1.05f
         ),
         continueWatchingCard = NuvioCardComponentTokens(
             width = 260.dp,
             height = 146.dp,
-            cornerRadius = 12.dp,
+            cornerRadius = 8.dp,
             contentPadding = 12.dp,
             focusedBorderWidth = 2.dp,
-            focusedScale = 1.02f
+            focusedScale = 1.05f
         ),
         episodeCard = NuvioCardComponentTokens(
             width = 320.dp,
             height = 207.dp,
-            cornerRadius = 16.dp,
+            cornerRadius = 8.dp,
             contentPadding = 16.dp,
             focusedBorderWidth = 2.dp,
-            focusedScale = 1.02f
+            focusedScale = 1.05f
         ),
         row = NuvioRowComponentTokens(
             horizontalPadding = 48.dp,
@@ -139,24 +139,24 @@ object NuvioComponents {
             itemWidth = 148.dp,
             iconSize = 22.dp,
             leadingVisual = 34.dp,
-            panelRadius = 30.dp,
+            panelRadius = 12.dp,
             contentGap = 14.dp
         ),
         dialog = NuvioDialogComponentTokens(
             maxWidth = 720.dp,
             contentPadding = 24.dp,
-            cornerRadius = 16.dp,
+            cornerRadius = 8.dp,
             actionSpacing = 12.dp
         ),
         sidePanel = NuvioDialogComponentTokens(
             maxWidth = 420.dp,
             contentPadding = 20.dp,
-            cornerRadius = 20.dp,
+            cornerRadius = 12.dp,
             actionSpacing = 12.dp
         ),
         settings = NuvioSettingsComponentTokens(
-            containerRadius = 28.dp,
-            secondaryCardRadius = 18.dp,
+            containerRadius = 12.dp,
+            secondaryCardRadius = 8.dp,
             railItemHeight = 56.dp,
             workspacePadding = 20.dp,
             rowGap = 16.dp

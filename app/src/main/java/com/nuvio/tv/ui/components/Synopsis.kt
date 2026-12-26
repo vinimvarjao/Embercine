@@ -243,9 +243,9 @@ fun SynopsisOverlay(
                 .background(
                     Brush.linearGradient(
                         colors = listOf(
-                            Color(0xFF070707),
-                            Color(0xFF101010),
-                            Color(0xFF151515)
+                            Color(0xFF0A0807),
+                            Color(0xFF14100E),
+                            Color(0xFF1A1614)
                         )
                     )
                 )

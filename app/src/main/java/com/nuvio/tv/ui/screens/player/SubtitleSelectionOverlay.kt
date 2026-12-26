@@ -1659,7 +1659,8 @@ private fun StepperButton(
             focusedContentColor = Color.White
         ),
         shape = IconButtonDefaults.shape(shape = RoundedCornerShape(NuvioTheme.radii.md)),
-        scale = IconButtonDefaults.scale(focusedScale = 1f, pressedScale = 1f)
+        scale = IconButtonDefaults.scale(focusedScale = 1f, pressedScale = 1f),
+        border = IconButtonDefaults.border(focusedBorder = NuvioTheme.light.focus, focusedDisabledBorder = NuvioTheme.light.focus)
     ) {
         Icon(imageVector = icon, contentDescription = contentDescription)
     }
@@ -1853,10 +1854,7 @@ private fun overlayCardBorder() = CardDefaults.border(
         border = BorderStroke(NuvioTheme.spacing.xxs, Color.Transparent),
         shape = RoundedCornerShape(NuvioTheme.radii.md)
     ),
-    focusedBorder = Border(
-        border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xxs),
-        shape = RoundedCornerShape(NuvioTheme.radii.md)
-    )
+    focusedBorder = NuvioTheme.light.focus
 )
 
 /** Accessible name for a colour swatch: its own RGB value, as that is the only colour

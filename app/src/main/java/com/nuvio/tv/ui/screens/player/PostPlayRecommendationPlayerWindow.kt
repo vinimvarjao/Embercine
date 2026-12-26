@@ -32,7 +32,7 @@ internal fun PostPlayRecommendationPlayerWindow(
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val shape = RoundedCornerShape(12.dp)
+    val shape = RoundedCornerShape(8.dp)
     val description = stringResource(R.string.player_post_play_return_to_player)
 
     Card(
@@ -59,10 +59,7 @@ internal fun PostPlayRecommendationPlayerWindow(
                 border = BorderStroke(NuvioTheme.spacing.hairline, Color.Transparent),
                 shape = shape
             ),
-            focusedBorder = Border(
-                border = NuvioTheme.focusRing.border(NuvioTheme.spacing.xs),
-                shape = shape
-            )
+            focusedBorder = NuvioTheme.light.focus
         ),
         scale = CardDefaults.scale(focusedScale = 1f)
     ) {
