@@ -29,18 +29,20 @@ English · [Português (Brasil)](README.pt-BR.md)
 
 | Device | File |
 |---|---|
-| Fire TV Stick and most 32-bit TVs | `NuvioTV-emberpick-1-armeabi-v7a.apk` |
-| 64-bit Android TV | `NuvioTV-emberpick-1-arm64-v8a.apk` |
+| Fire TV Stick and most 32-bit TVs | `Embercine-emberpick-2-armeabi-v7a.apk` |
+| 64-bit Android TV | `Embercine-emberpick-2-arm64-v8a.apk` |
 
-The current release was built before the rename: it installs as **Nuvio Debug**
-(`com.nuviodebug.com`), next to the official app.
+Embercine installs as its own app (`app.embercine.tv`), next to the official one. If you used the
+earlier build (**Nuvio Debug**), add your addons again in Embercine, then uninstall the old one.
+
+Release APKs are signed with this certificate (SHA-256):
+`84d073317acba8b322fefd0174aab8a083e2aaff782ae23f09d1efbef8815348`
 
 ## Known limitations
 
-- The APK is a debug build, signed with a debug key.
 - **No Nuvio account login:** the build has no server keys (Supabase, TMDB, Trakt). Stremio
   addons can still be added.
-- An in-app update notice, if one appears, points to the official project, not to this fork.
+- Some screens still mention Nuvio where they mean Nuvio's own services (account, sync, support).
 
 Please do not report problems with Embercine to the Nuvio team.
 

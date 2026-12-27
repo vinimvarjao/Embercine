@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Nuvio</string>
+    <string name="app_name">Embercine</string>
     <string name="tv_channel_continue_watching">Verder kijken</string>
     <string name="type_movie">Film</string>
     <string name="type_movies">Films</string>
@@ -386,7 +386,7 @@
     <string name="appearance_settings_style">Stijl van instellingen</string>
     <string name="appearance_settings_style_subtitle">Kies hoe de instellingenschermen worden weergegeven</string>
     <string name="appearance_launcher_artwork">Launcher-illustratie</string>
-    <string name="appearance_launcher_artwork_subtitle">Kies hoe Nuvio op je tv-startscherm verschijnt</string>
+    <string name="appearance_launcher_artwork_subtitle">Kies hoe Embercine op je tv-startscherm verschijnt</string>
     <string name="ambient_mode_title">Ambient-modus</string>
     <string name="ambient_mode_subtitle">Toon illustraties uit je catalogi wanneer de tv niet wordt gebruikt</string>
     <string name="ambient_mode_enabled_subtitle">Vul het scherm met achtergronden als de afstandsbediening een tijd niet is gebruikt</string>
@@ -406,7 +406,7 @@
     <string name="appearance_app_icon_picker_title">Kies app-icoon &amp; banner</string>
     <string name="appearance_app_icon_picker_subtitle">Elke stijl bevat een bijpassend vierkant icoon en tv-banner</string>
     <string name="appearance_app_icon_confirmation_title">App-icoon wijzigen?</string>
-    <string name="appearance_app_icon_confirmation_message">Wijzigen naar %1$s sluit Nuvio af. Mogelijk moet je het apparaat opnieuw opstarten voordat de tv-banner wordt bijgewerkt. Kies OK om door te gaan.</string>
+    <string name="appearance_app_icon_confirmation_message">Wijzigen naar %1$s sluit Embercine af. Mogelijk moet je het apparaat opnieuw opstarten voordat de tv-banner wordt bijgewerkt. Kies OK om door te gaan.</string>
     <string name="appearance_app_icon_change_failed">Het icoon en de banner konden niet worden gewijzigd. Probeer het opnieuw.</string>
     <string name="appearance_app_icon_original">Origineel</string>
     <string name="appearance_app_icon_arctic_blue">Arctisch blauw</string>
@@ -453,7 +453,7 @@
     <string name="about_licenses_attributions">Licenties &amp; naamsvermelding</string>
     <string name="about_licenses_attributions_subtitle">Gegevensbronnen, dankbetuigingen en Android-licenties</string>
     <string name="licenses_attributions_title">Licenties &amp; naamsvermelding</string>
-    <string name="licenses_attributions_subtitle">Gegevensleveranciers, service-credits en Android-afspeellicenties die door Nuvio TV worden gebruikt.</string>
+    <string name="licenses_attributions_subtitle">Gegevensleveranciers, service-credits en Android-afspeellicenties die door Embercine worden gebruikt.</string>
     <string name="licenses_attributions_section_app">APP-LICENTIE</string>
     <string name="licenses_attributions_section_data">GEGEVENS &amp; SERVICES</string>
     <string name="licenses_attributions_section_playback">ANDROID-AFSPEELLICENTIES</string>
@@ -463,21 +463,21 @@
     <string name="licenses_attributions_nuvio_title">Nuvio TV</string>
     <string name="licenses_attributions_nuvio_body">De broncode en licentievoorwaarden zijn beschikbaar in de projectrepository. Gelicentieerd onder de GNU General Public License v3.0.</string>
     <string name="licenses_attributions_tmdb_title">The Movie Database (TMDB)</string>
-    <string name="licenses_attributions_tmdb_body">Nuvio gebruikt de TMDB-API voor metadata, illustraties, trailers, cast, productiedetails, collecties en aanbevelingen van films en series. Dit product gebruikt de TMDB-API, maar wordt niet onderschreven of gecertificeerd door TMDB.</string>
+    <string name="licenses_attributions_tmdb_body">Embercine gebruikt de TMDB-API voor metadata, illustraties, trailers, cast, productiedetails, collecties en aanbevelingen van films en series. Dit product gebruikt de TMDB-API, maar wordt niet onderschreven of gecertificeerd door TMDB.</string>
     <string name="licenses_attributions_trakt_title">Trakt</string>
-    <string name="licenses_attributions_trakt_body">Nuvio maakt verbinding met Trakt voor accountverificatie, kijkgeschiedenis, voortgangssynchronisatie, bibliotheekgegevens, beoordelingen, lijsten en reacties. Nuvio is niet verbonden aan of onderschreven door Trakt.</string>
+    <string name="licenses_attributions_trakt_body">Embercine maakt verbinding met Trakt voor accountverificatie, kijkgeschiedenis, voortgangssynchronisatie, bibliotheekgegevens, beoordelingen, lijsten en reacties. Embercine is niet verbonden aan of onderschreven door Trakt.</string>
     <string name="licenses_attributions_simkl_title">Simkl</string>
-    <string name="licenses_attributions_simkl_body">Nuvio maakt verbinding met Simkl voor accountverificatie, kijklijsten, kijkgeschiedenis, afspeelvoortgang en scrobbelen. Trackinggegevens voor films, series en anime worden geleverd door Simkl. Nuvio is niet verbonden aan of onderschreven door Simkl.</string>
+    <string name="licenses_attributions_simkl_body">Embercine maakt verbinding met Simkl voor accountverificatie, kijklijsten, kijkgeschiedenis, afspeelvoortgang en scrobbelen. Trackinggegevens voor films, series en anime worden geleverd door Simkl. Embercine is niet verbonden aan of onderschreven door Simkl.</string>
     <string name="licenses_attributions_premiumize_title">Premiumize</string>
-    <string name="licenses_attributions_premiumize_body">Nuvio maakt verbinding met Premiumize voor accountverificatie, toegang tot de cloudbibliotheek, cachecontroles en cloudafspeelfuncties. Nuvio is niet verbonden aan of onderschreven door Premiumize.</string>
+    <string name="licenses_attributions_premiumize_body">Embercine maakt verbinding met Premiumize voor accountverificatie, toegang tot de cloudbibliotheek, cachecontroles en cloudafspeelfuncties. Embercine is niet verbonden aan of onderschreven door Premiumize.</string>
     <string name="licenses_attributions_torbox_title">TorBox</string>
-    <string name="licenses_attributions_torbox_body">Nuvio maakt verbinding met TorBox voor accountverificatie, toegang tot de cloudbibliotheek, cachecontroles en cloudafspeelfuncties. Nuvio is niet verbonden aan of onderschreven door TorBox.</string>
+    <string name="licenses_attributions_torbox_body">Embercine maakt verbinding met TorBox voor accountverificatie, toegang tot de cloudbibliotheek, cachecontroles en cloudafspeelfuncties. Embercine is niet verbonden aan of onderschreven door TorBox.</string>
     <string name="licenses_attributions_mdblist_title">MDBList</string>
-    <string name="licenses_attributions_mdblist_body">Nuvio gebruikt MDBList voor beoordelingen, kijkgeschiedenis en het bijhouden van afspeelvoortgang. Nuvio is niet verbonden aan of onderschreven door MDBList.</string>
+    <string name="licenses_attributions_mdblist_body">Embercine gebruikt MDBList voor beoordelingen, kijkgeschiedenis en het bijhouden van afspeelvoortgang. Embercine is niet verbonden aan of onderschreven door MDBList.</string>
     <string name="licenses_attributions_introdb_title">IntroDB</string>
-    <string name="licenses_attributions_introdb_body">Nuvio gebruikt de IntroDB-API voor door de community aangeleverde tijdstempels van intro\'s, samenvattingen, aftitelingen en previews die worden gebruikt door de overslaanknoppen. Nuvio is niet verbonden aan of onderschreven door IntroDB.</string>
+    <string name="licenses_attributions_introdb_body">Embercine gebruikt de IntroDB-API voor door de community aangeleverde tijdstempels van intro\'s, samenvattingen, aftitelingen en previews die worden gebruikt door de overslaanknoppen. Embercine is niet verbonden aan of onderschreven door IntroDB.</string>
     <string name="licenses_attributions_imdb_title">Niet-commerciële IMDb-datasets</string>
-    <string name="licenses_attributions_imdb_body">Nuvio gebruikt niet-commerciële IMDb-datasets, waaronder title.ratings.tsv.gz, voor IMDb-beoordelingen en het aantal stemmen. Informatie met dank aan IMDb (https://www.imdb.com). Gebruikt met toestemming. IMDb-gegevens zijn bestemd voor persoonlijk en niet-commercieel gebruik onder de IMDb-voorwaarden.</string>
+    <string name="licenses_attributions_imdb_body">Embercine gebruikt niet-commerciële IMDb-datasets, waaronder title.ratings.tsv.gz, voor IMDb-beoordelingen en het aantal stemmen. Informatie met dank aan IMDb (https://www.imdb.com). Gebruikt met toestemming. IMDb-gegevens zijn bestemd voor persoonlijk en niet-commercieel gebruik onder de IMDb-voorwaarden.</string>
     <string name="licenses_attributions_exoplayer_title">AndroidX Media3 ExoPlayer 1.8.0</string>
     <string name="licenses_attributions_exoplayer_body">Gebruikt als Android-afspeelengine. Gelicentieerd onder de Apache License, versie 2.0.</string>
     <string name="licenses_attributions_libmpv_title">libmpv / libmpv-android</string>
@@ -504,7 +504,7 @@
     <string name="tracking_accounts_title">Accounts</string>
     <string name="tracking_accounts_subtitle">Trackingservices verbinden en beheren</string>
     <string name="tracking_sources_title">Bronnen</string>
-    <string name="tracking_sources_subtitle">Kies waar Nuvio je bibliotheek en kijkvoortgang uitleest. Tijdens het afspelen wordt naar elke verbonden service gescrobbeld.</string>
+    <string name="tracking_sources_subtitle">Kies waar Embercine je bibliotheek en kijkvoortgang uitleest. Tijdens het afspelen wordt naar elke verbonden service gescrobbeld.</string>
     <string name="tracking_trakt_features_title">Trakt-functies</string>
     <string name="tracking_trakt_features_subtitle">Trakt-specifieke geschiedenis, recensies en aanbevelingen</string>
     <string name="tracking_simkl_features_title">Simkl-functies</string>
@@ -542,8 +542,8 @@
     <string name="tracking_status_connecting">Verbinden</string>
     <string name="tracking_finish_connection">Goedkeuring van verbinding voltooien</string>
     <string name="tracking_connecting_provider">%1$s-verbinding starten…</string>
-    <string name="tracking_watch_progress_dialog_subtitle">Kies de service die Nuvio uitleest voor hervatten en Verder kijken. Scrobbelen blijft actief voor elke verbonden service.</string>
-    <string name="tracking_library_source_dialog_subtitle">Kies de service die Nuvio uitleest voor je bibliotheek. Tijdens het afspelen wordt naar elke verbonden service gescrobbeld.</string>
+    <string name="tracking_watch_progress_dialog_subtitle">Kies de service die Embercine uitleest voor hervatten en Verder kijken. Scrobbelen blijft actief voor elke verbonden service.</string>
+    <string name="tracking_library_source_dialog_subtitle">Kies de service die Embercine uitleest voor je bibliotheek. Tijdens het afspelen wordt naar elke verbonden service gescrobbeld.</string>
     <string name="tracking_trakt_progress_required">Beschikbaar wanneer Trakt de bron voor kijkvoortgang is</string>
     <string name="trakt_name">Trakt</string>
     <string name="simkl_name">Simkl</string>
@@ -553,7 +553,7 @@
     <string name="settings_advanced_subtitle">Prestaties, navigatie, cache en diagnostiek</string>
     <string name="experience_mode_essential">Essentieel</string>
     <string name="experience_mode_advanced">Geavanceerd</string>
-    <string name="experience_mode_choose_title">Kies je Nuvio-ervaring</string>
+    <string name="experience_mode_choose_title">Kies je Embercine-ervaring</string>
     <string name="experience_mode_choose_subtitle">Begin eenvoudig of ontgrendel elke aanpassing. Je kunt altijd wisselen.</string>
     <string name="experience_mode_essential_card_subtitle">Gerichte installatie, add-ons, afspeelbasis, Trakt en accountinstellingen.</string>
     <string name="experience_mode_advanced_card_subtitle">Volledige instellingen, indelingsopties, catalogusvolgorde, collecties, plug-ins en diagnostiek.</string>
@@ -831,7 +831,7 @@
     <string name="autoplay_fallback_next_source_blocked_by_engine_switch">Schakel Engine automatisch wisselen bij opstartfout uit om dit te gebruiken.</string>
     <string name="player_error_source_startup_timeout">De bron is niet binnen %1$d seconden gestart.</string>
     <string name="playback_release_decoder_on_background">Decoder vrijgeven op de achtergrond</string>
-    <string name="playback_release_decoder_on_background_sub">Geef de videodecoder vrij wanneer Nuvio naar de achtergrond gaat. Schakel dit in als het afspelen na terugkeer naar de app mislukt met een decoderfout. De speler laadt opnieuw bij terugkeer, ook na de screensaver</string>
+    <string name="playback_release_decoder_on_background_sub">Geef de videodecoder vrij wanneer Embercine naar de achtergrond gaat. Schakel dit in als het afspelen na terugkeer naar de app mislukt met een decoderfout. De speler laadt opnieuw bij terugkeer, ook na de screensaver</string>
     <string name="playback_external_forward_subtitles">Ondertiteling doorsturen naar externe speler</string>
     <string name="playback_external_forward_subtitles_sub">Haal ondertiteling in je voorkeurstaal op bij add-ons en geef die door aan de externe speler.</string>
     <string name="playback_external_send_skip_segments">Tijdstempels van intro en outro versturen</string>
@@ -858,8 +858,8 @@
     <string name="playback_player_ask_desc">Kies elke keer een speler</string>
     <string name="playback_player_auto">Automatisch (Beste voor inhoud)</string>
     <string name="playback_player_auto_desc">ExoPlayer voor films en series · MPV voor anime</string>
-    <string name="playback_engine_exoplayer_desc">Beste compatibiliteit met de huidige Nuvio-functies.</string>
-    <string name="playback_engine_mvplayer_desc">Gebruikt libmpv met de OSD-bediening van Nuvio. Experimenteel.</string>
+    <string name="playback_engine_exoplayer_desc">Beste compatibiliteit met de huidige Embercine-functies.</string>
+    <string name="playback_engine_mvplayer_desc">Gebruikt libmpv met de OSD-bediening van Embercine. Experimenteel.</string>
 
     <string name="video_section">Video</string>
     <string name="playback_true_black_letterbox">Puur zwarte balken</string>
@@ -1428,7 +1428,7 @@
     <string name="debrid_disconnect">Loskoppelen</string>
     <string name="debrid_device_auth_connected">%1$s is verbonden op dit apparaat.</string>
     <string name="debrid_device_auth_starting">Beveiligde aanmelding starten...</string>
-    <string name="debrid_device_auth_instructions">Scan de QR-code en voer deze code in om Nuvio goed te keuren.</string>
+    <string name="debrid_device_auth_instructions">Scan de QR-code en voer deze code in om Embercine goed te keuren.</string>
     <string name="debrid_device_auth_code_copied">Code gekopieerd.</string>
     <string name="debrid_device_auth_waiting">Wachten op goedkeuring...</string>
     <string name="debrid_device_auth_failed">Kon de aanmelding niet starten.</string>
@@ -1631,7 +1631,7 @@
     <string name="trakt_watch_progress_source_trakt">Trakt</string>
     <string name="trakt_watch_progress_source_nuvio">Nuvio Sync</string>
     <string name="trakt_library_source_title">Bibliotheekbron</string>
-    <string name="trakt_library_source_subtitle">Kies welke bron Nuvio uitleest voor je bibliotheek</string>
+    <string name="trakt_library_source_subtitle">Kies welke bron Embercine uitleest voor je bibliotheek</string>
     <string name="trakt_library_source_dialog_title">Bibliotheekbron</string>
     <string name="trakt_library_source_dialog_subtitle">Kies waar je bibliotheekitems worden opgeslagen en beheerd</string>
     <string name="trakt_library_source_trakt">Trakt</string>
@@ -1670,7 +1670,7 @@
     <string name="trakt_stat_watched_hours">Gekeken uren</string>
     <string name="trakt_disconnect">Verbinding verbreken</string>
     <string name="trakt_disconnect_title">Verbinding met Trakt verbreken?</string>
-    <string name="trakt_disconnect_subtitle">Dit verbreekt de verbinding tussen je Trakt-account en Nuvio.</string>
+    <string name="trakt_disconnect_subtitle">Dit verbreekt de verbinding tussen je Trakt-account en Embercine.</string>
     <string name="trakt_login">Aanmelden</string>
     <string name="trakt_retry">Opnieuw proberen</string>
     <string name="trakt_back">Terug</string>
@@ -1840,7 +1840,7 @@
     <string name="addon_install_btn">Installeren</string>
     <string name="addon_install_success">%1$s geïnstalleerd</string>
     <string name="addon_tracking_consent_title">Tracking-add-on</string>
-    <string name="addon_tracking_consent_body">%1$s is een tracking-add-on. Nuvio stuurt je activiteit naar deze add-on: wat je afspeelt, pauzeert en stopt, inclusief de afspeelpositie, wat je aan je bibliotheek toevoegt of eruit verwijdert, en wat je als bekeken of onbekeken markeert. Deze gegevens verlaten Nuvio en worden verwerkt door de ontwikkelaar van de add-on en de dienst waarmee die verbinding maakt.</string>
+    <string name="addon_tracking_consent_body">%1$s is een tracking-add-on. Embercine stuurt je activiteit naar deze add-on: wat je afspeelt, pauzeert en stopt, inclusief de afspeelpositie, wat je aan je bibliotheek toevoegt of eruit verwijdert, en wat je als bekeken of onbekeken markeert. Deze gegevens verlaten Embercine en worden verwerkt door de ontwikkelaar van de add-on en de dienst waarmee die verbinding maakt.</string>
     <string name="addon_tracking_consent_checkbox">Ik ga akkoord met het delen van mijn kijkactiviteit en bibliotheek met deze add-on</string>
     <string name="addon_tracking_consent_checked">Aangevinkt</string>
     <string name="addon_tracking_consent_unchecked">Niet aangevinkt</string>
@@ -1912,7 +1912,7 @@
     <string name="stream_type_torrent">Torrent</string>
     <string name="stream_type_youtube">YouTube</string>
     <string name="p2p_consent_title">P2P-streaming</string>
-    <string name="p2p_consent_body">Deze stream gebruikt peer-to-peer-technologie (P2P). Door P2P in te schakelen erken je en ga je ermee akkoord dat:\n\n\u2022 Je IP-adres zichtbaar is voor andere peers in het netwerk\n\u2022 Jij als enige verantwoordelijk bent voor de inhoud die je opent\n\u2022 Je bevestigt dat je het wettelijke recht hebt om deze inhoud in jouw rechtsgebied te streamen\n\u2022 Nuvio geen P2P-inhoud host, verspreidt of beheert\n\u2022 Nuvio geen aansprakelijkheid draagt voor juridische gevolgen van jouw gebruik van P2P-streaming\n\nJe gebruikt deze functie volledig op eigen risico. P2P kan altijd worden uitgeschakeld in de instellingen.</string>
+    <string name="p2p_consent_body">Deze stream gebruikt peer-to-peer-technologie (P2P). Door P2P in te schakelen erken je en ga je ermee akkoord dat:\n\n\u2022 Je IP-adres zichtbaar is voor andere peers in het netwerk\n\u2022 Jij als enige verantwoordelijk bent voor de inhoud die je opent\n\u2022 Je bevestigt dat je het wettelijke recht hebt om deze inhoud in jouw rechtsgebied te streamen\n\u2022 Embercine geen P2P-inhoud host, verspreidt of beheert\n\u2022 Embercine geen aansprakelijkheid draagt voor juridische gevolgen van jouw gebruik van P2P-streaming\n\nJe gebruikt deze functie volledig op eigen risico. P2P kan altijd worden uitgeschakeld in de instellingen.</string>
     <string name="p2p_consent_enable">P2P inschakelen</string>
     <string name="p2p_consent_cancel">Annuleren</string>
     <string name="settings_p2p_title">P2P-streaming</string>
@@ -2533,7 +2533,7 @@
     <string name="catalog_see_all_empty_title">Geen items beschikbaar</string>
     <string name="catalog_see_all_empty_subtitle">Probeer een andere catalogus of kom later terug</string>
 
-    <string name="layout_selection_welcome">Welkom bij Nuvio</string>
+    <string name="layout_selection_welcome">Welkom bij Embercine</string>
     <string name="layout_selection_subtitle">Kies je startschermindeling</string>
     <string name="layout_selection_continue">Doorgaan</string>
 
@@ -2740,7 +2740,7 @@
     <string name="cd_trailer_controls">Trailerbediening</string>
     <string name="cd_seek_bar">Voortgangsbalk</string>
     <string name="cd_unlink">Ontkoppelen</string>
-    <string name="cd_nuvio_logo">NuvioTV</string>
+    <string name="cd_nuvio_logo">Embercine</string>
     <string name="cd_trakt_logo">Trakt-logo</string>
     <string name="cd_trakt_qr">QR-code voor Trakt-activering</string>
     <string name="cd_imdb">IMDb</string>
@@ -2752,7 +2752,7 @@
     <string name="cd_expand">%1$s uitvouwen</string>
     <string name="cd_collapse">%1$s samenvouwen</string>
     <string name="cd_qr_login">QR-aanmeldcode</string>
-    <string name="cd_nuvio">Nuvio</string>
+    <string name="cd_nuvio">Embercine</string>
 
     <string name="debug_signin_success">Aanmelden gelukt</string>
     <string name="debug_generate_description">Door debug gegenereerd %1$s-item #%2$d</string>
@@ -2906,7 +2906,7 @@
     <string name="collections_editor_tmdb_list_helper">Voorbeeld: https://www.themoviedb.org/list/8504994 of 8504994.</string>
     <string name="collections_editor_tmdb_person_id">Persoon-ID</string>
     <string name="collections_editor_tmdb_person_helper">Voorbeeld: https://www.themoviedb.org/person/31-tom-hanks of 31.</string>
-    <string name="collections_editor_tmdb_title_helper">Wordt getoond als naam van de rij/het tabblad. Bij leeg laten maakt Nuvio er zelf een op basis van de bron.</string>
+    <string name="collections_editor_tmdb_title_helper">Wordt getoond als naam van de rij/het tabblad. Bij leeg laten maakt Embercine er zelf een op basis van de bron.</string>
     <string name="collections_editor_tmdb_quick_genres">Snelle genres</string>
     <string name="collections_editor_tmdb_quick_languages">Snelle talen</string>
     <string name="collections_editor_tmdb_quick_countries">Snelle landen</string>
@@ -3088,7 +3088,7 @@
     <string name="autoplay_regex_preset_no_remux_hdr">Geen REMUX/HDR</string>
 
     <!-- Playback settings sections -->
-    <string name="playback_player_internal_desc">Gebruik de ingebouwde speler van NuvioTV</string>
+    <string name="playback_player_internal_desc">Gebruik de ingebouwde speler van Embercine</string>
 
     <!-- Player runtime: torrent overlay + tracks -->
     <string name="player_torrent_peer_info">%1$d seeds · %2$d peers</string>
@@ -3193,9 +3193,9 @@
     <string name="simkl_visit">Simkl bezoeken</string>
     <string name="simkl_sync_info_action">Zo werkt synchroniseren</string>
     <string name="simkl_sync_info_title">Zo werkt synchroniseren met Simkl</string>
-    <string name="simkl_sync_info_description">Nuvio controleert Simkl automatisch hooguit eens per %1$d minuten. Wijzigingen die je via een andere app of de Simkl-website maakt, kunnen dus zo lang duren voordat ze zichtbaar zijn.</string>
+    <string name="simkl_sync_info_description">Embercine controleert Simkl automatisch hooguit eens per %1$d minuten. Wijzigingen die je via een andere app of de Simkl-website maakt, kunnen dus zo lang duren voordat ze zichtbaar zijn.</string>
     <string name="simkl_sync_info_activity">Bij elke vernieuwing wordt eerst gecontroleerd of Simkl wijzigingen meldt, waarna alleen de updates worden gedownload. Dit volgt de API-regels van Simkl, beperkt onnodig dataverbruik en houdt de dienst stabiel.</string>
-    <string name="simkl_sync_info_manual">Wijzigingen die je in Nuvio maakt, worden direct naar Simkl gestuurd. Gebruik Nu synchroniseren wanneer je wilt dat Nuvio eerder op wijzigingen elders controleert.</string>
+    <string name="simkl_sync_info_manual">Wijzigingen die je in Embercine maakt, worden direct naar Simkl gestuurd. Gebruik Nu synchroniseren wanneer je wilt dat Embercine eerder op wijzigingen elders controleert.</string>
     <string name="simkl_sync_info_library_statuses">Series die in de Simkl-lijsten On Hold of Dropped staan, worden verborgen in Verder kijken. Ze blijven verborgen zolang ze in een van beide lijsten staan.</string>
     <string name="simkl_sync_info_docs">Lees de handleiding voor Simkl-synchronisatie</string>
     <string name="error_open_browser_failed">Kon de browser niet openen</string>

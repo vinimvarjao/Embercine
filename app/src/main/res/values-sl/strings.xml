@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Nuvio</string>
+    <string name="app_name">Embercine</string>
     <string name="tv_channel_continue_watching">Nadaljuj z ogledom</string>
     <string name="type_movie">Film</string>
     <string name="type_movies">Filmi</string>
@@ -392,7 +392,7 @@
     <string name="appearance_settings_style">Slog nastavitev</string>
     <string name="appearance_settings_style_subtitle">Izberite, kako so prikazani zasloni z nastavitvami</string>
     <string name="appearance_launcher_artwork">Grafika zaganjalnika</string>
-    <string name="appearance_launcher_artwork_subtitle">Izberite, kako se Nuvio prikaže na začetnem zaslonu televizorja</string>
+    <string name="appearance_launcher_artwork_subtitle">Izberite, kako se Embercine prikaže na začetnem zaslonu televizorja</string>
     <string name="ambient_mode_title">Ambientalni način</string>
     <string name="ambient_mode_subtitle">Prikaži naslovnice iz katalogov, ko televizor miruje</string>
     <string name="ambient_mode_enabled_subtitle">Zapolni zaslon z ozadji po določenem času brez uporabe daljinskega upravljalnika</string>
@@ -414,7 +414,7 @@
     <string name="appearance_app_icon_picker_title">Izberite ikono in pasico aplikacije</string>
     <string name="appearance_app_icon_picker_subtitle">Vsak slog vključuje ujemajočo se kvadratno ikono in TV-pasico</string>
     <string name="appearance_app_icon_confirmation_title">Spremenim ikono aplikacije?</string>
-    <string name="appearance_app_icon_confirmation_message">Preklop na %1$s bo zaprl Nuvio. Za posodobitev TV-pasice bo morda potreben ponovni zagon naprave. Izberite V redu za nadaljevanje.</string>
+    <string name="appearance_app_icon_confirmation_message">Preklop na %1$s bo zaprl Embercine. Za posodobitev TV-pasice bo morda potreben ponovni zagon naprave. Izberite V redu za nadaljevanje.</string>
     <string name="appearance_app_icon_change_failed">Ikone in pasice ni bilo mogoče spremeniti. Poskusite znova.</string>
     <string name="appearance_app_icon_original">Izvirna</string>
     <string name="appearance_app_icon_arctic_blue">Arktično modra</string>
@@ -461,7 +461,7 @@
     <string name="about_licenses_attributions">Licence in avtorstvo</string>
     <string name="about_licenses_attributions_subtitle">Viri podatkov, zahvale in licence za Android</string>
     <string name="licenses_attributions_title">Licence in avtorstvo</string>
-    <string name="licenses_attributions_subtitle">Ponudniki podatkov, zasluge za storitve in licence za predvajanje v sistemu Android, ki jih uporablja Nuvio TV.</string>
+    <string name="licenses_attributions_subtitle">Ponudniki podatkov, zasluge za storitve in licence za predvajanje v sistemu Android, ki jih uporablja Embercine.</string>
     <string name="licenses_attributions_section_app">LICENCA APLIKACIJE</string>
     <string name="licenses_attributions_section_data">PODATKI IN STORITVE</string>
     <string name="licenses_attributions_section_playback">LICENCE ZA PREDVAJANJE V ANDROIDU</string>
@@ -471,21 +471,21 @@
     <string name="licenses_attributions_nuvio_title">Nuvio TV</string>
     <string name="licenses_attributions_nuvio_body">Izvorna koda in licenčni pogoji so na voljo v repozitoriju projekta. Licencirano pod GNU General Public License v3.0.</string>
     <string name="licenses_attributions_tmdb_title">The Movie Database (TMDB)</string>
-    <string name="licenses_attributions_tmdb_body">Nuvio uporablja API TMDB za metapodatke o filmih in TV serijah, naslovnice, napovednike, igralsko zasedbo, podrobnosti o produkciji, zbirke in priporočila. Ta izdelek uporablja API TMDB, vendar ni odobren ali certificiran s strani TMDB.</string>
+    <string name="licenses_attributions_tmdb_body">Embercine uporablja API TMDB za metapodatke o filmih in TV serijah, naslovnice, napovednike, igralsko zasedbo, podrobnosti o produkciji, zbirke in priporočila. Ta izdelek uporablja API TMDB, vendar ni odobren ali certificiran s strani TMDB.</string>
     <string name="licenses_attributions_trakt_title">Trakt</string>
-    <string name="licenses_attributions_trakt_body">Nuvio se poveže s Traktom za preverjanje pristnosti računa, zgodovino ogledov, sinhronizacijo napredka, podatke knjižnice, ocene, sezname in komentarje. Nuvio ni povezan s Traktom ali odobren z njegove strani.</string>
+    <string name="licenses_attributions_trakt_body">Embercine se poveže s Traktom za preverjanje pristnosti računa, zgodovino ogledov, sinhronizacijo napredka, podatke knjižnice, ocene, sezname in komentarje. Embercine ni povezan s Traktom ali odobren z njegove strani.</string>
     <string name="licenses_attributions_simkl_title">Simkl</string>
-    <string name="licenses_attributions_simkl_body">Nuvio se poveže s Simklom za preverjanje pristnosti računa, sezname za ogled, zgodovino ogledov, napredek predvajanja in beleženje ogledov. Podatke za sledenje filmom, serijam in animejem zagotavlja Simkl. Nuvio ni povezan s Simklom ali odobren z njegove strani.</string>
+    <string name="licenses_attributions_simkl_body">Embercine se poveže s Simklom za preverjanje pristnosti računa, sezname za ogled, zgodovino ogledov, napredek predvajanja in beleženje ogledov. Podatke za sledenje filmom, serijam in animejem zagotavlja Simkl. Embercine ni povezan s Simklom ali odobren z njegove strani.</string>
     <string name="licenses_attributions_premiumize_title">Premiumize</string>
-    <string name="licenses_attributions_premiumize_body">Nuvio se poveže s Premiumize za preverjanje pristnosti računa, dostop do knjižnice v oblaku, preverjanje predpomnilnika in funkcije predvajanja iz oblaka. Nuvio ni povezan s Premiumize ali odobren z njegove strani.</string>
+    <string name="licenses_attributions_premiumize_body">Embercine se poveže s Premiumize za preverjanje pristnosti računa, dostop do knjižnice v oblaku, preverjanje predpomnilnika in funkcije predvajanja iz oblaka. Embercine ni povezan s Premiumize ali odobren z njegove strani.</string>
     <string name="licenses_attributions_torbox_title">TorBox</string>
-    <string name="licenses_attributions_torbox_body">Nuvio se poveže s TorBoxom za preverjanje pristnosti računa, dostop do knjižnice v oblaku, preverjanje predpomnilnika in funkcije predvajanja iz oblaka. Nuvio ni povezan s TorBoxom ali odobren z njegove strani.</string>
+    <string name="licenses_attributions_torbox_body">Embercine se poveže s TorBoxom za preverjanje pristnosti računa, dostop do knjižnice v oblaku, preverjanje predpomnilnika in funkcije predvajanja iz oblaka. Embercine ni povezan s TorBoxom ali odobren z njegove strani.</string>
     <string name="licenses_attributions_mdblist_title">MDBList</string>
-    <string name="licenses_attributions_mdblist_body">Nuvio uporablja MDBList za ocene, zgodovino ogledov in sledenje predvajanju. Nuvio ni povezan z MDBList ali odobren z njegove strani.</string>
+    <string name="licenses_attributions_mdblist_body">Embercine uporablja MDBList za ocene, zgodovino ogledov in sledenje predvajanju. Embercine ni povezan z MDBList ali odobren z njegove strani.</string>
     <string name="licenses_attributions_introdb_title">IntroDB</string>
-    <string name="licenses_attributions_introdb_body">Nuvio uporablja API IntroDB za časovne žige uvodov, povzetkov, odjavnih špic in predogledov, ki jih prispeva skupnost, uporabljajo pa se za gumbe za preskakovanje. Nuvio ni povezan z IntroDB ali odobren z njegove strani.</string>
+    <string name="licenses_attributions_introdb_body">Embercine uporablja API IntroDB za časovne žige uvodov, povzetkov, odjavnih špic in predogledov, ki jih prispeva skupnost, uporabljajo pa se za gumbe za preskakovanje. Embercine ni povezan z IntroDB ali odobren z njegove strani.</string>
     <string name="licenses_attributions_imdb_title">Nekomercialne zbirke podatkov IMDb</string>
-    <string name="licenses_attributions_imdb_body">Nuvio uporablja nekomercialne zbirke podatkov IMDb, vključno s title.ratings.tsv.gz, za ocene in število glasov IMDb. Informacije so v lasti IMDb (https://www.imdb.com). Uporabljeno z dovoljenjem. Podatki IMDb so za osebno in nekomercialno uporabo pod pogoji IMDb.</string>
+    <string name="licenses_attributions_imdb_body">Embercine uporablja nekomercialne zbirke podatkov IMDb, vključno s title.ratings.tsv.gz, za ocene in število glasov IMDb. Informacije so v lasti IMDb (https://www.imdb.com). Uporabljeno z dovoljenjem. Podatki IMDb so za osebno in nekomercialno uporabo pod pogoji IMDb.</string>
     <string name="licenses_attributions_exoplayer_title">AndroidX Media3 ExoPlayer 1.8.0</string>
     <string name="licenses_attributions_exoplayer_body">Uporablja se kot mehanizem za predvajanje v sistemu Android. Licencirano pod licenco Apache, različica 2.0.</string>
     <string name="licenses_attributions_libmpv_title">libmpv / libmpv-android</string>
@@ -512,7 +512,7 @@
     <string name="tracking_accounts_title">Računi</string>
     <string name="tracking_accounts_subtitle">Povežite in upravljajte storitve sledenja</string>
     <string name="tracking_sources_title">Viri</string>
-    <string name="tracking_sources_subtitle">Izberite, od kod Nuvio bere vašo knjižnico in napredek ogledov. Predvajanje se beleži v vsaki povezani storitvi.</string>
+    <string name="tracking_sources_subtitle">Izberite, od kod Embercine bere vašo knjižnico in napredek ogledov. Predvajanje se beleži v vsaki povezani storitvi.</string>
     <string name="tracking_trakt_features_title">Funkcije Trakt</string>
     <string name="tracking_trakt_features_subtitle">Zgodovina, ocene in priporočila za Trakt</string>
     <string name="tracking_simkl_features_title">Funkcije Simkl</string>
@@ -550,8 +550,8 @@
     <string name="tracking_status_connecting">Povezovanje</string>
     <string name="tracking_finish_connection">Dokončaj odobritev povezave</string>
     <string name="tracking_connecting_provider">Vzpostavljanje povezave s %1$s…</string>
-    <string name="tracking_watch_progress_dialog_subtitle">Izberite storitev, iz katere Nuvio bere za nadaljevanje in Nadaljuj z ogledom. Beleženje ogledov ostane aktivno za vse povezane storitve.</string>
-    <string name="tracking_library_source_dialog_subtitle">Izberite storitev, iz katere Nuvio bere vašo Knjižnico. Predvajanje se beleži v vsaki povezani storitvi.</string>
+    <string name="tracking_watch_progress_dialog_subtitle">Izberite storitev, iz katere Embercine bere za nadaljevanje in Nadaljuj z ogledom. Beleženje ogledov ostane aktivno za vse povezane storitve.</string>
+    <string name="tracking_library_source_dialog_subtitle">Izberite storitev, iz katere Embercine bere vašo Knjižnico. Predvajanje se beleži v vsaki povezani storitvi.</string>
     <string name="tracking_trakt_progress_required">Na voljo, ko je Trakt vir napredka gledanja</string>
     <string name="trakt_name">Trakt</string>
     <string name="simkl_name">Simkl</string>
@@ -561,7 +561,7 @@
     <string name="settings_advanced_subtitle">Zmogljivost, navigacija, predpomnilnik in diagnostika</string>
     <string name="experience_mode_essential">Osnovno</string>
     <string name="experience_mode_advanced">Napredno</string>
-    <string name="experience_mode_choose_title">Izberite svojo izkušnjo Nuvio</string>
+    <string name="experience_mode_choose_title">Izberite svojo izkušnjo Embercine</string>
     <string name="experience_mode_choose_subtitle">Začnite preprosto ali odklenite vsako prilagoditev. Kadarkoli lahko preklopite.</string>
     <string name="experience_mode_essential_card_subtitle">Osredotočena nastavitev, dodatki, osnove predvajanja, Trakt in nastavitve računa.</string>
     <string name="experience_mode_advanced_card_subtitle">Vse nastavitve, kontrolniki postavitve, vrstni red kataloga, zbirke, vtičniki in diagnostika.</string>
@@ -839,7 +839,7 @@
     <string name="autoplay_fallback_next_source_blocked_by_engine_switch">Za uporabo te možnosti izklopite samodejni preklop pogona ob napaki pri zagonu.</string>
     <string name="player_error_source_startup_timeout">Vir se ni zagnal v %1$d sekundah.</string>
     <string name="playback_release_decoder_on_background">Sprosti dekoder v ozadju</string>
-    <string name="playback_release_decoder_on_background_sub">Sprosti video dekoder, ko gre Nuvio v ozadje. Vklopite, če predvajanje po vrnitvi v aplikacijo ne uspe zaradi napake dekoderja. Predvajalnik se ob vrnitvi znova naloži, tudi po ohranjevalniku zaslona.</string>
+    <string name="playback_release_decoder_on_background_sub">Sprosti video dekoder, ko gre Embercine v ozadje. Vklopite, če predvajanje po vrnitvi v aplikacijo ne uspe zaradi napake dekoderja. Predvajalnik se ob vrnitvi znova naloži, tudi po ohranjevalniku zaslona.</string>
     <string name="playback_external_forward_subtitles">Posreduj podnapise zunanjemu predvajalniku</string>
     <string name="playback_external_forward_subtitles_sub">Pridobi podnapise v želenem jeziku iz dodatkov in jih posreduj zunanjemu predvajalniku.</string>
     <string name="playback_external_send_skip_segments">Pošlji časovne žige uvoda in odjave</string>
@@ -866,8 +866,8 @@
     <string name="playback_player_ask_desc">Vsakič izberi predvajalnik</string>
     <string name="playback_player_auto">Samodejno (najboljše za vsebino)</string>
     <string name="playback_player_auto_desc">ExoPlayer za filme in TV-serije · MPV za anime</string>
-    <string name="playback_engine_exoplayer_desc">Najboljša združljivost s trenutnimi funkcijami Nuvio.</string>
-    <string name="playback_engine_mvplayer_desc">Uporablja libmpv s kontrolniki Nuvio OSD. Eksperimentalno.</string>
+    <string name="playback_engine_exoplayer_desc">Najboljša združljivost s trenutnimi funkcijami Embercine.</string>
+    <string name="playback_engine_mvplayer_desc">Uporablja libmpv s kontrolniki Embercine OSD. Eksperimentalno.</string>
 
     <string name="video_section">Video</string>
     <string name="playback_true_black_letterbox">Pravi črni robovi</string>
@@ -1443,7 +1443,7 @@
     <string name="debrid_disconnect">Prekini povezavo</string>
     <string name="debrid_device_auth_connected">%1$s je povezan na tej napravi.</string>
     <string name="debrid_device_auth_starting">Začenjanje varne prijave...</string>
-    <string name="debrid_device_auth_instructions">Skenirajte kodo QR in vnesite to kodo za odobritev Nuvio.</string>
+    <string name="debrid_device_auth_instructions">Skenirajte kodo QR in vnesite to kodo za odobritev Embercine.</string>
     <string name="debrid_device_auth_code_copied">Koda kopirana.</string>
     <string name="debrid_device_auth_waiting">Čakanje na odobritev...</string>
     <string name="debrid_device_auth_failed">Prijave ni bilo mogoče začeti.</string>
@@ -1685,7 +1685,7 @@
     <string name="trakt_stat_watched_hours">Ure gledanja</string>
     <string name="trakt_disconnect">Prekini povezavo</string>
     <string name="trakt_disconnect_title">Prekinitev povezave s Trakt?</string>
-    <string name="trakt_disconnect_subtitle">To bo prekinilo povezavo vašega Trakt računa z Nuvio.</string>
+    <string name="trakt_disconnect_subtitle">To bo prekinilo povezavo vašega Trakt računa z Embercine.</string>
     <string name="trakt_login">Prijava</string>
     <string name="trakt_retry">Poskusi znova</string>
     <string name="trakt_back">Nazaj</string>
@@ -1855,7 +1855,7 @@
     <string name="addon_install_btn">Namesti</string>
     <string name="addon_install_success">Nameščen %1$s</string>
     <string name="addon_tracking_consent_title">Dodatek za sledenje</string>
-    <string name="addon_tracking_consent_body">%1$s je dodatek za sledenje. Nuvio mu bo pošiljal vašo dejavnost: kaj predvajate, ustavljate in zaustavljate skupaj s položajem predvajanja, kaj dodate v knjižnico ali odstranite iz nje ter kaj označite kot ogledano ali neogledano. Ti podatki zapustijo Nuvio in jih obdeluje razvijalec dodatka ter storitev, s katero se povezuje.</string>
+    <string name="addon_tracking_consent_body">%1$s je dodatek za sledenje. Embercine mu bo pošiljal vašo dejavnost: kaj predvajate, ustavljate in zaustavljate skupaj s položajem predvajanja, kaj dodate v knjižnico ali odstranite iz nje ter kaj označite kot ogledano ali neogledano. Ti podatki zapustijo Embercine in jih obdeluje razvijalec dodatka ter storitev, s katero se povezuje.</string>
     <string name="addon_tracking_consent_checkbox">Strinjam se z deljenjem svoje dejavnosti ogledov in knjižnice s tem dodatkom</string>
     <string name="addon_tracking_consent_checked">Označeno</string>
     <string name="addon_tracking_consent_unchecked">Ni označeno</string>
@@ -1927,7 +1927,7 @@
     <string name="stream_type_torrent">Torrent</string>
     <string name="stream_type_youtube">YouTube</string>
     <string name="p2p_consent_title">P2P pretakanje</string>
-    <string name="p2p_consent_body">To pretakanje uporablja tehnologijo peer-to-peer (P2P). Z omogočanjem P2P potrjujete in se strinjate z naslednjim:\n\n\u2022 Vaš IP naslov bo viden drugim uporabnikom v omrežju\n\u2022 Sami ste izključno odgovorni za vsebino, do katere dostopate\n\u2022 Potrjujete, da imate zakonsko pravico do pretakanja te vsebine v vaši državi/jurisdikciji\n\u2022 Nuvio ne gosti, distribuira ali nadzoruje nobene P2P vsebine\n\u2022 Nuvio ne prevzema nobene odgovornosti za morebitne pravne posledice, ki bi izhajale iz vaše uporabe P2P pretakanja\n\nTo funkcijo uporabljate izključno na lastno odgovornost. P2P lahko kadar koli onemogočite v nastavitvah.</string>
+    <string name="p2p_consent_body">To pretakanje uporablja tehnologijo peer-to-peer (P2P). Z omogočanjem P2P potrjujete in se strinjate z naslednjim:\n\n\u2022 Vaš IP naslov bo viden drugim uporabnikom v omrežju\n\u2022 Sami ste izključno odgovorni za vsebino, do katere dostopate\n\u2022 Potrjujete, da imate zakonsko pravico do pretakanja te vsebine v vaši državi/jurisdikciji\n\u2022 Embercine ne gosti, distribuira ali nadzoruje nobene P2P vsebine\n\u2022 Embercine ne prevzema nobene odgovornosti za morebitne pravne posledice, ki bi izhajale iz vaše uporabe P2P pretakanja\n\nTo funkcijo uporabljate izključno na lastno odgovornost. P2P lahko kadar koli onemogočite v nastavitvah.</string>
     <string name="p2p_consent_enable">Omogoči P2P</string>
     <string name="p2p_consent_cancel">Prekliči</string>
     <string name="settings_p2p_title">P2P pretakanje</string>
@@ -2552,7 +2552,7 @@
     <string name="catalog_see_all_empty_title">Ni elementov na voljo</string>
     <string name="catalog_see_all_empty_subtitle">Poskusite z drugim katalogom ali preverite kasneje</string>
 
-    <string name="layout_selection_welcome">Dobrodošli v Nuvio</string>
+    <string name="layout_selection_welcome">Dobrodošli v Embercine</string>
     <string name="layout_selection_subtitle">Izberite postavitev vašega domačega zaslona</string>
     <string name="layout_selection_continue">Nadaljuj</string>
 
@@ -2759,7 +2759,7 @@
     <string name="cd_trailer_controls">Kontrole napovednika</string>
     <string name="cd_seek_bar">Vrstica za premikanje</string>
     <string name="cd_unlink">Odstrani povezavo</string>
-    <string name="cd_nuvio_logo">NuvioTV</string>
+    <string name="cd_nuvio_logo">Embercine</string>
     <string name="cd_trakt_logo">Logotip Trakt</string>
     <string name="cd_trakt_qr">QR za aktivacijo Trakt</string>
     <string name="cd_imdb">IMDb</string>
@@ -2771,7 +2771,7 @@
     <string name="cd_expand">Razširi %1$s</string>
     <string name="cd_collapse">Strni %1$s</string>
     <string name="cd_qr_login">QR koda za prijavo</string>
-    <string name="cd_nuvio">Nuvio</string>
+    <string name="cd_nuvio">Embercine</string>
 
     <string name="debug_signin_success">Prijava uspešna</string>
     <string name="debug_generate_description">Sistem debug je ustvaril %1$s element #%2$d</string>
@@ -2925,7 +2925,7 @@
     <string name="collections_editor_tmdb_list_helper">Primer: https://www.themoviedb.org/list/8504994 ali 8504994.</string>
     <string name="collections_editor_tmdb_person_id">ID osebe</string>
     <string name="collections_editor_tmdb_person_helper">Primer: https://www.themoviedb.org/person/31-tom-hanks ali 31.</string>
-    <string name="collections_editor_tmdb_title_helper">Prikazano kot ime vrstice/zavihka. Če je prazno, ga Nuvio ustvari iz vira.</string>
+    <string name="collections_editor_tmdb_title_helper">Prikazano kot ime vrstice/zavihka. Če je prazno, ga Embercine ustvari iz vira.</string>
     <string name="collections_editor_tmdb_quick_genres">Hitri žanri</string>
     <string name="collections_editor_tmdb_quick_languages">Hitri jeziki</string>
     <string name="collections_editor_tmdb_quick_countries">Hitre države</string>
@@ -3107,7 +3107,7 @@
     <string name="autoplay_regex_preset_no_remux_hdr">Brez REMUX/HDR</string>
 
     <!-- Playback settings sections -->
-    <string name="playback_player_internal_desc">Uporabi vgrajeni predvajalnik NuvioTV</string>
+    <string name="playback_player_internal_desc">Uporabi vgrajeni predvajalnik Embercine</string>
 
     <!-- Player runtime: torrent overlay + tracks -->
     <string name="player_torrent_peer_info">%1$d sejalcev · %2$d vrstnikov</string>
@@ -3212,9 +3212,9 @@
     <string name="simkl_visit">Obišči Simkl</string>
     <string name="simkl_sync_info_action">Kako deluje sinhronizacija</string>
     <string name="simkl_sync_info_title">Kako deluje sinhronizacija Simkl</string>
-    <string name="simkl_sync_info_description">Nuvio samodejno preverja Simkl največ enkrat na %1$d minut. Spremembe, narejene v drugi aplikaciji ali na spletni strani Simkl, se lahko prikažejo šele po tem času.</string>
+    <string name="simkl_sync_info_description">Embercine samodejno preverja Simkl največ enkrat na %1$d minut. Spremembe, narejene v drugi aplikaciji ali na spletni strani Simkl, se lahko prikažejo šele po tem času.</string>
     <string name="simkl_sync_info_activity">Vsako osveževanje najprej preveri, ali Simkl poroča o kakršnih koli spremembah, in prenese le posodobitve. To sledi pravilom API-ja Simkl, zmanjšuje nepotrebno porabo podatkov in pomaga ohranjati stabilnost storitve.</string>
-    <string name="simkl_sync_info_manual">Spremembe, narejene v Nuviu, se pošljejo na Simkl takoj. Uporabite Sinhroniziraj zdaj, kadar želite, da Nuvio prej preveri spremembe na daljavo.</string>
+    <string name="simkl_sync_info_manual">Spremembe, narejene v Nuviu, se pošljejo na Simkl takoj. Uporabite Sinhroniziraj zdaj, kadar želite, da Embercine prej preveri spremembe na daljavo.</string>
     <string name="simkl_sync_info_library_statuses">Serije na seznamih Na čakanju ali Opuščeno na Simklu so skrite iz razdelka Nadaljuj z ogledom. Skrite ostanejo, dokler so na katerem od teh seznamov.</string>
     <string name="simkl_sync_info_docs">Preberi vodnik za sinhronizacijo Simkl</string>
     <string name="error_open_browser_failed">Brskalnika ni bilo mogoče odpreti</string>
