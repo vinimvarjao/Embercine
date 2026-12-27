@@ -5,6 +5,7 @@
 
 package com.nuvio.tv.ui.screens.player
 
+import com.nuvio.tv.ui.theme.glass
 import com.nuvio.tv.ui.util.towardEnd
 import com.nuvio.tv.ui.util.isRtlLayout
 import androidx.compose.runtime.mutableStateMapOf
@@ -4516,7 +4517,7 @@ private fun SpeedSelectionDialog(
                 .playerControlsBrightness(brightness)
                 .width(300.dp)
                 .clip(RoundedCornerShape(NuvioTheme.radii.xl))
-                .background(NuvioTheme.colors.BackgroundElevated)
+                .glass(RoundedCornerShape(NuvioTheme.radii.xl), false)
         ) {
             Column(
                 modifier = Modifier.padding(NuvioTheme.spacing.xl)
@@ -4569,7 +4570,7 @@ private fun DiscTitlesDialog(
             modifier = Modifier
                 .width(460.dp)
                 .clip(RoundedCornerShape(NuvioTheme.radii.xl))
-                .background(NuvioTheme.colors.BackgroundElevated)
+                .glass(RoundedCornerShape(NuvioTheme.radii.xl), false)
         ) {
             Column(
                 modifier = Modifier.padding(NuvioTheme.spacing.xl)
@@ -4679,7 +4680,7 @@ private fun MoreActionsDialog(
             modifier = Modifier
                 .width(360.dp)
                 .clip(RoundedCornerShape(NuvioTheme.radii.xl))
-                .background(NuvioTheme.colors.BackgroundElevated)
+                .glass(RoundedCornerShape(NuvioTheme.radii.xl), false)
         ) {
             Column(
                 modifier = Modifier.padding(NuvioTheme.spacing.xl),

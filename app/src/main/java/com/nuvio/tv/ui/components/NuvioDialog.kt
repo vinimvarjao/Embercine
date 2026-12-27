@@ -1,5 +1,6 @@
 package com.nuvio.tv.ui.components
 
+import com.nuvio.tv.ui.theme.glass
 import com.nuvio.tv.ui.theme.NuvioTheme
 import com.nuvio.tv.ui.util.contentTextDirection
 
@@ -62,7 +63,7 @@ fun NuvioDialog(
     val maxDialogHeight = (LocalConfiguration.current.screenHeightDp.dp - NuvioTheme.spacing.xxxl).coerceAtLeast(320.dp)
     val containerShape = RoundedCornerShape(containerCornerRadius)
     val backgroundModifier = if (containerBrush == null) {
-        Modifier.background(NuvioTheme.colors.BackgroundElevated, containerShape)
+        Modifier.glass(containerShape, false)
     } else {
         Modifier.background(containerBrush, containerShape)
     }
@@ -78,10 +79,13 @@ fun NuvioDialog(
                 .heightIn(max = maxDialogHeight)
                 .clip(containerShape)
                 .then(backgroundModifier)
-                .border(
-                    containerBorderWidth,
-                    containerBorderColor ?: NuvioTheme.colors.Border,
-                    containerShape
+                // the glass has its own edge of light
+                .then(
+                    if (containerBrush == null && containerBorderColor == null) Modifier else Modifier.border(
+                        containerBorderWidth,
+                        containerBorderColor ?: NuvioTheme.colors.Border,
+                        containerShape
+                    )
                 )
                 .onPreviewKeyEvent { event ->
                     val native = event.nativeKeyEvent

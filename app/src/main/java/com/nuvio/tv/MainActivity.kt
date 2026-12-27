@@ -224,6 +224,7 @@ import dev.chrisbanes.haze.HazeState
 import dev.chrisbanes.haze.HazeInputScale
 import dev.chrisbanes.haze.hazeEffect
 import dev.chrisbanes.haze.hazeSource
+import com.nuvio.tv.ui.theme.glass
 import java.util.Locale
 import javax.inject.Inject
 import kotlinx.coroutines.delay
@@ -1713,7 +1714,14 @@ private fun LegacySidebarScaffold(
                             alpha = legacySidebarPresence
                             translationX = -(1f - legacySidebarPresence) * 80.dp.toPx()
                         }
-                        .screenGround()
+                        .then(
+                            // open, it floats over the page as glass; closed, it is just the ground
+                            if (drawerValue == DrawerValue.Open) {
+                                Modifier.glass(RoundedCornerShape(topEnd = 24.dp, bottomEnd = 24.dp), false)
+                            } else {
+                                Modifier.screenGround()
+                            }
+                        )
                         .padding(NuvioTheme.spacing.card.outer)
                         .selectableGroup()
                         .onFocusChanged { drawerHasFocus = it.hasFocus }
@@ -2500,18 +2508,6 @@ private fun CollapsedSidebarPill(
 ) {
     val pillShape = RoundedCornerShape(NuvioRadii.tokens.full)
     val colors = NuvioTheme.colors
-    val bgElevated = colors.BackgroundElevated
-    val bgCard = colors.BackgroundCard
-    val borderBase = colors.Border
-    val mediaColors = colors.media
-    val pillBackgroundBrush = remember(blurEnabled) {
-        val alpha = if (blurEnabled) 0.65f else 0.96f
-        Brush.verticalGradient(listOf(
-            Color(0xFF1D1917).copy(alpha = alpha),
-            Color(0xFF1D1917).copy(alpha = alpha)
-        ))
-    }
-
     Row(
         modifier = modifier
             .focusProperties { canFocus = false }
@@ -2537,7 +2533,7 @@ private fun CollapsedSidebarPill(
                         Modifier
                     }
                 )
-                .background(brush = pillBackgroundBrush, shape = pillShape)
+                .glass(pillShape, blurEnabled)
         ) {
             Row(
                 modifier = Modifier

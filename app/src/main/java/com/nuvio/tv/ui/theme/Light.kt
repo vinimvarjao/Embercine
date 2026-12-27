@@ -13,6 +13,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
@@ -178,6 +179,42 @@ fun Modifier.lit(on: Boolean, light: NuvioLight): Modifier = if (!on) this else 
         brush = border.border.brush,
         style = Stroke(border.border.width.toPx())
     )
+}
+
+/**
+ * The glass of a menu that floats over the page: a warm sheet that lets it show through, a white
+ * wash that fades down, the accent caught in the top corner and a hairline of light on the edge.
+ * Plain gradients, like the rest: whoever wants the page blurred puts the blur behind it.
+ */
+@Composable
+fun Modifier.glass(shape: Shape, blurred: Boolean): Modifier {
+    val base = if (NuvioTheme.colors.Background == Color.Black) Color.Black else Color(0xFF1D1917)
+    val accent = NuvioTheme.colors.FocusRing
+    return drawWithCache {
+        val outline = shape.createOutline(size, layoutDirection, this)
+        val start = if (layoutDirection == LayoutDirection.Rtl) size.width else 0f
+        val tint = base.copy(alpha = if (blurred) 0.62f else 0.90f)
+        val wash = Brush.verticalGradient(
+            0f to Color.White.copy(alpha = 0.05f),
+            0.45f to Color.White.copy(alpha = 0.015f),
+            1f to Color.White.copy(alpha = 0f)
+        )
+        val glow = Brush.radialGradient(
+            listOf(accent.copy(alpha = 0.07f), accent.copy(alpha = 0f)),
+            center = Offset(start, 0f),
+            radius = size.width.coerceAtLeast(1f) * 1.3f
+        )
+        val edge = Brush.verticalGradient(
+            listOf(Color.White.copy(alpha = 0.18f), Color.White.copy(alpha = 0.06f))
+        )
+        val line = Stroke(1.dp.toPx())
+        onDrawBehind {
+            drawOutline(outline, tint)
+            drawOutline(outline, wash)
+            drawOutline(outline, glow)
+            drawOutline(outline, edge, style = line)
+        }
+    }
 }
 
 /**
