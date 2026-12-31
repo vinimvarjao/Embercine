@@ -2,9 +2,7 @@
 
 package com.nuvio.tv.ui.screens
 
-import com.nuvio.tv.ui.theme.NuvioTheme
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
