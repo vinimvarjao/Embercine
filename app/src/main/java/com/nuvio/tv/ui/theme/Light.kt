@@ -239,7 +239,7 @@ fun Modifier.screenGround(alpha: () -> Float = { 1f }): Modifier {
             if (window.isEmpty) {
                 drawRect(ground, alpha = alpha())
             } else {
-                clipRect { drawImage(image, dstOffset = window.topLeft, dstSize = window.size, alpha = alpha()) }
+                clipRect { alpha().let { if (it > 0f) drawImage(image, dstOffset = window.topLeft, dstSize = window.size, alpha = it) } }
             }
         }
 }

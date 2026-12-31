@@ -1708,7 +1708,6 @@ private fun LegacySidebarScaffold(
         drawerContent = { drawerValue ->
             if (showSidebar || legacySidebarPresence > 0.01f) {
                 val drawerWidth = if (drawerValue == DrawerValue.Open) openDrawerWidth else closedDrawerWidth
-                val drawerBackground = NuvioTheme.colors.Background
                 val drawerBackgroundAlpha = animateFloatAsState(
                     targetValue = if (
                         drawerValue == DrawerValue.Closed &&
