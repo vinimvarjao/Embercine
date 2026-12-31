@@ -6,7 +6,6 @@ import android.graphics.LinearGradient
 import android.graphics.Shader
 import android.os.Build
 import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.background
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.mutableStateOf
@@ -42,6 +41,8 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.round
 import androidx.tv.material3.Border
+import com.nuvio.tv.domain.model.SidebarGlass
+import com.nuvio.tv.sidebarGlassColor
 
 /*
  * The look shared with Emberpick and Timeline: no boxes around things. What has the focus is lit by
@@ -187,13 +188,13 @@ fun Modifier.lit(on: Boolean, light: NuvioLight): Modifier = if (!on) this else 
  * Plain gradients, like the rest: whoever wants the page blurred puts the blur behind it.
  */
 @Composable
-fun Modifier.glass(shape: Shape, blurred: Boolean): Modifier {
+fun Modifier.glass(shape: Shape, blurred: Boolean, style: SidebarGlass = SidebarGlass.DARK): Modifier {
     val base = if (NuvioTheme.colors.Background == Color.Black) Color.Black else Color(0xFF1D1917)
     val accent = NuvioTheme.colors.FocusRing
+    val sheet = sidebarGlassColor(style, base.copy(alpha = if (blurred) 0.62f else 0.90f))
     return drawWithCache {
         val outline = shape.createOutline(size, layoutDirection, this)
         val start = if (layoutDirection == LayoutDirection.Rtl) size.width else 0f
-        val tint = base.copy(alpha = if (blurred) 0.62f else 0.90f)
         val wash = Brush.verticalGradient(
             0f to Color.White.copy(alpha = 0.05f),
             0.45f to Color.White.copy(alpha = 0.015f),
@@ -209,7 +210,7 @@ fun Modifier.glass(shape: Shape, blurred: Boolean): Modifier {
         )
         val line = Stroke(1.dp.toPx())
         onDrawBehind {
-            drawOutline(outline, tint)
+            drawOutline(outline, sheet)
             drawOutline(outline, wash)
             drawOutline(outline, glow)
             drawOutline(outline, edge, style = line)
@@ -222,10 +223,10 @@ fun Modifier.glass(shape: Shape, blurred: Boolean): Modifier {
  * unless it is pure black. The light is placed by the whole window, so neighbours join seamlessly.
  */
 @Composable
-fun Modifier.screenGround(): Modifier {
+fun Modifier.screenGround(alpha: () -> Float = { 1f }): Modifier {
     val ground = NuvioTheme.colors.Background
     val accent = NuvioTheme.colors.FocusRing
-    if (ground == Color.Black) return background(ground)
+    if (ground == Color.Black) return drawBehind { drawRect(ground, alpha = alpha()) }
     val place = remember { mutableStateOf(IntRect.Zero) }
     val image = remember(ground, accent) { groundImage(ground, accent) }
     return this
@@ -236,9 +237,9 @@ fun Modifier.screenGround(): Modifier {
         .drawBehind {
             val window = place.value
             if (window.isEmpty) {
-                drawRect(ground)
+                drawRect(ground, alpha = alpha())
             } else {
-                clipRect { drawImage(image, dstOffset = window.topLeft, dstSize = window.size) }
+                clipRect { drawImage(image, dstOffset = window.topLeft, dstSize = window.size, alpha = alpha()) }
             }
         }
 }

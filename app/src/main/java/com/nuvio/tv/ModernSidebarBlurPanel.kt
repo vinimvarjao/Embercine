@@ -49,6 +49,7 @@ import androidx.tv.material3.Card
 import androidx.tv.material3.CardDefaults
 import androidx.tv.material3.Icon
 import androidx.tv.material3.Text
+import com.nuvio.tv.domain.model.SidebarGlass
 import com.nuvio.tv.ui.components.AutoResizeText
 import com.nuvio.tv.ui.components.BrandWordmark
 import com.nuvio.tv.ui.components.ProfileAvatarCircle
@@ -79,7 +80,7 @@ internal fun ModernSidebarBlurPanel(
     sidebarLabelAlpha: Float,
     sidebarIconScale: Float,
     sidebarExpandProgressState: State<Float>,
-    blurEnabled: Boolean,
+    glass: SidebarGlass,
     sidebarHazeState: HazeState,
     panelShape: RoundedCornerShape,
     drawerItemFocusRequesters: Map<String, FocusRequester>,
@@ -91,17 +92,19 @@ internal fun ModernSidebarBlurPanel(
     showProfileSelector: Boolean,
     onSwitchProfile: () -> Unit
 ) {
+    val blurEnabled = glass != SidebarGlass.NONE
     val showPanelBlur by remember(blurEnabled, sidebarExpandProgressState) {
         derivedStateOf { blurEnabled && sidebarExpandProgressState.value > 0.34f }
     }
-    val blurPanelRadius = NuvioTheme.effects.blurPanel
+    val blurPanelRadius = sidebarPanelBlur(glass, NuvioTheme.effects.blurPanel)
+    val behindGlass = NuvioTheme.colors.Background
     val expandedPanelBlurModifier = if (showPanelBlur) {
         Modifier.hazeEffect(state = sidebarHazeState) {
             val delayedBlurProgress =
                 ((sidebarExpandProgressState.value - 0.34f) / 0.66f).coerceIn(0f, 1f)
             blurRadius = blurPanelRadius * delayedBlurProgress
-            noiseFactor = 0.04f * delayedBlurProgress
-            inputScale = HazeInputScale.Fixed(0.66f)
+            inputScale = HazeInputScale.Fixed(0.33f)
+            applySidebarGlass(glass, behindGlass, delayedBlurProgress)
         }
     } else {
         Modifier
@@ -119,7 +122,7 @@ internal fun ModernSidebarBlurPanel(
             }
             .clip(panelShape)
             .then(expandedPanelBlurModifier)
-            .glass(panelShape, blurEnabled)
+            .glass(panelShape, blurEnabled, glass)
             .padding(horizontal = NuvioTheme.spacing.md, vertical = NuvioTheme.spacing.lg - NuvioTheme.spacing.xxs)
     ) {
         if (showProfileSelector && activeProfileName.isNotEmpty()) {
@@ -179,6 +182,7 @@ internal fun ModernSidebarBlurPanel(
                             iconRes = item.iconRes,
                             icon = item.icon,
                             selected = selectedDrawerRoute == item.route,
+                            accentWhenSelected = glass != SidebarGlass.LIGHT,
                             focusEnabled = keepSidebarFocusDuringCollapse,
                             labelAlpha = sidebarLabelAlpha,
                             iconScale = sidebarIconScale,
@@ -205,6 +209,7 @@ private fun SidebarNavigationItem(
     iconRes: Int?,
     icon: ImageVector?,
     selected: Boolean,
+    accentWhenSelected: Boolean,
     focusEnabled: Boolean,
     labelAlpha: Float,
     iconScale: Float,
@@ -229,8 +234,8 @@ private fun SidebarNavigationItem(
     val backgroundColor = if (selected && !isFocused) backgroundColorTarget else animatedBackgroundColor
 
     val contentColorTarget = when {
-        selected -> accentColor
-        isFocused -> colors.TextPrimary
+        selected && accentWhenSelected -> accentColor
+        selected || isFocused -> colors.TextPrimary
         else -> colors.text.onOverlay
     }
     val animatedContentColor by animateColorAsState(
@@ -240,10 +245,10 @@ private fun SidebarNavigationItem(
     )
     val contentColor = if (selected && !isFocused) contentColorTarget else animatedContentColor
 
-    val iconBrush = if (selected) palette.accentBrush() else null
+    val iconBrush = if (selected && accentWhenSelected) palette.accentBrush() else null
     val iconTintTarget = when {
-        selected -> Color.White
-        isFocused -> colors.TextPrimary
+        selected && accentWhenSelected -> Color.White
+        selected || isFocused -> colors.TextPrimary
         else -> colors.text.onOverlay
     }
     val animatedIconTint by animateColorAsState(
