@@ -1,9 +1,8 @@
-# Embercine: an unofficial NuvioTV fork with a warm, dark look for Android TV and Fire TV
+# Embercine: a media app with a warm, dark look for Android TV and Fire TV
 
-**Embercine is a free, open-source media app for Android TV and Amazon Fire TV, forked from
-[NuvioTV](https://github.com/NuvioMedia/NuvioTV) and redrawn with the look of
+**Embercine is a free, open-source media app for Android TV and Amazon Fire TV with the look of
 [Emberpick](https://github.com/vinimvarjao/emberpick): a warm dark background and an amber line
-of light on whatever is focused.** It is not made, endorsed or supported by the Nuvio team.
+of light on whatever is focused.**
 English · [Português (Brasil)](README.pt-BR.md)
 
 <img src="https://github.com/vinimvarjao/Embercine/releases/download/v1.2.0-beta.10-emberpick.1/barra-lateral.jpg" width="800" alt="Embercine on a TV, with the glass sidebar open and the amber focus light">
@@ -12,7 +11,7 @@ English · [Português (Brasil)](README.pt-BR.md)
 
 | | |
 |---|---|
-| **What it is** | A visual fork of NuvioTV 1.2.0-beta.10. You bring your own sources (Stremio addons) |
+| **What it is** | A media app. You bring your own sources (Stremio addons) |
 | **Cost / licence** | Free, [GPL-3.0](LICENSE) |
 | **Works on** | Android TV and Fire TV (32-bit and 64-bit APKs) |
 | **Install** | Sideload from the [latest release](https://github.com/vinimvarjao/Embercine/releases/latest) |
@@ -44,8 +43,6 @@ Release APKs are signed with this certificate (SHA-256):
   addons can still be added.
 - Some screens still mention Nuvio where they mean Nuvio's own services (account, sync, support).
 
-Please do not report problems with Embercine to the Nuvio team.
-
 ## Source and building
 
 The changes are on the
@@ -62,8 +59,7 @@ The published APK was compiled with compileSdk 35 and the prebuilt
 [Nuvio Usenet engine](https://github.com/NuvioMedia/nuvio-usenet-engine) rather than building it
 from scratch.
 
-## Credits and licence
+## Origin
 
-Almost all of this app is the work of the [NuvioTV](https://github.com/NuvioMedia/NuvioTV)
-authors. If you want the official app, or to support its development, go to
-[nuvio.tv](https://nuvio.tv). Released under the [GNU GPL v3.0](LICENSE).
+Modified from [NuvioTV](https://github.com/NuvioMedia/NuvioTV) 1.2.0-beta.10 in December 2026. Not
+supported by the Nuvio team. Released under the [GNU GPL v3.0](LICENSE).

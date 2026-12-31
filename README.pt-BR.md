@@ -1,9 +1,8 @@
-# Embercine: fork não oficial do NuvioTV com visual escuro e quente para Android TV e Fire TV
+# Embercine: app de mídia com visual escuro e quente para Android TV e Fire TV
 
-**O Embercine é um app de mídia gratuito e de código aberto para Android TV e Amazon Fire TV,
-criado a partir do [NuvioTV](https://github.com/NuvioMedia/NuvioTV) e redesenhado com o visual do
-[Emberpick](https://github.com/vinimvarjao/emberpick): fundo escuro e quente, e uma linha de luz
-âmbar no que está em foco.** Não é feito, aprovado nem mantido pela equipe do Nuvio.
+**O Embercine é um app de mídia gratuito e de código aberto para Android TV e Amazon Fire TV, com
+o visual do [Emberpick](https://github.com/vinimvarjao/emberpick): fundo escuro e quente, e uma
+linha de luz âmbar no que está em foco.**
 [English](README.md) · Português (Brasil)
 
 <img src="https://github.com/vinimvarjao/Embercine/releases/download/v1.2.0-beta.10-emberpick.1/barra-lateral.jpg" width="800" alt="Embercine na TV, com a barra lateral de vidro aberta e a luz âmbar no item em foco">
@@ -12,7 +11,7 @@ criado a partir do [NuvioTV](https://github.com/NuvioMedia/NuvioTV) e redesenhad
 
 | | |
 |---|---|
-| **O que é** | Um fork visual do NuvioTV 1.2.0-beta.10. As fontes são suas (addons do Stremio) |
+| **O que é** | Um app de mídia. As fontes são suas (addons do Stremio) |
 | **Preço / licença** | Gratuito, [GPL-3.0](LICENSE) |
 | **Onde funciona** | Android TV e Fire TV (APKs de 32 e 64 bits) |
 | **Instalar** | Baixe da [última versão](https://github.com/vinimvarjao/Embercine/releases/latest) |
@@ -44,8 +43,6 @@ Os APKs publicados são assinados com este certificado (SHA-256):
   Addons do Stremio podem ser adicionados normalmente.
 - Algumas telas ainda citam o Nuvio quando falam dos serviços dele (conta, sync, apoio).
 
-Não leve problemas do Embercine para a equipe do Nuvio.
-
 ## Código e compilação
 
 As mudanças estão na branch
@@ -62,8 +59,7 @@ O APK publicado foi compilado com compileSdk 35 e com o
 [motor Usenet do Nuvio](https://github.com/NuvioMedia/nuvio-usenet-engine) pré-compilado, em vez
 de compilá-lo do zero.
 
-## Créditos e licença
+## Origem
 
-Quase todo o app é trabalho dos autores do [NuvioTV](https://github.com/NuvioMedia/NuvioTV). Se
-você quer o app oficial, ou apoiar o desenvolvimento dele, vá em [nuvio.tv](https://nuvio.tv).
-Distribuído sob a [GNU GPL v3.0](LICENSE).
+Modificado a partir do [NuvioTV](https://github.com/NuvioMedia/NuvioTV) 1.2.0-beta.10 em dezembro de
+2026. Sem suporte da equipe do Nuvio. Distribuído sob a [GNU GPL v3.0](LICENSE).
